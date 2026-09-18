@@ -36252,7 +36252,28 @@
         "Step 3: The width 'h' in the formula corresponds strictly to the true class size, which is the difference between these continuous (exclusive) upper and lower boundaries."
       ]
     }
-  
+  ,
+  {
+    "chapterName": "FORMULAS",
+    "questions": [
+      {
+        "id": "form_01",
+        "type": "constructMatrix",
+        "questionText": "Construct the quadratic formula for the discriminant (D).",
+        "dragAndDropPieces": ["b^2", "-", "4", "a", "c"],
+        "exactAnswer": "b^2-4ac",
+        "explanationSteps": ["The discriminant determines the nature of the roots.", "Formula: D = b^2 - 4ac"]
+      },
+      {
+        "id": "form_02",
+        "type": "constructMatrix",
+        "questionText": "Construct the formula for the Area of a Circle.",
+        "dragAndDropPieces": ["π", "r", "^2", "d"],
+        "exactAnswer": "πr^2",
+        "explanationSteps": ["Area is Pi times the radius squared."]
+      }
+    ]
+  }
   
 
   
