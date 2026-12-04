@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "rep_10m_001",
+    "chapterName": "Real Numbers",
+    "questionText": "Prove that √5 is an irrational number.",
+    "mathExpression": "√5 = p/q (p, q co-prime)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hence, √5 is irrational.",
+    "explanationSteps": [
+      "Step 1: Assume to the contrary that √5 is rational, so √5 = p/q where p and q are co-prime integers and q ≠ 0.",
+      "Step 2: Square both sides to get p² = 5q², which proves 5 divides p² and therefore 5 divides p.",
+      "Step 3: Let p = 5k. Substituting gives 25k² = 5q² ⇒ q² = 5k², so 5 also divides q.",
+      "Step 4: This contradicts that p and q are co-prime. Hence, √5 is irrational."
+    ]
+  },
+  {
+    "id": "rep_10m_002",
+    "chapterName": "Real Numbers",
+    "questionText": "Prove that 3 + 2√5 is an irrational number, given that √5 is irrational.",
+    "mathExpression": "3 + 2√5 = a/b",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hence, 3 + 2√5 is irrational.",
+    "explanationSteps": [
+      "Step 1: Assume 3 + 2√5 is rational, so 3 + 2√5 = a/b where a and b are integers and b ≠ 0.",
+      "Step 2: Isolate the root: 2√5 = (a/b) - 3 ⇒ √5 = (a - 3b) / (2b).",
+      "Step 3: Since a and b are integers, (a - 3b)/(2b) is rational, implying √5 is rational.",
+      "Step 4: This contradicts the given fact that √5 is irrational. Hence, 3 + 2√5 is irrational."
+    ]
+  },
+  {
+    "id": "rep_10m_003",
+    "chapterName": "Real Numbers",
+    "questionText": "Given that HCF(306, 657) = 9, find LCM(306, 657).",
+    "mathExpression": "HCF × LCM = 306 × 657",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "22338",
+    "explanationSteps": [
+      "Step 1: Use the identity HCF(a, b) × LCM(a, b) = a × b.",
+      "Step 2: Substitute the given values: 9 × LCM = 306 × 657.",
+      "Step 3: Divide by 9: LCM = (306 ÷ 9) × 657 = 34 × 657 = 22338."
+    ]
+  },
+  {
+    "id": "rep_10m_004",
+    "chapterName": "Real Numbers",
+    "questionText": "Check whether 6ⁿ can end with the digit 0 for any natural number n.",
+    "mathExpression": "6ⁿ = (2 × 3)ⁿ",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "No, 6ⁿ can never end with 0.",
+    "explanationSteps": [
+      "Step 1: Any number ending with the digit 0 must be divisible by 10, so its prime factorization must contain both 2 and 5.",
+      "Step 2: Factorize 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ.",
+      "Step 3: By the Fundamental Theorem of Arithmetic, the prime factor 5 is absent. Hence, 6ⁿ can never end with 0."
+    ]
+  },
+  {
+    "id": "rep_10m_005",
+    "chapterName": "Polynomials",
+    "questionText": "Find the zeroes of the quadratic polynomial 6x² - 3 - 7x and verify the relationship between the zeroes and the coefficients.",
+    "mathExpression": "6x² - 7x - 3 = 0",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "3/2, -1/3",
+    "explanationSteps": [
+      "Step 1: Rewrite in standard form: 6x² - 7x - 3 = 0.",
+      "Step 2: Split the middle term: 6x² - 9x + 2x - 3 = 3x(2x - 3) + 1(2x - 3) = (2x - 3)(3x + 1) = 0.",
+      "Step 3: Zeroes are α = 3/2 and β = -1/3.",
+      "Step 4: Verify: Sum = 3/2 - 1/3 = 7/6 = -(-7)/6 = -b/a; Product = (3/2)(-1/3) = -1/2 = -3/6 = c/a."
+    ]
+  },
+  {
+    "id": "rep_10m_006",
+    "chapterName": "Polynomials",
+    "questionText": "Find a quadratic polynomial whose sum and product of zeroes are 1/4 and -1 respectively.",
+    "mathExpression": "k[x² - (S)x + P]",
+    "years": [
+      2018,
+      2021,
+      2023
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "4x² - x - 4",
+    "explanationSteps": [
+      "Step 1: Use the quadratic template: p(x) = k[x² - (Sum)x + Product].",
+      "Step 2: Substitute Sum = 1/4 and Product = -1: k[x² - (1/4)x - 1].",
+      "Step 3: Set k = 4 to clear the denominator: p(x) = 4x² - x - 4."
+    ]
+  },
+  {
+    "id": "rep_10m_007",
+    "chapterName": "Polynomials",
+    "questionText": "If α and β are the zeroes of the polynomial 2x² - 5x + 7, find the value of α² + β².",
+    "mathExpression": "α² + β² = (α + β)² - 2αβ",
+    "years": [
+      2019,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "-3/4",
+    "explanationSteps": [
+      "Step 1: From 2x² - 5x + 7, get α + β = -(-5)/2 = 5/2 and αβ = 7/2.",
+      "Step 2: Apply the identity α² + β² = (α + β)² - 2αβ.",
+      "Step 3: Substitute: (5/2)² - 2(7/2) = 25/4 - 7 = 25/4 - 28/4 = -3/4."
+    ]
+  },
+  {
+    "id": "rep_10m_008",
+    "chapterName": "Polynomials",
+    "questionText": "If one zero of the quadratic polynomial (k - 1)x² + kx + 1 is -3, find the value of k.",
+    "mathExpression": "p(-3) = 0",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "4/3",
+    "explanationSteps": [
+      "Step 1: Since -3 is a zero, substitute x = -3 and equate to 0: (k - 1)(-3)² + k(-3) + 1 = 0.",
+      "Step 2: Expand: 9k - 9 - 3k + 1 = 0 ⇒ 6k - 8 = 0.",
+      "Step 3: Solve for k: k = 8/6 = 4/3."
+    ]
+  },
+  {
+    "id": "rep_10m_009",
+    "chapterName": "Pair of Linear Equations in Two Variables",
+    "questionText": "For what value of k will the pair of linear equations kx + 3y - (k - 3) = 0 and 12x + ky - k = 0 have infinitely many solutions?",
+    "mathExpression": "k/12 = 3/k = (k - 3)/k",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "k = 6",
+    "explanationSteps": [
+      "Step 1: For infinitely many solutions, a₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ k/12 = 3/k = (k - 3)/k.",
+      "Step 2: From k/12 = 3/k, get k² = 36 ⇒ k = 6 or k = -6.",
+      "Step 3: Verify with 3/k = (k - 3)/k: k = 6 gives 3/6 = 3/6 (True), while k = -6 gives -1/2 ≠ 3/2 (False). Hence, k = 6."
+    ]
+  },
+  {
+    "id": "rep_10m_010",
+    "chapterName": "Pair of Linear Equations in Two Variables",
+    "questionText": "A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.",
+    "mathExpression": "(x - 1)/y = 1/3, x/(y + 8) = 1/4",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5/12",
+    "explanationSteps": [
+      "Step 1: Let the fraction be x/y. Condition 1: (x - 1)/y = 1/3 ⇒ 3x - y = 3.",
+      "Step 2: Condition 2: x/(y + 8) = 1/4 ⇒ 4x - y = 8.",
+      "Step 3: Subtract equation 1 from equation 2: x = 5.",
+      "Step 4: Substitute x = 5 into 3x - y = 3 ⇒ 15 - y = 3 ⇒ y = 12. The fraction is 5/12."
+    ]
+  },
+  {
+    "id": "rep_10m_011",
+    "chapterName": "Pair of Linear Equations in Two Variables",
+    "questionText": "Solve 2x + 3y = 11 and 2x - 4y = -24, and hence find the value of m for which y = mx + 3.",
+    "mathExpression": "y = mx + 3",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = -2, y = 5, m = -1",
+    "explanationSteps": [
+      "Step 1: Subtract the second equation from the first: (2x + 3y) - (2x - 4y) = 11 - (-24) ⇒ 7y = 35 ⇒ y = 5.",
+      "Step 2: Substitute y = 5 into 2x + 3y = 11: 2x + 15 = 11 ⇒ 2x = -4 ⇒ x = -2.",
+      "Step 3: Substitute x = -2, y = 5 into y = mx + 3: 5 = -2m + 3 ⇒ 2m = -2 ⇒ m = -1."
+    ]
+  },
+  {
+    "id": "rep_10m_012",
+    "chapterName": "Pair of Linear Equations in Two Variables",
+    "questionText": "The sum of the digits of a two-digit number is 9. Nine times this number is twice the number obtained by reversing the order of the digits. Find the number.",
+    "mathExpression": "9(10x + y) = 2(10y + x)",
+    "years": [
+      2018,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "18",
+    "explanationSteps": [
+      "Step 1: Let tens digit = x and units digit = y. Then x + y = 9 and the number is 10x + y.",
+      "Step 2: From condition 2: 9(10x + y) = 2(10y + x) ⇒ 90x + 9y = 20y + 2x ⇒ 88x = 11y ⇒ y = 8x.",
+      "Step 3: Substitute y = 8x into x + y = 9 ⇒ 9x = 9 ⇒ x = 1 and y = 8. The number is 18."
+    ]
+  },
+  {
+    "id": "rep_10m_013",
+    "chapterName": "Quadratic Equations",
+    "questionText": "Find the value of k for which the quadratic equation kx(x - 2) + 6 = 0 has two equal real roots.",
+    "mathExpression": "D = b² - 4ac = 0",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "k = 6",
+    "explanationSteps": [
+      "Step 1: Expand into standard form: kx² - 2kx + 6 = 0 (here a = k, b = -2k, c = 6).",
+      "Step 2: For equal real roots, D = b² - 4ac = 0 ⇒ (-2k)² - 4(k)(6) = 0 ⇒ 4k² - 24k = 0.",
+      "Step 3: Factorize: 4k(k - 6) = 0 ⇒ k = 0 or k = 6. Since a quadratic needs k ≠ 0, k = 6."
+    ]
+  },
+  {
+    "id": "rep_10m_014",
+    "chapterName": "Quadratic Equations",
+    "questionText": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+    "mathExpression": "360/x - 360/(x + 5) = 1",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "40 km/h",
+    "explanationSteps": [
+      "Step 1: Let the uniform speed be x km/h. Then 360/x - 360/(x + 5) = 1.",
+      "Step 2: Simplify: 360[(x + 5 - x) / (x(x + 5))] = 1 ⇒ 1800 = x² + 5x ⇒ x² + 5x - 1800 = 0.",
+      "Step 3: Factorize: (x + 45)(x - 40) = 0 ⇒ x = 40 or x = -45.",
+      "Step 4: Rejecting negative speed, the speed of the train is 40 km/h."
+    ]
+  },
+  {
+    "id": "rep_10m_015",
+    "chapterName": "Quadratic Equations",
+    "questionText": "Two water taps together can fill a tank in 9⅜ hours. The tap of larger diameter takes 10 hours less than the smaller one to fill the tank separately. Find the time in which each tap can separately fill the tank.",
+    "mathExpression": "1/x + 1/(x - 10) = 8/75",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Smaller tap: 25 hrs, Larger tap: 15 hrs",
+    "explanationSteps": [
+      "Step 1: Let the smaller tap take x hours and the larger tap take (x - 10) hours. Combined time = 9⅜ = 75/8 hours.",
+      "Step 2: Form the rate equation: 1/x + 1/(x - 10) = 8/75 ⇒ 75(2x - 10) = 8x(x - 10).",
+      "Step 3: Simplify to 8x² - 230x + 750 = 0 ⇒ 4x² - 115x + 375 = 0 ⇒ (x - 25)(4x - 15) = 0.",
+      "Step 4: x = 15/4 makes (x - 10) negative, so x = 25 hours (smaller) and x - 10 = 15 hours (larger)."
+    ]
+  },
+  {
+    "id": "rep_10m_016",
+    "chapterName": "Quadratic Equations",
+    "questionText": "Find the roots of the quadratic equation √2x² + 7x + 5√2 = 0 by factorization.",
+    "mathExpression": "√2x² + 7x + 5√2 = 0",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "-√2, -5/√2",
+    "explanationSteps": [
+      "Step 1: Multiply a × c = √2 × 5√2 = 10. Split 7x into 2x + 5x.",
+      "Step 2: Rewrite: √2x² + 2x + 5x + 5√2 = 0 ⇒ √2x(x + √2) + 5(x + √2) = 0.",
+      "Step 3: Factorize: (x + √2)(√2x + 5) = 0 ⇒ x = -√2 or x = -5/√2."
+    ]
+  },
+  {
+    "id": "rep_10m_017",
+    "chapterName": "Arithmetic Progressions",
+    "questionText": "Find the 31st term of an AP whose 11th term is 38 and the 16th term is 73.",
+    "mathExpression": "a₃₁ = a + 30d",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "178",
+    "explanationSteps": [
+      "Step 1: Using aₙ = a + (n - 1)d: a + 10d = 38 (Eq. 1) and a + 15d = 73 (Eq. 2).",
+      "Step 2: Subtract Eq. 1 from Eq. 2: 5d = 35 ⇒ d = 7.",
+      "Step 3: Substitute d = 7 into Eq. 1: a + 70 = 38 ⇒ a = -32.",
+      "Step 4: Find 31st term: a₃₁ = -32 + 30(7) = -32 + 210 = 178."
+    ]
+  },
+  {
+    "id": "rep_10m_018",
+    "chapterName": "Arithmetic Progressions",
+    "questionText": "How many three-digit numbers are divisible by 7?",
+    "mathExpression": "105, 112, ..., 994",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "128",
+    "explanationSteps": [
+      "Step 1: The AP of three-digit multiples of 7 is 105, 112, ..., 994 (a = 105, d = 7, aₙ = 994).",
+      "Step 2: Apply aₙ = a + (n - 1)d: 994 = 105 + (n - 1)7.",
+      "Step 3: Simplify: 889 = 7(n - 1) ⇒ n - 1 = 127 ⇒ n = 128."
+    ]
+  },
+  {
+    "id": "rep_10m_019",
+    "chapterName": "Arithmetic Progressions",
+    "questionText": "If the sum of the first n terms of an AP is 4n - n², find the first term, second term, and the nth term.",
+    "mathExpression": "Sₙ = 4n - n²",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "a₁ = 3, a₂ = 1, aₙ = 5 - 2n",
+    "explanationSteps": [
+      "Step 1: First term a₁ = S₁ = 4(1) - 1² = 3.",
+      "Step 2: S₂ = 4(2) - 2² = 4, so second term a₂ = S₂ - S₁ = 4 - 3 = 1.",
+      "Step 3: Common difference d = a₂ - a₁ = 1 - 3 = -2.",
+      "Step 4: nth term aₙ = a₁ + (n - 1)d = 3 + (n - 1)(-2) = 5 - 2n."
+    ]
+  },
+  {
+    "id": "rep_10m_020",
+    "chapterName": "Arithmetic Progressions",
+    "questionText": "Find the 20th term from the last term of the AP: 3, 8, 13, ..., 253.",
+    "mathExpression": "aₙ(from end) = l - (n - 1)d",
+    "years": [
+      2018,
+      2020,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "158",
+    "explanationSteps": [
+      "Step 1: Reverse the AP to start from the end: 253, 248, 243, ..., 3.",
+      "Step 2: Here, first term l = 253 and common difference d = -5.",
+      "Step 3: 20th term from end = 253 + (20 - 1)(-5) = 253 - 95 = 158."
+    ]
+  },
+  {
+    "id": "rep_10m_021",
+    "chapterName": "Triangles",
+    "questionText": "State and prove the Basic Proportionality Theorem (Thales Theorem).",
+    "mathExpression": "DE || BC ⇒ AD/DB = AE/EC",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "AD/DB = AE/EC (Proved)",
+    "explanationSteps": [
+      "Step 1: Statement: If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+      "Step 2: In △ABC with DE || BC, join BE and CD, and draw DM ⊥ AC and EN ⊥ AB.",
+      "Step 3: ar(△ADE)/ar(△BDE) = (½·AD·EN)/(½·DB·EN) = AD/DB, and ar(△ADE)/ar(△DEC) = (½·AE·DM)/(½·EC·DM) = AE/EC.",
+      "Step 4: Since △BDE and △DEC lie on the same base DE and between parallel lines DE and BC, ar(△BDE) = ar(△DEC). Hence, AD/DB = AE/EC."
+    ]
+  },
+  {
+    "id": "rep_10m_022",
+    "chapterName": "Triangles",
+    "questionText": "A girl of height 90 cm is walking away from the base of a lamp-post at a speed of 1.2 m/s. If the lamp is 3.6 m above the ground, find the length of her shadow after 4 seconds.",
+    "mathExpression": "(4.8 + x)/x = 3.6/0.9",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "1.6 m",
+    "explanationSteps": [
+      "Step 1: Distance walked in 4 s = 1.2 × 4 = 4.8 m. Girl's height = 90 cm = 0.9 m.",
+      "Step 2: Let shadow length be x m. By AA similarity between the lamp-post triangle and shadow triangle: (4.8 + x) / x = 3.6 / 0.9.",
+      "Step 3: Simplify: (4.8 + x) / x = 4 ⇒ 4.8 + x = 4x ⇒ 3x = 4.8 ⇒ x = 1.6 m."
+    ]
+  },
+  {
+    "id": "rep_10m_023",
+    "chapterName": "Triangles",
+    "questionText": "Diagonals AC and BD of a trapezium ABCD with AB || DC intersect each other at point O. Using a similarity criterion for two triangles, show that OA/OC = OB/OD.",
+    "mathExpression": "△AOB ~ △COD ⇒ OA/OC = OB/OD",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "OA/OC = OB/OD (Proved)",
+    "explanationSteps": [
+      "Step 1: In △AOB and △COD, since AB || DC, ∠OAB = ∠OCD (alternate interior angles).",
+      "Step 2: Also, ∠OBA = ∠ODC (alternate interior angles) and ∠AOB = ∠COD (vertically opposite angles).",
+      "Step 3: By AA similarity criterion, △AOB ~ △COD.",
+      "Step 4: Since corresponding sides of similar triangles are proportional, OA/OC = OB/OD."
+    ]
+  },
+  {
+    "id": "rep_10m_024",
+    "chapterName": "Triangles",
+    "questionText": "In △ABC, DE || BC. If AD = 1.5 cm, DB = 3 cm, and AE = 1 cm, find EC.",
+    "mathExpression": "AD/DB = AE/EC",
+    "years": [
+      2019,
+      2022,
+      2023
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "2 cm",
+    "explanationSteps": [
+      "Step 1: Since DE || BC, by Basic Proportionality Theorem: AD / DB = AE / EC.",
+      "Step 2: Substitute given values: 1.5 / 3 = 1 / EC.",
+      "Step 3: Simplify: 1/2 = 1/EC ⇒ EC = 2 cm."
+    ]
+  },
+  {
+    "id": "rep_10m_025",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Find the ratio in which the line segment joining A(1, -5) and B(-4, 5) is divided by the x-axis. Also find the coordinates of the point of division.",
+    "mathExpression": "y = (k·y₂ + y₁) / (k + 1) = 0",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Ratio 1:1, Point (-3/2, 0)",
+    "explanationSteps": [
+      "Step 1: Let the x-axis point (x, 0) divide AB in the ratio k : 1.",
+      "Step 2: By section formula for y-coordinate: (5k - 5) / (k + 1) = 0 ⇒ 5k = 5 ⇒ k = 1 (ratio is 1:1).",
+      "Step 3: Substitute k = 1 for x-coordinate: x = (1(-4) + 1(1)) / (1 + 1) = -3/2.",
+      "Step 4: The division point is (-3/2, 0)."
+    ]
+  },
+  {
+    "id": "rep_10m_026",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Find the point on the x-axis which is equidistant from (2, -5) and (-2, 9).",
+    "mathExpression": "PA² = PB²",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(-7, 0)",
+    "explanationSteps": [
+      "Step 1: Let the point on the x-axis be P(x, 0).",
+      "Step 2: Since PA = PB, PA² = PB² ⇒ (x - 2)² + (0 + 5)² = (x + 2)² + (0 - 9)².",
+      "Step 3: Expand: x² - 4x + 4 + 25 = x² + 4x + 4 + 81 ⇒ -8x = 56 ⇒ x = -7.",
+      "Step 4: The required point is (-7, 0)."
+    ]
+  },
+  {
+    "id": "rep_10m_027",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "If (1, 2), (4, y), (x, 6), and (3, 5) are the vertices of a parallelogram taken in order, find x and y.",
+    "mathExpression": "Midpoint(AC) = Midpoint(BD)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = 6, y = 3",
+    "explanationSteps": [
+      "Step 1: Diagonals of a parallelogram bisect each other, so Midpoint of AC = Midpoint of BD.",
+      "Step 2: Equate x-coordinates: (1 + x)/2 = (4 + 3)/2 ⇒ 1 + x = 7 ⇒ x = 6.",
+      "Step 3: Equate y-coordinates: (2 + 6)/2 = (y + 5)/2 ⇒ 8 = y + 5 ⇒ y = 3."
+    ]
+  },
+  {
+    "id": "rep_10m_028",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Find the coordinates of the points of trisection of the line segment joining (4, -1) and (-2, -3).",
+    "mathExpression": "Ratios 1:2 and 2:1",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(2, -5/3) and (0, -7/3)",
+    "explanationSteps": [
+      "Step 1: Points P and Q trisect AB in ratios 1:2 and 2:1 respectively.",
+      "Step 2: For P (1:2): x = (1(-2) + 2(4))/3 = 6/3 = 2; y = (1(-3) + 2(-1))/3 = -5/3 ⇒ P(2, -5/3).",
+      "Step 3: For Q (2:1): x = (2(-2) + 1(4))/3 = 0/3 = 0; y = (2(-3) + 1(-1))/3 = -7/3 ⇒ Q(0, -7/3)."
+    ]
+  },
+  {
+    "id": "rep_10m_029",
+    "chapterName": "Introduction to Trigonometry",
+    "questionText": "Prove that (sin θ - cos θ + 1) / (sin θ + cos θ - 1) = 1 / (sec θ - tan θ).",
+    "mathExpression": "sec²θ - tan²θ = 1",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "LHS = RHS (Proved)",
+    "explanationSteps": [
+      "Step 1: Divide numerator and denominator of LHS by cos θ to get (tan θ - 1 + sec θ) / (tan θ + 1 - sec θ).",
+      "Step 2: Replace 1 in the denominator with (sec²θ - tan²θ).",
+      "Step 3: Factor the denominator: (tan θ - sec θ) + (sec θ - tan θ)(sec θ + tan θ) = (sec θ - tan θ)(sec θ + tan θ - 1).",
+      "Step 4: Cancel the common factor (tan θ + sec θ - 1) to get 1 / (sec θ - tan θ) = RHS."
+    ]
+  },
+  {
+    "id": "rep_10m_030",
+    "chapterName": "Introduction to Trigonometry",
+    "questionText": "Prove that √[(1 + sin A) / (1 - sin A)] = sec A + tan A.",
+    "mathExpression": "√[(1 + sin A)/(1 - sin A)]",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "sec A + tan A (Proved)",
+    "explanationSteps": [
+      "Step 1: Multiply numerator and denominator inside the root by (1 + sin A).",
+      "Step 2: LHS = √[(1 + sin A)² / (1 - sin²A)] = √[(1 + sin A)² / cos²A].",
+      "Step 3: Take the square root: (1 + sin A) / cos A = 1/cos A + sin A/cos A = sec A + tan A = RHS."
+    ]
+  },
+  {
+    "id": "rep_10m_031",
+    "chapterName": "Introduction to Trigonometry",
+    "questionText": "If tan(A + B) = √3 and tan(A - B) = 1/√3, where 0° < A + B ≤ 90° and A > B, find A and B.",
+    "mathExpression": "A + B = 60°, A - B = 30°",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "A = 45°, B = 15°",
+    "explanationSteps": [
+      "Step 1: Since tan 60° = √3, A + B = 60° (Eq. 1).",
+      "Step 2: Since tan 30° = 1/√3, A - B = 30° (Eq. 2).",
+      "Step 3: Add Eq. 1 and Eq. 2: 2A = 90° ⇒ A = 45°.",
+      "Step 4: Substitute A = 45° into Eq. 1: B = 60° - 45° = 15°."
+    ]
+  },
+  {
+    "id": "rep_10m_032",
+    "chapterName": "Introduction to Trigonometry",
+    "questionText": "Prove that (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A.",
+    "mathExpression": "sin²A + cos²A = 1",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "7 + tan²A + cot²A (Proved)",
+    "explanationSteps": [
+      "Step 1: Expand LHS: sin²A + cosec²A + 2·sin A·cosec A + cos²A + sec²A + 2·cos A·sec A.",
+      "Step 2: Use sin A·cosec A = 1, cos A·sec A = 1, and sin²A + cos²A = 1 ⇒ 1 + 2 + 2 + cosec²A + sec²A.",
+      "Step 3: Substitute cosec²A = 1 + cot²A and sec²A = 1 + tan²A ⇒ 5 + (1 + cot²A) + (1 + tan²A) = 7 + tan²A + cot²A."
+    ]
+  },
+  {
+    "id": "rep_10m_033",
+    "chapterName": "Some Applications of Trigonometry",
+    "questionText": "The angle of elevation of the top of a building from the foot of a tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building.",
+    "mathExpression": "h = (50 / tan 60°) × tan 30°",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "16⅔ m (50/3 m)",
+    "explanationSteps": [
+      "Step 1: Let the distance between the building and the tower be d, and height of the building be h.",
+      "Step 2: In the tower's right triangle: tan 60° = 50 / d ⇒ √3 = 50 / d ⇒ d = 50/√3 m.",
+      "Step 3: In the building's right triangle: tan 30° = h / d ⇒ 1/√3 = h / (50/√3) ⇒ h = 50/3 = 16⅔ m."
+    ]
+  },
+  {
+    "id": "rep_10m_034",
+    "chapterName": "Some Applications of Trigonometry",
+    "questionText": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Determine the height of the tower.",
+    "mathExpression": "H = 7 + 7·tan 60°",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "7(√3 + 1) m",
+    "explanationSteps": [
+      "Step 1: Let horizontal distance between building and tower be d. From angle of depression 45°: tan 45° = 7 / d ⇒ d = 7 m.",
+      "Step 2: Let the tower's height above the building be h. From angle of elevation 60°: tan 60° = h / 7 ⇒ h = 7√3 m.",
+      "Step 3: Total height of the tower = 7 + 7√3 = 7(√3 + 1) m."
+    ]
+  },
+  {
+    "id": "rep_10m_035",
+    "chapterName": "Some Applications of Trigonometry",
+    "questionText": "A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30°, which approaches the foot with uniform speed. Six seconds later, the angle of depression becomes 60°. Find the time taken by the car to reach the foot from this point.",
+    "mathExpression": "CD = h√3 - h/√3 = 2h/√3",
+    "years": [
+      2019,
+      2023,
+      2024
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "3 seconds",
+    "explanationSteps": [
+      "Step 1: Let tower height be h. At 60°, distance from foot BD = h / tan 60° = h/√3.",
+      "Step 2: At 30°, distance from foot BC = h / tan 30° = h√3.",
+      "Step 3: Distance travelled in 6 seconds = CD = BC - BD = h√3 - h/√3 = 2h/√3.",
+      "Step 4: Since remaining distance BD (h/√3) is half of CD (2h/√3) at uniform speed, time needed = 6 / 2 = 3 seconds."
+    ]
+  },
+  {
+    "id": "rep_10m_036",
+    "chapterName": "Circles",
+    "questionText": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+    "mathExpression": "△OAP ≅ △OBP ⇒ PA = PB",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "PA = PB (Proved)",
+    "explanationSteps": [
+      "Step 1: Let PA and PB be tangents from external point P to a circle with centre O. Join OA, OB, and OP.",
+      "Step 2: Since radius is perpendicular to tangent at the point of contact, ∠OAP = ∠OBP = 90°.",
+      "Step 3: In right triangles OAP and OBP: OA = OB (radii) and OP = OP (common hypotenuse).",
+      "Step 4: By RHS congruence, △OAP ≅ △OBP. By CPCT, PA = PB."
+    ]
+  },
+  {
+    "id": "rep_10m_037",
+    "chapterName": "Circles",
+    "questionText": "Prove that the parallelogram circumscribing a circle is a rhombus.",
+    "mathExpression": "AB + CD = AD + BC",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ABCD is a rhombus (Proved)",
+    "explanationSteps": [
+      "Step 1: Let parallelogram ABCD circumscribe a circle touching sides AB, BC, CD, DA at P, Q, R, S respectively.",
+      "Step 2: Tangents from external points are equal: AP = AS, BP = BQ, CR = CQ, DR = DS.",
+      "Step 3: Adding all four equations gives (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ) ⇒ AB + CD = AD + BC.",
+      "Step 4: Since ABCD is a parallelogram, AB = CD and AD = BC ⇒ 2AB = 2BC ⇒ AB = BC. All sides are equal, so ABCD is a rhombus."
+    ]
+  },
+  {
+    "id": "rep_10m_038",
+    "chapterName": "Circles",
+    "questionText": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+    "mathExpression": "Chord = 2√(5² - 3²)",
+    "years": [
+      2019,
+      2021,
+      2023
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "8 cm",
+    "explanationSteps": [
+      "Step 1: The chord AB of the larger circle is tangent to the smaller circle at P, so OP ⊥ AB and OP bisects AB.",
+      "Step 2: In right △OPA, OA = 5 cm and OP = 3 cm. By Pythagoras theorem: AP = √(5² - 3²) = √16 = 4 cm.",
+      "Step 3: Total length of chord AB = 2 × AP = 2 × 4 = 8 cm."
+    ]
+  },
+  {
+    "id": "rep_10m_039",
+    "chapterName": "Circles",
+    "questionText": "Prove that opposite sides of a quadrilateral circumscribing a circle subtend supplementary angles at the centre of the circle.",
+    "mathExpression": "∠AOB + ∠COD = 180°",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "∠AOB + ∠COD = 180° (Proved)",
+    "explanationSteps": [
+      "Step 1: Let quadrilateral ABCD circumscribe a circle with centre O touching sides at P, Q, R, S. Join O to all vertices and contact points.",
+      "Step 2: By SSS congruence on adjacent tangent triangles, the 8 central angles form 4 equal pairs: ∠1 = ∠2, ∠3 = ∠4, ∠5 = ∠6, ∠7 = ∠8.",
+      "Step 3: Sum of angles around O is 360° ⇒ 2(∠2 + ∠3 + ∠6 + ∠7) = 360° ⇒ (∠2 + ∠3) + (∠6 + ∠7) = 180°.",
+      "Step 4: Therefore, ∠AOB + ∠COD = 180° (and similarly ∠AOD + ∠BOC = 180°)."
+    ]
+  },
+  {
+    "id": "rep_10m_040",
+    "chapterName": "Areas Related to Circles",
+    "questionText": "Find the area of a sector of a circle with radius 6 cm if the angle of the sector is 60°. (Use π = 22/7)",
+    "mathExpression": "Area = (θ/360°) × πr²",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "132/7 cm² (18.86 cm²)",
+    "explanationSteps": [
+      "Step 1: Use the sector area formula: Area = (θ / 360°) × πr².",
+      "Step 2: Substitute θ = 60°, r = 6 cm, π = 22/7: Area = (60/360) × (22/7) × 36.",
+      "Step 3: Simplify: (1/6) × (22/7) × 36 = 132/7 cm² ≈ 18.86 cm²."
+    ]
+  },
+  {
+    "id": "rep_10m_041",
+    "chapterName": "Areas Related to Circles",
+    "questionText": "A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the corresponding minor segment. (Use π = 3.14)",
+    "mathExpression": "Area = Sector - Triangle",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "28.5 cm²",
+    "explanationSteps": [
+      "Step 1: Area of minor sector = (90°/360°) × πr² = (1/4) × 3.14 × 10² = 78.5 cm².",
+      "Step 2: Area of right-angled triangle OAB = ½ × 10 × 10 = 50 cm².",
+      "Step 3: Area of minor segment = 78.5 - 50 = 28.5 cm²."
+    ]
+  },
+  {
+    "id": "rep_10m_042",
+    "chapterName": "Areas Related to Circles",
+    "questionText": "The length of the minute hand of a clock is 14 cm. Find the area swept by the minute hand in 5 minutes. (Use π = 22/7)",
+    "mathExpression": "θ = 30°, Area = (30/360)πr²",
+    "years": [
+      2018,
+      2021,
+      2023
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "154/3 cm² (51.33 cm²)",
+    "explanationSteps": [
+      "Step 1: In 60 minutes, the minute hand sweeps 360°, so in 5 minutes θ = (360°/60) × 5 = 30°.",
+      "Step 2: Area swept = (30°/360°) × (22/7) × 14 × 14.",
+      "Step 3: Simplify: (1/12) × 22 × 2 × 14 = 616/12 = 154/3 cm² ≈ 51.33 cm²."
+    ]
+  },
+  {
+    "id": "rep_10m_043",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends. The length of the entire capsule is 14 mm and the diameter is 5 mm. Find its surface area. (Use π = 22/7)",
+    "mathExpression": "SA = 2πrh + 4πr²",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "220 mm²",
+    "explanationSteps": [
+      "Step 1: Radius r = 5/2 = 2.5 mm. Length of cylindrical part h = 14 - (2.5 + 2.5) = 9 mm.",
+      "Step 2: Surface area = CSA of cylinder + 2 × CSA of hemisphere = 2πrh + 4πr² = 2πr(h + 2r).",
+      "Step 3: Substitute: 2 × (22/7) × 2.5 × (9 + 5) = 5 × (22/7) × 14 = 5 × 44 = 220 mm²."
+    ]
+  },
+  {
+    "id": "rep_10m_044",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "A wooden toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find the total surface area of the toy. (Use π = 22/7)",
+    "mathExpression": "TSA = πr(l + 2r)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "214.5 cm²",
+    "explanationSteps": [
+      "Step 1: Radius r = 3.5 cm. Height of cone h = 15.5 - 3.5 = 12 cm.",
+      "Step 2: Slant height l = √(h² + r²) = √(12² + 3.5²) = √(144 + 12.25) = √156.25 = 12.5 cm.",
+      "Step 3: TSA = CSA of cone + CSA of hemisphere = πrl + 2πr² = πr(l + 2r).",
+      "Step 4: Calculate: (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²."
+    ]
+  },
+  {
+    "id": "rep_10m_045",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.",
+    "mathExpression": "SA = 2(lb + bh + hl)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "160 cm²",
+    "explanationSteps": [
+      "Step 1: Side of each cube a = ∛64 = 4 cm.",
+      "Step 2: Joining two cubes gives a cuboid of length l = 8 cm, breadth b = 4 cm, height h = 4 cm.",
+      "Step 3: Surface Area = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2(80) = 160 cm²."
+    ]
+  },
+  {
+    "id": "rep_10m_046",
+    "chapterName": "Statistics",
+    "questionText": "If the median of the distribution is 28.5 and total frequency n = 60, find x and y for classes 0-10 (5), 10-20 (x), 20-30 (20), 30-40 (15), 40-50 (y), 50-60 (5).",
+    "mathExpression": "Median = l + [(n/2 - cf)/f] × h",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = 8, y = 7",
+    "explanationSteps": [
+      "Step 1: Total frequency: 5 + x + 20 + 15 + y + 5 = 60 ⇒ x + y = 15.",
+      "Step 2: Since median = 28.5, median class is 20-30 (l = 20, f = 20, h = 10, cf = 5 + x, n/2 = 30).",
+      "Step 3: Substitute into median formula: 28.5 = 20 + [(30 - 5 - x) / 20] × 10 ⇒ 8.5 = (25 - x)/2.",
+      "Step 4: Solve: 17 = 25 - x ⇒ x = 8, and y = 15 - 8 = 7."
+    ]
+  },
+  {
+    "id": "rep_10m_047",
+    "chapterName": "Statistics",
+    "questionText": "Find the mode of the grouped data: 0-20 (10), 20-40 (35), 40-60 (52), 60-80 (61), 80-100 (38), 100-120 (29).",
+    "mathExpression": "Mode = l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × h",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "65.625",
+    "explanationSteps": [
+      "Step 1: Highest frequency is 61, so modal class is 60-80 (l = 60, h = 20, f₁ = 61, f₀ = 52, f₂ = 38).",
+      "Step 2: Apply formula: Mode = 60 + [(61 - 52) / (2(61) - 52 - 38)] × 20.",
+      "Step 3: Simplify: Mode = 60 + (9 / 32) × 20 = 60 + 5.625 = 65.625."
+    ]
+  },
+  {
+    "id": "rep_10m_048",
+    "chapterName": "Statistics",
+    "questionText": "Using the empirical relationship between mean, median, and mode, find the median of a distribution whose mean is 26 and mode is 29.",
+    "mathExpression": "3 Median = Mode + 2 Mean",
+    "years": [
+      2019,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "27",
+    "explanationSteps": [
+      "Step 1: Recall the empirical relation: 3 Median = Mode + 2 Mean.",
+      "Step 2: Substitute Mode = 29 and Mean = 26: 3 Median = 29 + 2(26) = 81.",
+      "Step 3: Divide by 3: Median = 81 / 3 = 27."
+    ]
+  },
+  {
+    "id": "rep_10m_049",
+    "chapterName": "Probability",
+    "questionText": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour, (ii) a face card, (iii) the jack of hearts.",
+    "mathExpression": "P(E) = Favourable / 52",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 1/26, (ii) 3/13, (iii) 1/52",
+    "explanationSteps": [
+      "Step 1: Total outcomes = 52 cards.",
+      "Step 2: (i) There are 2 red kings (hearts & diamonds) ⇒ P = 2/52 = 1/26.",
+      "Step 3: (ii) There are 12 face cards (4 each of J, Q, K) ⇒ P = 12/52 = 3/13.",
+      "Step 4: (iii) There is 1 jack of hearts ⇒ P = 1/52."
+    ]
+  },
+  {
+    "id": "rep_10m_050",
+    "chapterName": "Probability",
+    "questionText": "Two dice are thrown at the same time. Find the probability that the sum of the two numbers appearing on the top of the dice is: (i) 8, (ii) 13, (iii) less than or equal to 12.",
+    "mathExpression": "Total outcomes = 6 × 6 = 36",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 5/36, (ii) 0, (iii) 1",
+    "explanationSteps": [
+      "Step 1: Total possible outcomes when throwing two dice = 36.",
+      "Step 2: (i) Pairs with sum 8 are (2,6), (3,5), (4,4), (5,3), (6,2) → 5 outcomes ⇒ P = 5/36.",
+      "Step 3: (ii) Maximum possible sum is 12, so sum 13 is impossible ⇒ P = 0.",
+      "Step 4: (iii) Every pair has sum ≤ 12 (sure event) ⇒ P = 36/36 = 1."
+    ]
+  }
+]
