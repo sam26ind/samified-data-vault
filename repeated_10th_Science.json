@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "rep_10s_001",
+    "chapterName": "Chemical Reactions and Equations",
+    "questionText": "What is a balanced chemical equation? Why should chemical equations be balanced? Balance the equation: Fe + H₂O → Fe₃O₄ + H₂.",
+    "mathExpression": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "3Fe + 4H₂O → Fe₃O₄ + 4H₂ (obeys Law of Conservation of Mass).",
+    "explanationSteps": [
+      "Step 1: A balanced chemical equation has an equal number of atoms of each element on both the reactant and product sides.",
+      "Step 2: Chemical equations must be balanced to satisfy the Law of Conservation of Mass, which states that mass can neither be created nor destroyed in a chemical reaction.",
+      "Step 3: Balance Fe by placing 3 before Fe, balance O by placing 4 before H₂O, and balance H by placing 4 before H₂.",
+      "Step 4: Final balanced equation: 3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)."
+    ]
+  },
+  {
+    "id": "rep_10s_002",
+    "chapterName": "Chemical Reactions and Equations",
+    "questionText": "Why is respiration considered an exothermic reaction? Explain with its balanced chemical equation.",
+    "mathExpression": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Glucose breaks down with oxygen to release energy, making it exothermic.",
+    "explanationSteps": [
+      "Step 1: During digestion, carbohydrates in food are broken down into glucose (C₆H₁₂O₆).",
+      "Step 2: In cells, glucose combines with oxygen to form carbon dioxide, water, and releases heat energy required for life processes.",
+      "Step 3: Because energy is released during this process, respiration is classified as an exothermic reaction.",
+      "Step 4: Equation: C₆H₁₂O₆(aq) + 6O₂(aq) → 6CO₂(aq) + 6H₂O(l) + Energy."
+    ]
+  },
+  {
+    "id": "rep_10s_003",
+    "chapterName": "Chemical Reactions and Equations",
+    "questionText": "Write one equation each for decomposition reactions where energy is supplied in the form of heat, light, and electricity.",
+    "mathExpression": "CaCO₃ → CaO + CO₂ | 2AgCl → 2Ag + Cl₂ | 2H₂O → 2H₂ + O₂",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Thermal: CaCO₃; Photolytic: 2AgCl; Electrolytic: 2H₂O.",
+    "explanationSteps": [
+      "Step 1: Thermal decomposition (Heat): CaCO₃(s) —(Heat)→ CaO(s) + CO₂(g).",
+      "Step 2: Photolytic decomposition (Sunlight): 2AgCl(s) —(Sunlight)→ 2Ag(s) + Cl₂(g).",
+      "Step 3: Electrolytic decomposition (Electricity): 2H₂O(l) —(Electricity)→ 2H₂(g) + O₂(g)."
+    ]
+  },
+  {
+    "id": "rep_10s_004",
+    "chapterName": "Chemical Reactions and Equations",
+    "questionText": "Define a redox reaction. Identify the substance oxidised, substance reduced, oxidising agent, and reducing agent in: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂.",
+    "mathExpression": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Oxidised: HCl; Reduced: MnO₂; Oxidising agent: MnO₂; Reducing agent: HCl.",
+    "explanationSteps": [
+      "Step 1: A redox reaction is a chemical reaction in which oxidation and reduction occur simultaneously.",
+      "Step 2: HCl loses hydrogen to form Cl₂, so HCl is oxidised and acts as the reducing agent.",
+      "Step 3: MnO₂ loses oxygen to form MnCl₂, so MnO₂ is reduced and acts as the oxidising agent."
+    ]
+  },
+  {
+    "id": "rep_10s_005",
+    "chapterName": "Acids, Bases and Salts",
+    "questionText": "What is the Chlor-Alkali process? Write the balanced chemical equation and name the products obtained at the anode and cathode.",
+    "mathExpression": "2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Anode: Cl₂; Cathode: H₂; Near cathode: NaOH solution.",
+    "explanationSteps": [
+      "Step 1: When electricity is passed through an aqueous solution of sodium chloride (brine), it decomposes to form sodium hydroxide, chlorine gas, and hydrogen gas.",
+      "Step 2: It is called the chlor-alkali process because of the products formed: 'chlor' for chlorine and 'alkali' for sodium hydroxide.",
+      "Step 3: Balanced equation: 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g).",
+      "Step 4: Chlorine gas (Cl₂) is released at the anode, hydrogen gas (H₂) at the cathode, and NaOH is formed near the cathode."
+    ]
+  },
+  {
+    "id": "rep_10s_006",
+    "chapterName": "Acids, Bases and Salts",
+    "questionText": "Write the chemical name, chemical formula, preparation equation, and two uses of Plaster of Paris (POP).",
+    "mathExpression": "CaSO₄·2H₂O —(373 K)→ CaSO₄·½H₂O + 1½H₂O",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Calcium sulphate hemihydrate (CaSO₄·½H₂O); used for fracture casts and smooth walls.",
+    "explanationSteps": [
+      "Step 1: Chemical name: Calcium sulphate hemihydrate. Formula: CaSO₄·½H₂O.",
+      "Step 2: Preparation: Heating gypsum (CaSO₄·2H₂O) carefully at 373 K removes 1½ molecules of water: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O.",
+      "Step 3: Uses: (i) Used by doctors as a plaster to support fractured bones in the right position. (ii) Used for making toys, decorative statues, and smoothing wall surfaces."
+    ]
+  },
+  {
+    "id": "rep_10s_007",
+    "chapterName": "Acids, Bases and Salts",
+    "questionText": "Write the chemical formula and two important uses each of: (i) Baking Soda, (ii) Washing Soda, and (iii) Bleaching Powder.",
+    "mathExpression": "NaHCO₃ | Na₂CO₃·10H₂O | CaOCl₂",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Baking Soda: NaHCO₃; Washing Soda: Na₂CO₃·10H₂O; Bleaching Powder: CaOCl₂.",
+    "explanationSteps": [
+      "Step 1: Baking Soda (NaHCO₃): Used in baking powder to make cakes soft/spongy, and as an antacid to neutralize excess stomach acid.",
+      "Step 2: Washing Soda (Na₂CO₃·10H₂O): Used in glass, soap, and paper industries, and for removing permanent hardness of water.",
+      "Step 3: Bleaching Powder (CaOCl₂): Used for disinfecting drinking water to make it germ-free, and for bleaching cotton and linen in the textile industry."
+    ]
+  },
+  {
+    "id": "rep_10s_008",
+    "chapterName": "Acids, Bases and Salts",
+    "questionText": "Why should an acid be added to water and not water to an acid while diluting a concentrated acid?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Dilution is highly exothermic; adding water to acid can cause violent splashing and burns.",
+    "explanationSteps": [
+      "Step 1: Dissolving an acid in water is a highly exothermic process that releases a large amount of heat.",
+      "Step 2: If water is added to concentrated acid, the sudden heat generated may cause the mixture to splash out and cause severe acid burns or crack the glass container.",
+      "Step 3: Therefore, acid must always be added slowly to water with constant stirring so the water absorbs the heat safely."
+    ]
+  },
+  {
+    "id": "rep_10s_009",
+    "chapterName": "Metals and Non-Metals",
+    "questionText": "What are amphoteric oxides? Give two examples with balanced chemical equations showing their reaction with an acid and a base.",
+    "mathExpression": "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O | Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Metal oxides reacting with both acids and bases (e.g., Al₂O₃, ZnO).",
+    "explanationSteps": [
+      "Step 1: Amphoteric oxides are metal oxides that react with both acids and bases to produce salts and water.",
+      "Step 2: Two common examples are Aluminium oxide (Al₂O₃) and Zinc oxide (ZnO).",
+      "Step 3: With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O.",
+      "Step 4: With base: Al₂O₃ + 2NaOH → 2NaAlO₂ (Sodium aluminate) + H₂O."
+    ]
+  },
+  {
+    "id": "rep_10s_010",
+    "chapterName": "Metals and Non-Metals",
+    "questionText": "Differentiate between roasting and calcination with one balanced chemical equation for each.",
+    "mathExpression": "2ZnS + 3O₂ → 2ZnO + 2SO₂ | ZnCO₃ → ZnO + CO₂",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Roasting heats sulphide ores in excess air; calcination heats carbonate ores in limited air.",
+    "explanationSteps": [
+      "Step 1: Roasting is heating a sulphide ore strongly in the presence of excess air to convert it into its oxide.",
+      "Step 2: Equation for roasting: 2ZnS(s) + 3O₂(g) —(Heat)→ 2ZnO(s) + 2SO₂(g).",
+      "Step 3: Calcination is heating a carbonate ore strongly in limited air or absence of air to convert it into its oxide.",
+      "Step 4: Equation for calcination: ZnCO₃(s) —(Heat)→ ZnO(s) + CO₂(g)."
+    ]
+  },
+  {
+    "id": "rep_10s_011",
+    "chapterName": "Metals and Non-Metals",
+    "questionText": "Explain the formation of Magnesium Chloride (MgCl₂) by electron transfer and state two characteristic properties of ionic compounds.",
+    "mathExpression": "Mg → Mg²⁺ + 2e⁻ | 2Cl + 2e⁻ → 2Cl⁻",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Mg loses 2e⁻ to two Cl atoms; ionic compounds have high melting points and conduct in molten/aqueous state.",
+    "explanationSteps": [
+      "Step 1: Magnesium (2, 8, 2) loses 2 valence electrons to achieve a stable octet and forms Mg²⁺.",
+      "Step 2: Each Chlorine atom (2, 8, 7) gains 1 electron to form Cl⁻; two Cl atoms accept the 2 electrons from Mg to form MgCl₂.",
+      "Step 3: Properties: (i) High melting and boiling points due to strong electrostatic attraction between ions. (ii) Conduct electricity in molten state or aqueous solution (not in solid state)."
+    ]
+  },
+  {
+    "id": "rep_10s_012",
+    "chapterName": "Metals and Non-Metals",
+    "questionText": "Explain the electrolytic refining of copper with a neat description of anode, cathode, electrolyte, and anode mud.",
+    "mathExpression": "Anode: Cu → Cu²⁺ + 2e⁻ | Cathode: Cu²⁺ + 2e⁻ → Cu",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Anode: impure Cu; Cathode: pure Cu strip; Electrolyte: acidified CuSO₄.",
+    "explanationSteps": [
+      "Step 1: Setup: Impure copper rod is made the anode (+), a thin strip of pure copper is the cathode (-), and acidified copper sulphate (CuSO₄) solution is the electrolyte.",
+      "Step 2: On passing current, pure copper from the anode dissolves into the electrolyte as Cu²⁺ ions, and an equivalent amount of pure copper deposits on the cathode.",
+      "Step 3: Soluble impurities stay in the solution, while insoluble impurities settle below the anode as 'anode mud'."
+    ]
+  },
+  {
+    "id": "rep_10s_013",
+    "chapterName": "Carbon and its Compounds",
+    "questionText": "Why does carbon form a very large number of compounds? Explain its two unique versatile properties.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Catenation (self-linking) and Tetravalency (valency of 4).",
+    "explanationSteps": [
+      "Step 1: Catenation: Carbon has the unique ability to form strong covalent bonds with other carbon atoms, producing long straight chains, branched chains, and rings.",
+      "Step 2: Tetravalency: With 4 valence electrons, carbon can bond with four other carbon atoms or monovalent atoms like H, O, N, S, and Cl.",
+      "Step 3: Carbon's small atomic size allows its nucleus to hold shared electron pairs tightly, making C–C bonds exceptionally strong and stable."
+    ]
+  },
+  {
+    "id": "rep_10s_014",
+    "chapterName": "Carbon and its Compounds",
+    "questionText": "What is a homologous series? State any three characteristics of a homologous series.",
+    "mathExpression": "Successive difference = -CH₂- (14 u)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Series with same functional group, differing by -CH₂- (14 u) and similar chemical properties.",
+    "explanationSteps": [
+      "Step 1: A homologous series is a series of organic compounds having the same functional group and general formula, where any two consecutive members differ by a -CH₂- unit.",
+      "Step 2: Characteristic 1: Adjacent members differ in molecular mass by 14 u.",
+      "Step 3: Characteristic 2: All members show similar chemical properties because they share the same functional group.",
+      "Step 4: Characteristic 3: Physical properties like melting point and boiling point show a regular gradation as molecular mass increases."
+    ]
+  },
+  {
+    "id": "rep_10s_015",
+    "chapterName": "Carbon and its Compounds",
+    "questionText": "Explain esterification and saponification reactions with balanced chemical equations.",
+    "mathExpression": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Esterification forms sweet-smelling ester; saponification hydrolyses ester with NaOH to make soap.",
+    "explanationSteps": [
+      "Step 1: Esterification: Ethanoic acid reacts with ethanol in the presence of an acid catalyst (conc. H₂SO₄) to form a sweet-smelling ester (ethyl ethanoate) and water.",
+      "Step 2: Equation: CH₃COOH + C₂H₅OH —(Acid)→ CH₃COOC₂H₅ + H₂O.",
+      "Step 3: Saponification: Treating an ester with sodium hydroxide (NaOH) converts it back into alcohol and the sodium salt of carboxylic acid (used in soap making).",
+      "Step 4: Equation: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa."
+    ]
+  },
+  {
+    "id": "rep_10s_016",
+    "chapterName": "Carbon and its Compounds",
+    "questionText": "Explain the cleansing action of soap by describing micelle formation. Why do soaps not work effectively in hard water?",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hydrophobic tails trap oil inside micelles; Ca²⁺/Mg²⁺ in hard water form insoluble scum with soap.",
+    "explanationSteps": [
+      "Step 1: A soap molecule has two ends: a hydrophilic (water-loving) ionic head and a hydrophobic (water-repelling) hydrocarbon tail.",
+      "Step 2: In water, soap molecules cluster around oily dirt such that hydrophobic tails point inward towards the oil droplet and ionic heads face outward towards water, forming a spherical structure called a micelle.",
+      "Step 3: The dirt trapped at the centre of the micelle stays suspended in water and rinses away easily.",
+      "Step 4: Hard water contains dissolved Ca²⁺ and Mg²⁺ ions, which react with soap to form an insoluble precipitate called scum instead of lather."
+    ]
+  },
+  {
+    "id": "rep_10s_017",
+    "chapterName": "Life Processes",
+    "questionText": "Write the three main events that occur during photosynthesis along with its balanced chemical equation.",
+    "mathExpression": "6CO₂ + 12H₂O —(Sunlight/Chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Light absorption, water photolysis/energy conversion, and CO₂ reduction to carbohydrate.",
+    "explanationSteps": [
+      "Step 1: Event 1: Absorption of light energy by chlorophyll.",
+      "Step 2: Event 2: Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen.",
+      "Step 3: Event 3: Reduction of carbon dioxide to carbohydrates (glucose).",
+      "Step 4: Equation: 6CO₂ + 12H₂O —(Sunlight, Chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O."
+    ]
+  },
+  {
+    "id": "rep_10s_018",
+    "chapterName": "Life Processes",
+    "questionText": "Explain the breakdown of glucose by various pathways (aerobic, anaerobic in yeast, and lack of oxygen in human muscle cells).",
+    "mathExpression": "Glucose (6C) → Pyruvate (3C) → CO₂+H₂O / Ethanol+CO₂ / Lactic acid",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Aerobic: CO₂+H₂O+High Energy; Yeast: Ethanol+CO₂; Muscle: Lactic acid.",
+    "explanationSteps": [
+      "Step 1: In the cytoplasm, 6-carbon glucose first breaks down into two 3-carbon pyruvate molecules.",
+      "Step 2: Aerobic respiration (in mitochondria, presence of O₂): Pyruvate breaks down into CO₂ + H₂O + large amount of energy.",
+      "Step 3: Anaerobic respiration in yeast (absence of O₂): Pyruvate converts into Ethanol + CO₂ + small energy.",
+      "Step 4: Lack of oxygen in human muscle cells: Pyruvate converts into Lactic acid (3C) + small energy, causing muscle cramps."
+    ]
+  },
+  {
+    "id": "rep_10s_019",
+    "chapterName": "Life Processes",
+    "questionText": "What is double circulation in human beings? Why is it necessary in birds and mammals?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Blood passes through the heart twice per cycle; keeps oxygenated & deoxygenated blood separate for high energy needs.",
+    "explanationSteps": [
+      "Step 1: Double circulation means blood passes through the human heart twice during one complete cycle of the body (pulmonary circulation and systemic circulation).",
+      "Step 2: The right side of the heart pumps deoxygenated blood to the lungs, while the left side pumps oxygenated blood to the rest of the body.",
+      "Step 3: Necessity: Separation prevents mixing of oxygenated and deoxygenated blood, ensuring highly efficient oxygen supply needed by warm-blooded animals (birds and mammals) to maintain constant body temperature."
+    ]
+  },
+  {
+    "id": "rep_10s_020",
+    "chapterName": "Life Processes",
+    "questionText": "Describe the structure and functioning of a nephron in urine formation.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Filtration at glomerulus, selective reabsorption in tubule, secretion into collecting duct.",
+    "explanationSteps": [
+      "Step 1: Each nephron consists of a cup-shaped Bowman's capsule enclosing a cluster of blood capillaries called the glomerulus, followed by a long coiled tubule leading to a collecting duct.",
+      "Step 2: Glomerular Filtration: Nitrogenous wastes (urea, uric acid), glucose, amino acids, salts, and water are filtered from blood into Bowman's capsule.",
+      "Step 3: Selective Reabsorption: As filtrate moves along the tubule, useful substances like glucose, amino acids, salts, and major water are selectively reabsorbed back into surrounding blood capillaries.",
+      "Step 4: Collecting Duct: Remaining liquid (urine) flows into the collecting duct, ureters, and urinary bladder for excretion."
+    ]
+  },
+  {
+    "id": "rep_10s_021",
+    "chapterName": "Control and Coordination",
+    "questionText": "What is a reflex arc? Trace the sequence of events when you accidentally touch a hot object.",
+    "mathExpression": "Receptor → Sensory Neuron → Spinal Cord → Motor Neuron → Effector",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Stimulus → Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector muscle.",
+    "explanationSteps": [
+      "Step 1: A reflex arc is the neural pathway taken by nerve impulses during a sudden, involuntary reflex action.",
+      "Step 2: Heat receptors in the skin detect the stimulus and send an electrical impulse via the sensory neuron to the spinal cord.",
+      "Step 3: A relay neuron in the spinal cord immediately transmits the signal to a motor neuron.",
+      "Step 4: The motor neuron signals the effector (arm muscle) to contract and pull the hand away instantly."
+    ]
+  },
+  {
+    "id": "rep_10s_022",
+    "chapterName": "Control and Coordination",
+    "questionText": "Name the major plant hormones (phytohormones) and state one function of each: Auxin, Gibberellin, Cytokinin, and Abscisic Acid.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Auxin: cell elongation/phototropism; Gibberellin: stem growth; Cytokinin: cell division; ABA: inhibits growth/wilting.",
+    "explanationSteps": [
+      "Step 1: Auxin: Promotes cell elongation at shoot tips and controls phototropism (bending of shoots toward light).",
+      "Step 2: Gibberellins: Help in the growth of the stem and seed germination.",
+      "Step 3: Cytokinins: Promote rapid cell division, especially in fruits and seeds.",
+      "Step 4: Abscisic Acid (ABA): Acts as a growth inhibitor and causes wilting of leaves during stress."
+    ]
+  },
+  {
+    "id": "rep_10s_023",
+    "chapterName": "Control and Coordination",
+    "questionText": "How does adrenaline prepare our body to deal with an emergency situation? Why is the use of iodised salt advisable?",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Adrenaline increases heart rate/breathing for 'fight or flight'; iodine is essential for thyroxin to prevent goitre.",
+    "explanationSteps": [
+      "Step 1: Adrenaline (secreted by adrenal glands) increases heartbeat rate, supplying more oxygen to skeletal muscles.",
+      "Step 2: It diverts blood away from the digestive system and skin toward muscles and increases breathing rate to prepare the body for 'fight or flight'.",
+      "Step 3: Iodine is essential for the thyroid gland to synthesize thyroxin hormone, which regulates carbohydrate, protein, and fat metabolism; its deficiency causes goitre (swollen neck)."
+    ]
+  },
+  {
+    "id": "rep_10s_024",
+    "chapterName": "How do Organisms Reproduce?",
+    "questionText": "Differentiate between binary fission in Amoeba and multiple fission in Plasmodium. Why is vegetative propagation practised for growing some plants?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Binary fission splits into 2 cells; multiple fission produces many daughter cells simultaneously.",
+    "explanationSteps": [
+      "Step 1: Binary Fission (Amoeba): One parent cell divides into two equal daughter cells in any plane under favourable conditions.",
+      "Step 2: Multiple Fission (Plasmodium): One parent cell divides into many daughter cells simultaneously inside a protective cyst.",
+      "Step 3: Vegetative propagation produces flowers/fruits earlier than seed-grown plants, propagates seedless plants (banana, rose, jasmine), and produces genetically identical clones."
+    ]
+  },
+  {
+    "id": "rep_10s_025",
+    "chapterName": "How do Organisms Reproduce?",
+    "questionText": "Distinguish between self-pollination and cross-pollination. What happens to the ovule and ovary of a flower after fertilisation?",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Self: same flower; Cross: different flower; after fertilisation, ovule → seed and ovary → fruit.",
+    "explanationSteps": [
+      "Step 1: Self-pollination is the transfer of pollen grains from the anther to the stigma of the same flower.",
+      "Step 2: Cross-pollination is the transfer of pollen from the anther of one flower to the stigma of another flower via wind, water, or insects.",
+      "Step 3: Post-fertilisation changes: The fertilised ovule develops a tough coat and becomes a seed, while the ovary grows rapidly and ripens to form a fruit."
+    ]
+  },
+  {
+    "id": "rep_10s_026",
+    "chapterName": "How do Organisms Reproduce?",
+    "questionText": "Explain the role of the placenta in human reproduction. Why are testes located outside the abdominal cavity in the scrotum?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Placenta exchanges nutrients/O₂ and removes fetal wastes; scrotum keeps testes 2–3°C cooler for sperm formation.",
+    "explanationSteps": [
+      "Step 1: The placenta is a disc-like tissue embedded in the uterine wall containing villi on the embryo's side and blood spaces on the mother's side.",
+      "Step 2: It supplies glucose and oxygen from the mother's blood to the developing embryo and removes carbon dioxide and waste substances from the embryo.",
+      "Step 3: Sperm formation requires a temperature 2–3°C lower than normal body temperature, which is why testes are located outside the abdominal cavity in the scrotum."
+    ]
+  },
+  {
+    "id": "rep_10s_027",
+    "chapterName": "How do Organisms Reproduce?",
+    "questionText": "List four methods of contraception used by humans and state how adopting contraceptive methods helps in maintaining reproductive health.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Barrier (condoms), Oral pills, IUCD (Copper-T), Surgical (vasectomy/tubectomy).",
+    "explanationSteps": [
+      "Step 1: Mechanical/Barrier method (e.g., condoms): Physically prevents sperm from meeting the egg and protects against STDs.",
+      "Step 2: Hormonal/Chemical method (oral pills): Alters hormonal balance to prevent egg release (ovulation).",
+      "Step 3: Intra-Uterine Contraceptive Devices (IUCDs like Copper-T): Placed in the uterus to prevent implantation.",
+      "Step 4: Surgical methods (Vasectomy in males, Tubectomy in females): Permanently blocks sperm/egg transport. Contraception prevents unwanted pregnancies and protects maternal health."
+    ]
+  },
+  {
+    "id": "rep_10s_028",
+    "chapterName": "Heredity",
+    "questionText": "How did Mendel's experiments show that traits may be dominant or recessive? Show the F₁ and F₂ generations for a monohybrid cross between tall (TT) and short (tt) pea plants.",
+    "mathExpression": "F₂ Phenotypic = 3:1 | Genotypic = 1:2:1",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "F₁: All Tall (Tt); F₂: 3 Tall : 1 Short (TT : 2Tt : tt).",
+    "explanationSteps": [
+      "Step 1: Mendel crossed a pure tall pea plant (TT) with a pure dwarf pea plant (tt). All F₁ progeny were tall (Tt), proving tallness (T) is dominant over dwarfness (t).",
+      "Step 2: On self-pollinating F₁ (Tt × Tt), gametes T and t combined to yield F₂ genotypes: 1 TT (Tall), 2 Tt (Tall), and 1 tt (Short).",
+      "Step 3: The reappearance of short plants (tt) in F₂ proved that the recessive trait was present in F₁ but remained unexpressed unless both copies were recessive (tt).",
+      "Step 4: Ratios: Phenotypic ratio = 3 Tall : 1 Short; Genotypic ratio = 1 TT : 2 Tt : 1 tt."
+    ]
+  },
+  {
+    "id": "rep_10s_029",
+    "chapterName": "Heredity",
+    "questionText": "How is the sex of a newborn child determined in human beings? Explain with a flowchart.",
+    "mathExpression": "Mother (XX) × Father (XY) → 50% XX (Girl) : 50% XY (Boy)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Father's X or Y chromosome determines the child's sex (50% probability each).",
+    "explanationSteps": [
+      "Step 1: Humans have 23 pairs of chromosomes; the 23rd pair is the sex chromosome (XX in females, XY in males).",
+      "Step 2: All eggs produced by the mother carry an X chromosome, while 50% of the father's sperm carry X and 50% carry Y.",
+      "Step 3: If an X-bearing sperm fertilises the egg → XX (female child). If a Y-bearing sperm fertilises the egg → XY (male child).",
+      "Step 4: Thus, the sex of a child is determined purely by the chromosome inherited from the father."
+    ]
+  },
+  {
+    "id": "rep_10s_030",
+    "chapterName": "Heredity",
+    "questionText": "Explain Mendel's Law of Independent Assortment using a dihybrid cross between round yellow (RRYY) and wrinkled green (rryy) pea plants.",
+    "mathExpression": "F₂ Dihybrid Ratio = 9 : 3 : 3 : 1",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "F₁: All RrYy (Round Yellow); F₂ phenotypic ratio = 9:3:3:1.",
+    "explanationSteps": [
+      "Step 1: Crossing pure Round Yellow (RRYY) with Wrinkled Green (rryy) gives all F₁ plants as Round Yellow (RrYy).",
+      "Step 2: Self-pollinating F₁ (RrYy × RrYy) produces 4 types of gametes (RY, Ry, rY, ry) and 16 combinations in F₂.",
+      "Step 3: F₂ shows 9 Round Yellow : 3 Round Green : 3 Wrinkled Yellow : 1 Wrinkled Green.",
+      "Step 4: Appearance of new combinations (Round Green and Wrinkled Yellow) proves seed shape and seed colour are inherited independently."
+    ]
+  },
+  {
+    "id": "rep_10s_031",
+    "chapterName": "Light - Reflection and Refraction",
+    "questionText": "An object 4 cm in size is placed at 25 cm in front of a concave mirror of focal length 15 cm. At what distance from the mirror should a screen be placed to obtain a sharp image? Find the nature and size of the image.",
+    "mathExpression": "1/v + 1/u = 1/f | m = h'/h = -v/u",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v = -37.5 cm; Real, inverted, enlarged (h' = -6 cm).",
+    "explanationSteps": [
+      "Step 1: By sign convention: h = +4 cm, u = -25 cm, f = -15 cm.",
+      "Step 2: Mirror formula: 1/v = 1/f - 1/u = 1/(-15) - 1/(-25) = -1/15 + 1/25 = (-5 + 3)/75 = -2/75 ⇒ v = -37.5 cm.",
+      "Step 3: Magnification: h'/h = -v/u ⇒ h'/4 = -(-37.5)/(-25) = -1.5 ⇒ h' = -6 cm.",
+      "Step 4: Place screen 37.5 cm in front of the mirror. The image is real, inverted, and enlarged (6 cm)."
+    ]
+  },
+  {
+    "id": "rep_10s_032",
+    "chapterName": "Light - Reflection and Refraction",
+    "questionText": "A concave lens has focal length of 15 cm. At what distance should the object from the lens be placed so that it forms an image at 10 cm from the lens? Also find the magnification produced by the lens.",
+    "mathExpression": "1/v - 1/u = 1/f | m = v/u",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "u = -30 cm; m = +1/3 (+0.33, virtual & erect).",
+    "explanationSteps": [
+      "Step 1: For a concave lens, focal length and virtual image distance are negative: f = -15 cm, v = -10 cm.",
+      "Step 2: Lens formula: 1/u = 1/v - 1/f = 1/(-10) - 1/(-15) = -1/10 + 1/15 = (-3 + 2)/30 = -1/30 ⇒ u = -30 cm.",
+      "Step 3: Magnification: m = v/u = (-10)/(-30) = +1/3 ≈ +0.33 (virtual, erect, diminished)."
+    ]
+  },
+  {
+    "id": "rep_10s_033",
+    "chapterName": "Light - Reflection and Refraction",
+    "questionText": "State the laws of refraction of light. Define absolute refractive index. Light enters from air to glass having refractive index 1.50; find the speed of light in glass (c = 3 × 10⁸ m/s).",
+    "mathExpression": "n = sin i / sin r = c / v",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v = 2 × 10⁸ m/s.",
+    "explanationSteps": [
+      "Step 1: First law: The incident ray, refracted ray, and normal to the interface at the point of incidence all lie in the same plane.",
+      "Step 2: Second law (Snell's Law): The ratio of sine of angle of incidence to sine of angle of refraction is constant (sin i / sin r = constant).",
+      "Step 3: Absolute refractive index n = c / v ⇒ v = c / n = (3 × 10⁸) / 1.50 = 2 × 10⁸ m/s."
+    ]
+  },
+  {
+    "id": "rep_10s_034",
+    "chapterName": "Light - Reflection and Refraction",
+    "questionText": "Define 1 dioptre of power of a lens. Find the focal length and nature of a lens of power -2.0 D.",
+    "mathExpression": "P = 1 / f (in metres)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "f = -0.5 m (-50 cm); Concave (diverging) lens.",
+    "explanationSteps": [
+      "Step 1: 1 dioptre (1 D) is the power of a lens whose focal length is 1 metre.",
+      "Step 2: Using f = 1 / P = 1 / (-2.0) = -0.5 m = -50 cm.",
+      "Step 3: Since the focal length is negative, the lens is a concave (diverging) lens."
+    ]
+  },
+  {
+    "id": "rep_10s_035",
+    "chapterName": "Light - Reflection and Refraction",
+    "questionText": "Why do we prefer a convex mirror as a rear-view mirror in vehicles? State two uses of concave mirrors.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Convex mirrors give an erect, diminished image with a wider field of view.",
+    "explanationSteps": [
+      "Step 1: Convex mirrors always form a virtual, erect, and diminished image regardless of object distance.",
+      "Step 2: Because they curve outward, they provide a much wider field of view, enabling drivers to see traffic across a large area behind them.",
+      "Step 3: Uses of concave mirrors: (i) Used in torches, searchlights, and vehicle headlights to produce parallel beams. (ii) Used by dentists and as shaving mirrors to get enlarged erect images."
+    ]
+  },
+  {
+    "id": "rep_10s_036",
+    "chapterName": "The Human Eye and the Colourful World",
+    "questionText": "What is myopia (near-sightedness)? State its two causes and explain how it is corrected. A myopic person has a far point of 80 cm; find the power of the lens required.",
+    "mathExpression": "1/f = 1/v - 1/u | P = 1/f",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Corrected by concave lens; f = -0.8 m, P = -1.25 D.",
+    "explanationSteps": [
+      "Step 1: Myopia is a defect where a person can see nearby objects clearly but cannot see distant objects distinctly; the image forms in front of the retina.",
+      "Step 2: Two causes: (i) Excessive curvature of the eye lens. (ii) Elongation of the eyeball.",
+      "Step 3: Correction: Use a concave lens of suitable power. Here u = -∞, v = -80 cm = -0.8 m.",
+      "Step 4: 1/f = 1/(-0.8) - 1/(-∞) ⇒ f = -0.8 m ⇒ Power P = 1 / (-0.8) = -1.25 D."
+    ]
+  },
+  {
+    "id": "rep_10s_037",
+    "chapterName": "The Human Eye and the Colourful World",
+    "questionText": "Why do stars twinkle whereas planets do not? Explain with reference to atmospheric refraction.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Stars act as point sources undergoing fluctuating atmospheric refraction; planets are extended sources whose variations average to zero.",
+    "explanationSteps": [
+      "Step 1: Stars are very far away and act as point-sized sources of light.",
+      "Step 2: As starlight enters Earth's atmosphere, continuously changing refractive index of air layers bends the light, causing the apparent position and brightness to fluctuate (twinkling).",
+      "Step 3: Planets are much closer and act as a collection of many point-sized sources (extended source), so individual brightness fluctuations average out to zero and they do not twinkle."
+    ]
+  },
+  {
+    "id": "rep_10s_038",
+    "chapterName": "The Human Eye and the Colourful World",
+    "questionText": "Why does the clear sky appear blue, and why does the sky appear dark instead of blue to an astronaut in space?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Air molecules scatter shorter blue wavelengths strongly; space has no atmosphere to scatter light.",
+    "explanationSteps": [
+      "Step 1: Fine air molecules and particles in the atmosphere are smaller than the wavelength of visible light.",
+      "Step 2: They scatter shorter-wavelength blue light much more strongly than longer-wavelength red light, making the sky appear blue.",
+      "Step 3: In outer space, there is no atmosphere and hence no scattering of sunlight; therefore, the sky appears dark to astronauts."
+    ]
+  },
+  {
+    "id": "rep_10s_039",
+    "chapterName": "Electricity",
+    "questionText": "State Ohm's Law. List the factors on which the resistance of a metallic conductor depends and define resistivity with its SI unit.",
+    "mathExpression": "V = IR | R = ρ(l / A)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "V ∝ I at constant temperature; R depends on length, area, material, and temperature; SI unit of ρ is Ω·m.",
+    "explanationSteps": [
+      "Step 1: Ohm's Law: At constant temperature, the potential difference (V) across the ends of a metallic wire is directly proportional to the current (I) flowing through it (V = IR).",
+      "Step 2: Resistance depends on: (i) Length of conductor (R ∝ l), (ii) Cross-sectional area (R ∝ 1/A), (iii) Nature of material, and (iv) Temperature.",
+      "Step 3: Resistivity (ρ = RA/l) is the resistance of a conductor of unit length and unit cross-sectional area; its SI unit is ohm-metre (Ω·m)."
+    ]
+  },
+  {
+    "id": "rep_10s_040",
+    "chapterName": "Electricity",
+    "questionText": "Derive the expression for equivalent resistance of three resistors R₁, R₂, and R₃ connected in parallel. State two advantages of connecting household appliances in parallel.",
+    "mathExpression": "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃; each appliance gets full voltage and operates independently.",
+    "explanationSteps": [
+      "Step 1: In parallel, potential difference V across each resistor is identical, while total current divides: I = I₁ + I₂ + I₃.",
+      "Step 2: By Ohm's Law: I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃, and I = V/Rₚ.",
+      "Step 3: Substituting gives V/Rₚ = V/R₁ + V/R₂ + V/R₃ ⇒ 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃.",
+      "Step 4: Household advantages: (i) Each appliance receives full 220 V supply and has its own switch. (ii) If one appliance fails, others keep working uninterrupted."
+    ]
+  },
+  {
+    "id": "rep_10s_041",
+    "chapterName": "Electricity",
+    "questionText": "State Joule's Law of Heating. An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 seconds.",
+    "mathExpression": "H = I²Rt",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "15,000 J (15 kJ).",
+    "explanationSteps": [
+      "Step 1: Joule's Law of Heating states that heat produced in a resistor is directly proportional to (i) square of current (I²), (ii) resistance (R), and (iii) time (t): H = I²Rt.",
+      "Step 2: Given: I = 5 A, R = 20 Ω, t = 30 s.",
+      "Step 3: Substitute: H = (5)² × 20 × 30 = 25 × 600 = 15,000 J = 15 kJ."
+    ]
+  },
+  {
+    "id": "rep_10s_042",
+    "chapterName": "Electricity",
+    "questionText": "How can three resistors of resistances 2 Ω, 3 Ω, and 6 Ω be connected to give a total resistance of: (a) 4 Ω, and (b) 1 Ω?",
+    "mathExpression": "R_eq(a) = 2 + (3‖6) = 4 Ω | R_eq(b) = 2‖3‖6 = 1 Ω",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(a) 3 Ω & 6 Ω in parallel, then in series with 2 Ω; (b) All three in parallel.",
+    "explanationSteps": [
+      "Step 1: Part (a) for 4 Ω: Connect 3 Ω and 6 Ω in parallel: 1/Rₚ = 1/3 + 1/6 = 3/6 = 1/2 ⇒ Rₚ = 2 Ω.",
+      "Step 2: Connect this 2 Ω combination in series with the 2 Ω resistor: R_total = 2 + 2 = 4 Ω.",
+      "Step 3: Part (b) for 1 Ω: Connect all three in parallel: 1/R_total = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 6/6 = 1 ⇒ R_total = 1 Ω."
+    ]
+  },
+  {
+    "id": "rep_10s_043",
+    "chapterName": "Electricity",
+    "questionText": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of the energy to operate it for 30 days at ₹3.00 per kWh?",
+    "mathExpression": "E = P × t (in kWh)",
+    "years": [
+      2018,
+      2021,
+      2023
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "₹288",
+    "explanationSteps": [
+      "Step 1: Total time in 30 days = 8 hours/day × 30 days = 240 hours.",
+      "Step 2: Total energy consumed = Power × Time = 400 W × 240 h = 96,000 Wh = 96 kWh (units).",
+      "Step 3: Total cost = 96 kWh × ₹3.00/kWh = ₹288."
+    ]
+  },
+  {
+    "id": "rep_10s_044",
+    "chapterName": "Magnetic Effects of Electric Current",
+    "questionText": "List four properties of magnetic field lines. Why do two magnetic field lines never intersect each other?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Closed curves (N→S outside, S→N inside); intersection would imply two field directions at one point, which is impossible.",
+    "explanationSteps": [
+      "Step 1: Magnetic field lines are closed continuous curves: outside a magnet they run from North to South pole, and inside from South to North pole.",
+      "Step 2: Closer spacing (crowding) of field lines near the poles indicates a stronger magnetic field.",
+      "Step 3: The tangent at any point on a field line gives the direction of the magnetic field at that point.",
+      "Step 4: Two field lines never intersect because if they did, a compass needle placed at the point of intersection would point in two directions simultaneously, which is impossible."
+    ]
+  },
+  {
+    "id": "rep_10s_045",
+    "chapterName": "Magnetic Effects of Electric Current",
+    "questionText": "What is a solenoid? How does a current-carrying solenoid behave like a bar magnet? How can the strength of its magnetic field be increased?",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Coil of many circular turns; uniform parallel field inside; increase current, turns, or insert soft iron core.",
+    "explanationSteps": [
+      "Step 1: A solenoid is a coil of many closely wound circular turns of insulated copper wire wrapped in the shape of a cylinder.",
+      "Step 2: When current flows, one end behaves as a magnetic North pole and the other as a South pole, with uniform parallel field lines inside—matching a bar magnet.",
+      "Step 3: Strength can be increased by: (i) Increasing the number of turns per unit length, (ii) Increasing the current, and (iii) Inserting a soft iron core inside the solenoid."
+    ]
+  },
+  {
+    "id": "rep_10s_046",
+    "chapterName": "Magnetic Effects of Electric Current",
+    "questionText": "State Fleming's Left-Hand Rule. What is the function of an earth wire in domestic electric circuits?",
+    "mathExpression": "Thumb = Force | Forefinger = Field | Middle finger = Current",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Left-hand mutually perpendicular fingers give Force, Field, Current; earth wire prevents electric shock from leakage.",
+    "explanationSteps": [
+      "Step 1: Fleming's Left-Hand Rule: Stretch the thumb, forefinger, and middle finger of the left hand mutually perpendicular to each other.",
+      "Step 2: If the forefinger points in the direction of magnetic field and middle finger in the direction of current, the thumb points in the direction of force (motion) on the conductor.",
+      "Step 3: Earth wire provides a low-resistance path to the ground for any leaked current on metallic appliances, keeping the user safe from severe electric shock."
+    ]
+  },
+  {
+    "id": "rep_10s_047",
+    "chapterName": "Magnetic Effects of Electric Current",
+    "questionText": "Distinguish between overloading and short-circuiting in domestic electric circuits. How does an electric fuse protect appliances?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Short-circuit: live touches neutral; Overloading: excess current from too many appliances; fuse melts to break circuit.",
+    "explanationSteps": [
+      "Step 1: Short-circuiting occurs when damaged insulation allows the live wire and neutral wire to come into direct contact, causing resistance to drop and current to surge abruptly.",
+      "Step 2: Overloading happens when too many high-power appliances are connected to a single socket or due to an accidental hike in supply voltage.",
+      "Step 3: An electric fuse contains a low-melting-point wire connected in series with the live wire; during excess current, Joule heating melts the fuse wire and breaks the circuit immediately."
+    ]
+  },
+  {
+    "id": "rep_10s_048",
+    "chapterName": "Our Environment",
+    "questionText": "What is the 10% Law of energy flow in an ecosystem? If 10,000 J of solar energy falls on green plants, calculate the energy available at the third trophic level.",
+    "mathExpression": "Plants (1% of Sun) → 100 J → Herbivores (10 J) → Carnivores (1 J)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Only 10% energy transfers to the next trophic level; 1 J available at 3rd trophic level (or 100 J if plants hold 10,000 J).",
+    "explanationSteps": [
+      "Step 1: 10% Law (Lindeman's Law): Only 10% of the energy available at one trophic level is transferred to the next higher trophic level; 90% is lost as heat/metabolism.",
+      "Step 2: Green plants (1st trophic level) capture only 1% of incident sunlight: 1% of 10,000 J = 100 J.",
+      "Step 3: Herbivores (2nd trophic level) get 10% of 100 J = 10 J.",
+      "Step 4: Primary carnivores (3rd trophic level) get 10% of 10 J = 1 J."
+    ]
+  },
+  {
+    "id": "rep_10s_049",
+    "chapterName": "Our Environment",
+    "questionText": "How is ozone formed in the upper atmosphere? Why is damage to the ozone layer a cause for concern, and what steps are taken to limit it?",
+    "mathExpression": "O₂ —(UV)→ O + O | O + O₂ → O₃",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "UV splits O₂ to form O₃; depletion causes skin cancer/cataracts; UNEP Montreal Protocol froze CFCs.",
+    "explanationSteps": [
+      "Step 1: Formation: High-energy UV radiation splits some O₂ molecules into free oxygen atoms (O), which then combine with molecular oxygen to form ozone: O + O₂ → O₃.",
+      "Step 2: Concern: The ozone layer shields Earth from harmful UV radiation; its depletion increases risks of skin cancer, cataracts, and crop damage.",
+      "Step 3: Control measure: Synthetic chemicals like CFCs (chlorofluorocarbons) deplete ozone; under the 1987 UNEP agreement (Montreal Protocol), countries froze CFC production and mandated CFC-free refrigerators."
+    ]
+  },
+  {
+    "id": "rep_10s_050",
+    "chapterName": "Our Environment",
+    "questionText": "What is biological magnification (biomagnification)? Why do human beings have the maximum concentration of harmful non-biodegradable chemicals in a food chain?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Progressive increase in non-biodegradable toxin concentration at each higher trophic level; humans sit at the top.",
+    "explanationSteps": [
+      "Step 1: Biological magnification is the progressive increase in the concentration of harmful non-biodegradable chemicals (like pesticides/DDT) at each successive trophic level of a food chain.",
+      "Step 2: Because these chemicals cannot be broken down or excreted easily, they accumulate inside organisms at each level.",
+      "Step 3: Since human beings occupy the top trophic level in most food chains, the maximum concentration of these chemicals accumulates in our bodies."
+    ]
+  }
+]
