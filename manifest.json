@@ -1,0 +1,20 @@
+{
+  "notice": {
+    "id": "notice_2026_12_01",
+    "enabled": true,
+    "accent": "cyan",
+    "title": "2027 Board Prep Live",
+    "message": "Top 50 Most Repeated Class 10 Maths PYQs & MP Board sets are now live. Swipe down to sync!",
+    "actionLabel": "Watch Revision Video",
+    "actionUrl": "https://www.youtube.com/@SamifiedTutorial"
+  },
+  "examDates": {
+    "cbse": "2027-02-15",
+    "mp": "2027-02-10"
+  },
+  "versions": {
+    "repeated_10th_Mathematics.json": 1,
+    "cbse_10th_Mathematics.json": 1,
+    "mp_10th_Mathematics.json": 1
+  }
+}
