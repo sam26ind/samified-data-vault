@@ -1,0 +1,22 @@
+{
+  "qotd": {
+    "id": "qotd_1796492242888",
+    "date": "2026-12-05",
+    "className": "10th",
+    "subject": "Mathematics",
+    "chapterName": "Real Numbers",
+    "questionText": "Prove that √5 is an irrational number.",
+    "mathExpression": "√5 = p/q (p, q co-prime)",
+    "exactAnswer": "Hence, √5 is irrational.",
+    "explanationSteps": [
+      "Step 1: Assume to the contrary that √5 is rational, so √5 = p/q where p and q are co-prime integers and q ≠ 0.",
+      "Step 2: Square both sides to get p² = 5q², which proves 5 divides p² and therefore 5 divides p.",
+      "Step 3: Let p = 5k. Substituting gives 25k² = 5q² ⇒ q² = 5k², so 5 also divides q.",
+      "Step 4: This contradicts that p and q are co-prime. Hence, √5 is irrational."
+    ],
+    "marks": 3,
+    "organization": "Samified QOTD"
+  },
+  "tasks": [],
+  "updatedAt": "2026-12-05T23:07:23.697339"
+}
