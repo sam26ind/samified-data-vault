@@ -1,0 +1,13 @@
+{
+  "pass3Day": {
+    "enabled": false,
+    "codeHash": "72cba71635de8b1c215be38cf0336ecf6e71e2a367e4d952d6daed757eabaf64"
+  },
+  "pass7Day": {
+    "enabled": true,
+    "codeHash": "6be7ed09d8d894b935a27fe22dfa365bcda8ef96bae6e74276acb701acaf882e"
+  },
+  "singleUseCodes": [],
+  "hashSchema": "sha256_salted_v1",
+  "updatedAt": "2026-12-07T12:45:19.881877Z"
+}
