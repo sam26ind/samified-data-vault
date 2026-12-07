@@ -7,7 +7,15 @@
     "enabled": true,
     "codeHash": "6be7ed09d8d894b935a27fe22dfa365bcda8ef96bae6e74276acb701acaf882e"
   },
-  "singleUseCodes": [],
+  "singleUseCodes": [
+    {
+      "codeHash": "eaff82c4c0b55dae40144fd82b1f4d6b8d4acd89049c4a1df6f0d03c477cc7a2",
+      "label": "SAM7D-****6VG3",
+      "days": 7,
+      "active": true,
+      "createdAt": "2026-12-07T12:45:27.436569Z"
+    }
+  ],
   "hashSchema": "sha256_salted_v1",
-  "updatedAt": "2026-12-07T12:45:19.881877Z"
+  "updatedAt": "2026-12-07T12:45:28.680121Z"
 }
