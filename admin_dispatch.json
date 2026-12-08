@@ -17,20 +17,6 @@
     "marks": 3,
     "organization": "Samified QOTD"
   },
-  "tasks": [
-    {
-      "id": "task_1796653166320",
-      "title": "Today' HOMEWORK",
-      "message": "Homework",
-      "className": "10th",
-      "subject": "Mathematics",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10m_002"
-      ],
-      "dueDate": "2026-12-07",
-      "createdAt": "2026-12-07T14:19:26.320366Z"
-    }
-  ],
-  "updatedAt": "2026-12-08T05:33:02.232528Z"
+  "tasks": [],
+  "updatedAt": "2026-12-08T05:36:45.874680Z"
 }
