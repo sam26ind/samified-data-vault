@@ -19,6 +19,21 @@
   },
   "tasks": [
     {
+      "id": "task_1796805101370",
+      "title": "Samified Tutorials Today's Assignment",
+      "message": "So.Science Imp Questions",
+      "className": "10th",
+      "subject": "Social Science",
+      "targetChapter": "Globalisation and the Indian Economy",
+      "taggedQuestionIds": [
+        "rep_10ss_049",
+        "rep_10ss_009",
+        "rep_10ss_050"
+      ],
+      "dueDate": "2026-12-09",
+      "createdAt": "2026-12-09T08:31:41.370204Z"
+    },
+    {
       "id": "task_1796708285921",
       "title": "Samified Tutorial Assignment",
       "message": "Practice these Important Questions for the Test",
@@ -34,5 +49,5 @@
       "createdAt": "2026-12-08T05:38:05.921789Z"
     }
   ],
-  "updatedAt": "2026-12-08T05:38:06.794390Z"
+  "updatedAt": "2026-12-09T08:31:42.330898Z"
 }
