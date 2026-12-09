@@ -1,18 +1,18 @@
 {
   "qotd": {
-    "id": "qotd_1796707981500",
-    "date": "2026-12-08",
+    "id": "qotd_1796805256647",
+    "date": "2026-12-09",
     "className": "10th",
-    "subject": "Mathematics",
-    "chapterName": "Real Numbers",
-    "questionText": "Prove that √5 is an irrational number.",
-    "mathExpression": "√5 = p/q (p, q co-prime)",
-    "exactAnswer": "Hence, √5 is irrational.",
+    "subject": "Science",
+    "chapterName": "Carbon and its Compounds",
+    "questionText": "Explain esterification and saponification reactions with balanced chemical equations.",
+    "mathExpression": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+    "exactAnswer": "Esterification forms sweet-smelling ester; saponification hydrolyses ester with NaOH to make soap.",
     "explanationSteps": [
-      "Step 1: Assume to the contrary that √5 is rational, so √5 = p/q where p and q are co-prime integers and q ≠ 0.",
-      "Step 2: Square both sides to get p² = 5q², which proves 5 divides p² and therefore 5 divides p.",
-      "Step 3: Let p = 5k. Substituting gives 25k² = 5q² ⇒ q² = 5k², so 5 also divides q.",
-      "Step 4: This contradicts that p and q are co-prime. Hence, √5 is irrational."
+      "Step 1: Esterification: Ethanoic acid reacts with ethanol in the presence of an acid catalyst (conc. H₂SO₄) to form a sweet-smelling ester (ethyl ethanoate) and water.",
+      "Step 2: Equation: CH₃COOH + C₂H₅OH —(Acid)→ CH₃COOC₂H₅ + H₂O.",
+      "Step 3: Saponification: Treating an ester with sodium hydroxide (NaOH) converts it back into alcohol and the sodium salt of carboxylic acid (used in soap making).",
+      "Step 4: Equation: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa."
     ],
     "marks": 3,
     "organization": "Samified QOTD"
@@ -49,5 +49,5 @@
       "createdAt": "2026-12-08T05:38:05.921789Z"
     }
   ],
-  "updatedAt": "2026-12-09T08:31:42.330898Z"
+  "updatedAt": "2026-12-09T08:34:17.470386Z"
 }
