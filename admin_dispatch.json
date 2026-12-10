@@ -16,6 +16,21 @@
     "marks": 3,
     "organization": "Samified QOTD"
   },
-  "tasks": [],
-  "updatedAt": "2026-12-10T20:32:47.849592Z"
+  "tasks": [
+    {
+      "id": "task_1796934868101",
+      "title": "AP",
+      "message": "Samified Tutorials 11 Dec Assignment",
+      "className": "10th",
+      "subject": "Mathematics",
+      "targetChapter": "Arithmetic Progression",
+      "taggedQuestionIds": [
+        "rep_10m_017",
+        "rep_10m_020"
+      ],
+      "dueDate": "2026-12-11",
+      "createdAt": "2026-12-10T20:34:28.101767Z"
+    }
+  ],
+  "updatedAt": "2026-12-10T20:34:29.213931Z"
 }
