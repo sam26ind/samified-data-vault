@@ -16,22 +16,6 @@
     "marks": 3,
     "organization": "Samified QOTD"
   },
-  "tasks": [
-    {
-      "id": "task_1796805101370",
-      "title": "Samified Tutorials Today's Assignment",
-      "message": "So.Science Imp Questions",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "Globalisation and the Indian Economy",
-      "taggedQuestionIds": [
-        "rep_10ss_049",
-        "rep_10ss_009",
-        "rep_10ss_050"
-      ],
-      "dueDate": "2026-12-09",
-      "createdAt": "2026-12-09T08:31:41.370204Z"
-    }
-  ],
-  "updatedAt": "2026-12-10T20:32:45.083047Z"
+  "tasks": [],
+  "updatedAt": "2026-12-10T20:32:47.849592Z"
 }
