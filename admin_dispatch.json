@@ -1,18 +1,17 @@
 {
   "qotd": {
-    "id": "qotd_1796805256647",
-    "date": "2026-12-09",
+    "id": "qotd_1796934484588",
+    "date": "2026-12-11",
     "className": "10th",
-    "subject": "Science",
-    "chapterName": "Carbon and its Compounds",
-    "questionText": "Explain esterification and saponification reactions with balanced chemical equations.",
-    "mathExpression": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
-    "exactAnswer": "Esterification forms sweet-smelling ester; saponification hydrolyses ester with NaOH to make soap.",
+    "subject": "Mathematics",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "If (1, 2), (4, y), (x, 6), and (3, 5) are the vertices of a parallelogram taken in order, find x and y.",
+    "mathExpression": "Midpoint(AC) = Midpoint(BD)",
+    "exactAnswer": "x = 6, y = 3",
     "explanationSteps": [
-      "Step 1: Esterification: Ethanoic acid reacts with ethanol in the presence of an acid catalyst (conc. H₂SO₄) to form a sweet-smelling ester (ethyl ethanoate) and water.",
-      "Step 2: Equation: CH₃COOH + C₂H₅OH —(Acid)→ CH₃COOC₂H₅ + H₂O.",
-      "Step 3: Saponification: Treating an ester with sodium hydroxide (NaOH) converts it back into alcohol and the sodium salt of carboxylic acid (used in soap making).",
-      "Step 4: Equation: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa."
+      "Step 1: Diagonals of a parallelogram bisect each other, so Midpoint of AC = Midpoint of BD.",
+      "Step 2: Equate x-coordinates: (1 + x)/2 = (4 + 3)/2 ⇒ 1 + x = 7 ⇒ x = 6.",
+      "Step 3: Equate y-coordinates: (2 + 6)/2 = (y + 5)/2 ⇒ 8 = y + 5 ⇒ y = 3."
     ],
     "marks": 3,
     "organization": "Samified QOTD"
@@ -49,5 +48,5 @@
       "createdAt": "2026-12-08T05:38:05.921789Z"
     }
   ],
-  "updatedAt": "2026-12-09T08:34:17.470386Z"
+  "updatedAt": "2026-12-10T20:28:05.387073Z"
 }
