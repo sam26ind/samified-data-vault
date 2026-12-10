@@ -31,22 +31,7 @@
       ],
       "dueDate": "2026-12-09",
       "createdAt": "2026-12-09T08:31:41.370204Z"
-    },
-    {
-      "id": "task_1796708285921",
-      "title": "Samified Tutorial Assignment",
-      "message": "Practice these Important Questions for the Test",
-      "className": "10th",
-      "subject": "Mathematics",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "mp_10m_001",
-        "mp_10m_002",
-        "cbse_10m_006"
-      ],
-      "dueDate": "2026-12-08",
-      "createdAt": "2026-12-08T05:38:05.921789Z"
     }
   ],
-  "updatedAt": "2026-12-10T20:28:05.387073Z"
+  "updatedAt": "2026-12-10T20:32:45.083047Z"
 }
