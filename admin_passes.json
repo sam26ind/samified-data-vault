@@ -5,9 +5,16 @@
   },
   "pass7Day": {
     "enabled": true,
-    "codeHash": "6be7ed09d8d894b935a27fe22dfa365bcda8ef96bae6e74276acb701acaf882e"
+    "codeHash": "275305353b935e8485cb04d957d93f4d6f46cd8e2ae4ddbe2ff26d13c3613101"
   },
   "singleUseCodes": [
+    {
+      "codeHash": "79d056d7b25d3a6e59f0dcf0b38f6d45451ec8d97d109dd38e76231cee3e5f69",
+      "label": "SAM7D-****FJML",
+      "days": 7,
+      "active": true,
+      "createdAt": "2026-12-11T10:46:56.113968Z"
+    },
     {
       "codeHash": "eaff82c4c0b55dae40144fd82b1f4d6b8d4acd89049c4a1df6f0d03c477cc7a2",
       "label": "SAM7D-****6VG3",
@@ -17,5 +24,5 @@
     }
   ],
   "hashSchema": "sha256_salted_v1",
-  "updatedAt": "2026-12-07T12:45:28.680121Z"
+  "updatedAt": "2026-12-11T10:46:56.882531Z"
 }
