@@ -23,6 +23,23 @@
   },
   "tasks": [
     {
+      "id": "task_1797072925865",
+      "title": "Maths Objectives",
+      "message": "Samfied Daily Assignment",
+      "className": "10th",
+      "subject": "Mathematics",
+      "targetChapter": "Coordinate Geometry",
+      "taggedQuestionIds": [
+        "cbse_bsc_430_1_1_q20",
+        "cbse_bsc_430_c_3_q5",
+        "cbse_std_30_1_1_q2",
+        "cbse_std_30_c_2_q7",
+        "cbse_bsc_430_c_3_q14"
+      ],
+      "dueDate": "2026-12-12",
+      "createdAt": "2026-12-12T10:55:25.865757Z"
+    },
+    {
       "id": "task_1796934868101",
       "title": "AP",
       "message": "Samified Tutorials 11 Dec Assignment",
@@ -37,5 +54,5 @@
       "createdAt": "2026-12-10T20:34:28.101767Z"
     }
   ],
-  "updatedAt": "2026-12-12T10:53:08.026427Z"
+  "updatedAt": "2026-12-12T10:55:26.457604Z"
 }
