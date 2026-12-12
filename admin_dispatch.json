@@ -38,21 +38,7 @@
       ],
       "dueDate": "2026-12-12",
       "createdAt": "2026-12-12T10:55:25.865757Z"
-    },
-    {
-      "id": "task_1796934868101",
-      "title": "AP",
-      "message": "Samified Tutorials 11 Dec Assignment",
-      "className": "10th",
-      "subject": "Mathematics",
-      "targetChapter": "Arithmetic Progression",
-      "taggedQuestionIds": [
-        "rep_10m_017",
-        "rep_10m_020"
-      ],
-      "dueDate": "2026-12-11",
-      "createdAt": "2026-12-10T20:34:28.101767Z"
     }
   ],
-  "updatedAt": "2026-12-12T10:55:26.457604Z"
+  "updatedAt": "2026-12-12T10:56:07.120210Z"
 }
