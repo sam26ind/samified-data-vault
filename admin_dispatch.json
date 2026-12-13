@@ -21,6 +21,25 @@
     ],
     "organization": "Samified QOTD"
   },
-  "tasks": [],
-  "updatedAt": "2026-12-13T07:00:38.608282Z"
+  "tasks": [
+    {
+      "id": "task_1797145251560",
+      "title": "Science IMPs",
+      "message": "Try Writing down on your own Words",
+      "className": "10th",
+      "subject": "Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10s_017",
+        "rep_10s_003",
+        "rep_10s_002",
+        "rep_10s_005",
+        "rep_10s_006",
+        "rep_10s_007"
+      ],
+      "dueDate": "2026-12-13",
+      "createdAt": "2026-12-13T07:00:51.560449Z"
+    }
+  ],
+  "updatedAt": "2026-12-13T07:00:52.526273Z"
 }
