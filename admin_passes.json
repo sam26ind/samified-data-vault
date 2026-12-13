@@ -9,13 +9,6 @@
   },
   "singleUseCodes": [
     {
-      "codeHash": "46a23ce4474071556a646b3b57ef941298571e4b5030fc16b0f0952dc7593e0a",
-      "label": "SAM7D-****URHT",
-      "days": 7,
-      "active": true,
-      "createdAt": "2026-12-11T11:00:04.315900Z"
-    },
-    {
       "codeHash": "c84daeffdc3526cb212cd4f51f7328c5b239979732da82527d81441439694d82",
       "label": "SAM7D-****A4Y8",
       "days": 7,
@@ -38,5 +31,5 @@
     }
   ],
   "hashSchema": "sha256_salted_v1",
-  "updatedAt": "2026-12-12T11:13:00.593464Z"
+  "updatedAt": "2026-12-13T11:56:42.310974Z"
 }
