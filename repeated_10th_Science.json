@@ -1051,5 +1051,19 @@
       "Step 2: Because these chemicals cannot be broken down or excreted easily, they accumulate inside organisms at each level.",
       "Step 3: Since human beings occupy the top trophic level in most food chains, the maximum concentration of these chemicals accumulates in our bodies."
     ]
+  },
+  {
+    "id": "bulk_1797254503948_1",
+    "chapterName": "Quadratic Equations",
+    "marks": 3,
+    "questionText": "Find nature of roots of 2x^2 - 4x + 3 = 0",
+    "exactAnswer": "No real roots",
+    "explanationSteps": [
+      "Compute D = (-4)^2 - 4(2)(3) = -8 < 0"
+    ],
+    "years": [
+      2027
+    ],
+    "organization": "CBSE / MP Board"
   }
 ]
