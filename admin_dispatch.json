@@ -22,6 +22,23 @@
   },
   "tasks": [
     {
+      "id": "task_1797222214054",
+      "title": "English Important Questions",
+      "message": "Read the Story before answering the Questions",
+      "className": "10th",
+      "subject": "English",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10e_032",
+        "rep_10e_014",
+        "rep_10e_026",
+        "rep_10e_031",
+        "rep_10e_025"
+      ],
+      "dueDate": "2026-12-14",
+      "createdAt": "2026-12-14T04:23:34.054484Z"
+    },
+    {
       "id": "task_1797145251560",
       "title": "Science IMPs",
       "message": "Try Writing down on your own Words",
@@ -40,5 +57,5 @@
       "createdAt": "2026-12-13T07:00:51.560449Z"
     }
   ],
-  "updatedAt": "2026-12-14T04:21:35.564412Z"
+  "updatedAt": "2026-12-14T04:23:34.722850Z"
 }
