@@ -1094,5 +1094,20 @@
       2027
     ],
     "organization": "CBSE / MP Board"
+  },
+  {
+    "id": "bulk_1797254503948_2",
+    "chapterName": "Electricity",
+    "marks": 5,
+    "questionText": "Derive equivalent resistance of 3 resistors in parallel",
+    "exactAnswer": "1/Rp = 1/R1 + 1/R2 + 1/R3",
+    "explanationSteps": [
+      "Apply V constant",
+      "I = I1 + I2 + I3"
+    ],
+    "years": [
+      2027
+    ],
+    "organization": "CBSE / MP Board"
   }
 ]
