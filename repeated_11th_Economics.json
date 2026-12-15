@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "rep_11eco_001",
+    "chapterName": "Introduction and Collection of Data",
+    "questionText": "Define Statistics in both Plural Sense and Singular Sense. State three functions and three limitations of Statistics.",
+    "mathExpression": "Plural = Quantitative Data | Singular = Statistical Methods (Collection → Interpretation)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Plural sense = systematically collected numerical facts; Singular sense = methods of collecting, organising, presenting, analysing & interpreting data; Limitations: ignores qualitative aspects, doesn't study single items, can be misused.",
+    "explanationSteps": [
+      "Step 1: Plural Sense (Data): Aggregate of numerically expressed facts affected by multiplicity of causes, collected systematically for a pre-determined purpose.",
+      "Step 2: Singular Sense (Methods): Science of Collection, Organisation, Presentation, Analysis, and Interpretation of quantitative data.",
+      "Step 3: Functions: Simplifies complex facts, enables comparison, helps policy formulation and forecasting.",
+      "Step 4: Limitations: Does not study qualitative phenomena (honesty, beauty), ignores individual isolated observations, results are true only on average, and data can be manipulated by biased experts."
+    ]
+  },
+  {
+    "id": "rep_11eco_002",
+    "chapterName": "Introduction and Collection of Data",
+    "questionText": "Differentiate between Primary Data and Secondary Data (four points). Name the two major government agencies publishing secondary statistical data in India.",
+    "mathExpression": "Key Indian Agencies: Census of India | NSSO (NSO)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Primary data is collected firsthand for a specific objective (original, costly, time-consuming); Secondary data is already collected by others (cheaper, faster, needs scrutiny); Agencies: Census of India & NSSO.",
+    "explanationSteps": [
+      "Step 1: Originality & Purpose: Primary data is original and gathered firsthand tailored to the exact study; Secondary data is already published/compiled by another agency for a different purpose.",
+      "Step 2: Cost & Time: Primary data requires heavy time, money, and field effort; Secondary data is economical and quick to obtain.",
+      "Step 3: Precautions & Agencies: Secondary data must be checked for reliability and suitability; major Indian secondary data sources are Census of India (every 10 years) and NSSO (National Sample Survey Office)."
+    ]
+  },
+  {
+    "id": "rep_11eco_003",
+    "chapterName": "Introduction and Collection of Data",
+    "questionText": "Differentiate between Census Method and Sample Method of data collection (four points). Briefly explain Random Sampling vs Non-Random Sampling.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Census covers every single unit of the population (accurate, costly, suits small heterogeneous groups); Sample studies a representative subset (fast, economical, essential for destructive testing like blood/bulbs).",
+    "explanationSteps": [
+      "Step 1: Census Method: Enumerates every single item of the universe/population (e.g., India's decennial population census)—highly reliable for small or diverse populations, but expensive and slow.",
+      "Step 2: Sample Method: Examines only a small representative subset to infer population traits—economical, fast, and the ONLY possible method when testing destroys items (testing light bulbs, blood tests).",
+      "Step 3: Random Sampling gives EVERY population unit an equal, unbiased chance of selection (lottery/random tables); Non-Random Sampling relies on investigator's judgement or convenience (purposive/quota sampling)."
+    ]
+  },
+  {
+    "id": "rep_11eco_004",
+    "chapterName": "Introduction and Collection of Data",
+    "questionText": "State five qualities of a Good Questionnaire and differentiate between Sampling Errors and Non-Sampling Errors.",
+    "mathExpression": "Non-Sampling Errors (Bias/Recording) are MORE serious and occur even in Census",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Questionnaire should be short, simple, logical, free from leading/personal questions, and pre-tested (pilot survey); Sampling error arises from subset vs population difference, Non-sampling from human bias/response errors.",
+    "explanationSteps": [
+      "Step 1: Qualities of a Good Questionnaire: Limited number of concise questions, simple unambiguous wording, logical progression (general to specific), avoids sensitive/leading/calculation-heavy questions, and pre-tested via Pilot Survey.",
+      "Step 2: Sampling Error: Difference between sample estimate and true population value—decreases as sample size increases (absent in Census).",
+      "Step 3: Non-Sampling Error: Arises from non-response, respondent bias, or data-entry mistakes—MORE serious because it occurs in BOTH Sample and Census surveys and cannot be eliminated merely by raising sample size."
+    ]
+  },
+  {
+    "id": "rep_11eco_005",
+    "chapterName": "Introduction and Collection of Data",
+    "questionText": "Compare Direct Personal Investigation and Mailed Questionnaire methods of collecting primary data (two merits and two demerits of each).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Direct personal interview gives high response & accuracy (but costly & prone to interviewer bias); Mailed questionnaire covers vast remote areas cheaply (but works only for literates & suffers high non-response).",
+    "explanationSteps": [
+      "Step 1: Direct Personal Investigation: Merits → Original, high accuracy, interviewer can clarify doubts and observe reactions. Demerits → Very expensive/time-consuming for wide areas and vulnerable to personal bias.",
+      "Step 2: Mailed Questionnaire: Merits → Economical over wide geographical regions, preserves respondent anonymity for sensitive topics.",
+      "Step 3: Demerits of Mailed Questionnaire → Applicable ONLY to literate respondents, high non-response rate, and cannot clarify misunderstood questions."
+    ]
+  },
+  {
+    "id": "rep_11eco_006",
+    "chapterName": "Organisation and Presentation of Data",
+    "questionText": "Differentiate between: (i) Exclusive Class Intervals and Inclusive Class Intervals (with conversion rule), and (ii) Discrete Variable vs Continuous Variable.",
+    "mathExpression": "Exclusive: 10–20, 20–30 | Inclusive: 10–19, 20–29 → Convert by ±0.5",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Exclusive excludes upper limit (20 goes to 20–30); Inclusive includes both limits (convert to exclusive by subtracting 0.5 from lower & adding 0.5 to upper); Discrete takes exact jumps, Continuous takes any fractional value.",
+    "explanationSteps": [
+      "Step 1: Exclusive Series (10–20, 20–30): Upper limit of one class equals lower limit of next and is EXCLUDED from that class (20 enters 20–30).",
+      "Step 2: Inclusive Series (10–19, 20–29): Both limits are included; converted to exclusive by taking half the gap (d/2 = 0.5) → subtract 0.5 from lower limits and add 0.5 to upper limits (9.5–19.5, 19.5–29.5).",
+      "Step 3: Discrete Variable jumps in exact finite values (number of children/cars); Continuous Variable takes any value including decimals within a range (height, weight, temperature)."
+    ]
+  },
+  {
+    "id": "rep_11eco_007",
+    "chapterName": "Organisation and Presentation of Data",
+    "questionText": "Differentiate between a Bar Diagram and a Histogram (three points). Explain how Mode is located graphically using a Histogram and Median using Ogives.",
+    "mathExpression": "Histogram → Mode | Intersection of Less-than & More-than Ogives → Median",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Bar diagram is 1D (gaps between bars, discrete/categorical data); Histogram is 2D (no gaps, continuous series); Mode comes from highest histogram rectangle cross-lines, Median from Ogive intersection.",
+    "explanationSteps": [
+      "Step 1: Bar Diagram vs Histogram: Bar diagram is 1-dimensional (only height matters) with uniform gaps for discrete/categorical data; Histogram is 2-dimensional (area ∝ frequency) with adjacent touching rectangles for continuous frequency distributions.",
+      "Step 2: Graphic Mode via Histogram: Take the tallest rectangle (modal class), draw diagonal lines from its top-left corner to top-left of next bar and top-right to top-right of preceding bar; drop perpendicular from intersection to X-axis → Mode.",
+      "Step 3: Graphic Median via Ogives: Plot 'Less than' and 'More than' cumulative frequency curves; drop perpendicular from their intersection point (or from N/2 on Y-axis) onto X-axis → Median."
+    ]
+  },
+  {
+    "id": "rep_11eco_008",
+    "chapterName": "Organisation and Presentation of Data",
+    "questionText": "State the essential parts of a Good Statistical Table (Table Number, Title, Captions, Stubs, Body, Headnote, Footnote, Source) and explain how a Pie Diagram is constructed.",
+    "mathExpression": "Sector Angle = (Component Value / Total Value) × 360°",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Key parts: Table No., Title, Headnote (units), Stubs (row headings), Captions (column headings), Body (data cells), Footnote, Source; Pie chart converts % shares into degrees (value/total × 360°).",
+    "explanationSteps": [
+      "Step 1: Parts of a Table: Table Number, concise Title, Headnote (units like ₹ in Crores), Stubs (left row titles), Captions (top column titles), Body (numerical entries), Footnote (clarifications), and Source note.",
+      "Step 2: Constructing a Pie Diagram: Convert each component into percentage of total, then multiply by 3.6 (or (Value / Total) × 360°) to get central angle in degrees.",
+      "Step 3: Draw a circle, plot angles sequentially using a protractor, and shade/label each sector cleanly."
+    ]
+  },
+  {
+    "id": "rep_11eco_009",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "Calculate the Arithmetic Mean using Step-Deviation Method for the following data: Marks 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 10, 25, 30, 10 respectively.",
+    "mathExpression": "X̄ = A + (∑f·d' / N) × c",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Arithmetic Mean X̄ = 28.75 marks.",
+    "explanationSteps": [
+      "Step 1: Midpoints (m) = 5, 15, 25, 35, 45. Choose Assumed Mean A = 25 and common factor c = 10.",
+      "Step 2: Step deviations d' = (m - 25)/10 = -2, -1, 0, +1, +2.",
+      "Step 3: Multiply f·d': 5(-2) = -10, 10(-1) = -10, 25(0) = 0, 30(1) = +30, 10(2) = +20 ⇒ ∑f·d' = +30; N = ∑f = 80.",
+      "Step 4: X̄ = 25 + (30 / 80) × 10 = 25 + 3.75 = 28.75 marks."
+    ]
+  },
+  {
+    "id": "rep_11eco_010",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "State four mathematical properties of the Arithmetic Mean. The mean marks of 100 students were found to be 40. Later it was discovered that a score of 53 was misread as 83. Find the correct Mean.",
+    "mathExpression": "∑(X - X̄) = 0 | Correct ∑X = Incorrect ∑X - Wrong + Right",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Properties: ∑(X - X̄) = 0, ∑(X - X̄)² is minimum, affected by change of origin & scale; Corrected Mean = 39.7.",
+    "explanationSteps": [
+      "Step 1: Mathematical Properties: (i) Sum of deviations from actual mean is always zero: ∑(X - X̄) = 0; (ii) Sum of squared deviations from mean is minimum; (iii) Combined mean X̄₁₂ = (N₁X̄₁ + N₂X̄₂)/(N₁ + N₂); (iv) Affected by both origin and scale.",
+      "Step 2: Incorrect ∑X = 100 × 40 = 4,000.",
+      "Step 3: Correct ∑X = 4,000 - 83 (wrong) + 53 (correct) = 3,970 ⇒ Correct Mean = 3,970 / 100 = 39.7."
+    ]
+  },
+  {
+    "id": "rep_11eco_011",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "Calculate the Median for the frequency distribution: Wages (₹) 0–10, 10–20, 20–30, 30–40, 40–50 with number of workers 8, 12, 20, 14, 6 respectively.",
+    "mathExpression": "M = l₁ + [(N/2 - cf) / f] × i",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Median = ₹25.",
+    "explanationSteps": [
+      "Step 1: Cumulative frequencies (cf): 8, 20, 40, 54, 60 ⇒ N = 60.",
+      "Step 2: Median item = N/2 = 60/2 = 30th item, which lies in class 20–30 (cf = 40).",
+      "Step 3: Here l₁ = 20, cf (preceding) = 20, f = 20, class width i = 10.",
+      "Step 4: Median M = 20 + [(30 - 20) / 20] × 10 = 20 + (10 / 20) × 10 = 20 + 5 = ₹25."
+    ]
+  },
+  {
+    "id": "rep_11eco_012",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "Calculate the Mode for the following continuous distribution: Classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 6, 14, 24, 16, 10 respectively.",
+    "mathExpression": "Z = l₁ + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × i",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mode Z = 25.56.",
+    "explanationSteps": [
+      "Step 1: Highest frequency is 24, so Modal Class = 20–30.",
+      "Step 2: Identify parameters: l₁ = 20, f₁ = 24, f₀ = 14 (preceding), f₂ = 16 (succeeding), i = 10.",
+      "Step 3: Z = 20 + [(24 - 14) / (2(24) - 14 - 16)] × 10 = 20 + [10 / (48 - 30)] × 10 = 20 + 100/18.",
+      "Step 4: Z = 20 + 5.56 = 25.56."
+    ]
+  },
+  {
+    "id": "rep_11eco_013",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "If the Median of the distribution (0–10: 5, 10–20: x, 20–30: 20, 30–40: 15, 40–50: y) is 28.5 and Total Frequency N = 60, find the missing frequencies x and y.",
+    "mathExpression": "28.5 = 20 + [(30 - (5 + x)) / 20] × 10",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "x = 8, y = 12.",
+    "explanationSteps": [
+      "Step 1: Total frequency: 5 + x + 20 + 15 + y = 60 ⇒ x + y = 20.",
+      "Step 2: Since Median = 28.5, Median class is 20–30 (l₁ = 20, f = 20, i = 10, preceding cf = 5 + x, N/2 = 30).",
+      "Step 3: 28.5 = 20 + [(30 - 5 - x) / 20] × 10 ⇒ 8.5 = (25 - x) / 2 ⇒ 17 = 25 - x ⇒ x = 8.",
+      "Step 4: Substitute x = 8 into x + y = 20 ⇒ y = 12."
+    ]
+  },
+  {
+    "id": "rep_11eco_014",
+    "chapterName": "Measures of Central Tendency",
+    "questionText": "Compare Mean, Median, and Mode on three bases (Affected by extreme values, Open-ended classes, Algebraic treatment). Write the empirical relation connecting them in a moderately asymmetrical distribution.",
+    "mathExpression": "Mode = 3 Median - 2 Mean",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mean uses all values & allows algebra (but distorted by outliers & fails in open-end classes); Median & Mode resist outliers and work in open-end classes; Mode = 3 Median - 2 Mean.",
+    "explanationSteps": [
+      "Step 1: Extreme Values (Outliers): Mean is heavily affected by extreme values; Median and Mode are positional averages unaffected by outliers.",
+      "Step 2: Open-Ended Classes: Mean cannot be computed accurately without assumptions; Median and Mode can be computed directly.",
+      "Step 3: Empirical Relation (moderately skewed series): Mode = 3 Median - 2 Mean (e.g., if Mean = 20 and Median = 22, Mode = 66 - 40 = 26)."
+    ]
+  },
+  {
+    "id": "rep_11eco_015",
+    "chapterName": "Correlation",
+    "questionText": "Calculate Karl Pearson's Coefficient of Correlation (r) between X and Y: X = [2, 4, 6, 8, 10] and Y = [4, 7, 10, 11, 13], and interpret the result.",
+    "mathExpression": "r = ∑(x·y) / √(∑x² · ∑y²)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "X̄ = 6, Ȳ = 9; ∑xy = 44, ∑x² = 40, ∑y² = 50 ⇒ r = +0.984 (Very high positive correlation).",
+    "explanationSteps": [
+      "Step 1: Actual Means: X̄ = 30/5 = 6; Ȳ = 45/5 = 9.",
+      "Step 2: Deviations: x = X - 6 = [-4, -2, 0, 2, 4] (∑x² = 16+4+0+4+16 = 40); y = Y - 9 = [-5, -2, 1, 2, 4] (∑y² = 25+4+1+4+16 = 50).",
+      "Step 3: Products xy = [20, 4, 0, 4, 16] ⇒ ∑xy = 44.",
+      "Step 4: r = 44 / √(40 × 50) = 44 / √2000 = 44 / 44.72 = +0.984 (very high positive correlation)."
+    ]
+  },
+  {
+    "id": "rep_11eco_016",
+    "chapterName": "Correlation",
+    "questionText": "Calculate Spearman's Rank Correlation Coefficient (r_k) for 6 students ranked by two judges: R₁ = [1, 2, 3, 4, 5, 6] and R₂ = [2, 1, 4, 3, 6, 5].",
+    "mathExpression": "r_k = 1 - [6∑D² / (n(n² - 1))]",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∑D² = 6; r_k = +0.829 (High positive rank correlation).",
+    "explanationSteps": [
+      "Step 1: Differences D = R₁ - R₂ = [-1, +1, -1, +1, -1, +1].",
+      "Step 2: Squared differences D² = [1, 1, 1, 1, 1, 1] ⇒ ∑D² = 6; n = 6.",
+      "Step 3: Apply formula: r_k = 1 - [6 × 6 / (6 × (36 - 1))] = 1 - [36 / 210] = 1 - 0.1714 = +0.829."
+    ]
+  },
+  {
+    "id": "rep_11eco_017",
+    "chapterName": "Correlation",
+    "questionText": "State four properties of Karl Pearson's Coefficient of Correlation (r) and explain how a Scatter Diagram indicates positive, negative, and zero correlation.",
+    "mathExpression": "-1 ≤ r ≤ +1 (Pure number, independent of origin and scale)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "r lies strictly between -1 and +1, is unit-free, independent of origin & scale, and measures linear relationship only; Scatter rising left-to-right = positive, falling = negative, random cloud = zero.",
+    "explanationSteps": [
+      "Step 1: Properties of r: (i) Always lies between -1 and +1 (-1 ≤ r ≤ +1), (ii) Unit-free pure number, (iii) Unaffected by change of origin or change of scale, (iv) Measures ONLY linear relationship.",
+      "Step 2: Scatter Diagram: Dots clustering upward left-to-right show Positive correlation (perfect straight rising line: r = +1); dots falling left-to-right show Negative correlation (straight falling line: r = -1).",
+      "Step 3: Randomly scattered dots with no visible trend indicate Zero (absence of) linear correlation (r = 0)."
+    ]
+  },
+  {
+    "id": "rep_11eco_018",
+    "chapterName": "Correlation",
+    "questionText": "Write Spearman's Rank Correlation formula for Tied (Repeated) Ranks. Explain when Spearman's Rank Correlation is preferred over Karl Pearson's Coefficient.",
+    "mathExpression": "r_k = 1 - 6[∑D² + ∑(m³ - m)/12] / [n(n² - 1)]",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Adds correction factor (m³ - m)/12 for each tied value repeating m times; preferred for qualitative traits (beauty, honesty, intelligence) and when extreme outliers exist.",
+    "explanationSteps": [
+      "Step 1: Formula with Tied Ranks: r_k = 1 - {6 [∑D² + (m₁³ - m₁)/12 + (m₂³ - m₂)/12 + ...]} / [n(n² - 1)], where m is the number of times a tied value repeats (assigned average rank).",
+      "Step 2: Advantage 1 (Qualitative Data): Works when attributes cannot be measured numerically and can only be ranked (e.g., beauty contests, music skill, honesty).",
+      "Step 3: Advantage 2 (Outliers): Less affected by extreme outlier values than Karl Pearson's r."
+    ]
+  },
+  {
+    "id": "rep_11eco_019",
+    "chapterName": "Index Numbers",
+    "questionText": "Construct Laspeyres' Price Index (P₀₁^L) and Paasche's Price Index (P₀₁^P) from the data: Item A (p₀=2, q₀=8, p₁=4, q₁=6), Item B (p₀=5, q₀=10, p₁=6, q₁=5), Item C (p₀=4, q₀=14, p₁=5, q₁=10), Item D (p₀=2, q₀=19, p₁=2, q₁=13).",
+    "mathExpression": "Laspeyres: (∑p₁q₀ / ∑p₀q₀)×100 | Paasche: (∑p₁q₁ / ∑p₀q₁)×100",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∑p₁q₀ = 200, ∑p₀q₀ = 160 ⇒ Laspeyres = 125.0; ∑p₁q₁ = 130, ∑p₀q₁ = 103 ⇒ Paasche = 126.21.",
+    "explanationSteps": [
+      "Step 1: Compute base-year weights (q₀): p₀q₀ = [16, 50, 56, 38] ⇒ ∑p₀q₀ = 160; p₁q₀ = [32, 60, 70, 38] ⇒ ∑p₁q₀ = 200.",
+      "Step 2: Laspeyres' Price Index = (∑p₁q₀ / ∑p₀q₀) × 100 = (200 / 160) × 100 = 125.0 (+25% price rise).",
+      "Step 3: Compute current-year weights (q₁): p₀q₁ = [12, 25, 40, 26] ⇒ ∑p₀q₁ = 103; p₁q₁ = [24, 30, 50, 26] ⇒ ∑p₁q₁ = 130.",
+      "Step 4: Paasche's Price Index = (∑p₁q₁ / ∑p₀q₁) × 100 = (130 / 103) × 100 = 126.21."
+    ]
+  },
+  {
+    "id": "rep_11eco_020",
+    "chapterName": "Index Numbers",
+    "questionText": "Calculate the Consumer Price Index (CPI / Cost of Living Index) by the Family Budget (Weighted Average of Price Relatives) method: Food (W=40, p₀=100, p₁=150), Fuel (W=15, p₀=80, p₁=100), Clothing (W=20, p₀=200, p₁=240), Rent (W=15, p₀=500, p₁=600), Misc (W=10, p₀=50, p₁=60).",
+    "mathExpression": "CPI = ∑(R · W) / ∑W | R = (p₁ / p₀) × 100",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∑RW = 13,275; ∑W = 100 ⇒ CPI = 132.75 (32.75% rise in cost of living).",
+    "explanationSteps": [
+      "Step 1: Compute Price Relatives R = (p₁/p₀)×100: Food = 150, Fuel = 125, Clothing = 120, Rent = 120, Misc = 120.",
+      "Step 2: Multiply R × W: Food = 6,000; Fuel = 1,875; Clothing = 2,400; Rent = 1,800; Misc = 1,200.",
+      "Step 3: Sum weighted relatives: ∑RW = 6,000 + 1,875 + 2,400 + 1,800 + 1,200 = 13,275; Total Weight ∑W = 100.",
+      "Step 4: CPI = ∑RW / ∑W = 13,275 / 100 = 132.75 (indicating a 32.75% rise in cost of living)."
+    ]
+  },
+  {
+    "id": "rep_11eco_021",
+    "chapterName": "Index Numbers",
+    "questionText": "Define Index Numbers ('Economic Barometers'). Differentiate between Consumer Price Index (CPI) and Wholesale Price Index (WPI), and briefly explain Sensex and Index of Industrial Production (IIP).",
+    "mathExpression": "Inflation Rate = [(P₁ - P₀) / P₀] × 100",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "CPI tracks retail prices paid by households (includes services; sets Dearness Allowance); WPI tracks bulk wholesale goods prices (excludes services); Sensex tracks top 30 BSE stocks; IIP tracks industrial volume.",
+    "explanationSteps": [
+      "Step 1: Index Number measures relative average change in a group of related variables (prices/quantities) over time compared to a normal Base Year (= 100).",
+      "Step 2: CPI vs WPI: CPI measures retail prices of goods AND services purchased by households (used to calculate Dearness Allowance / DA and real wages); WPI measures wholesale bulk prices of goods only (excludes services).",
+      "Step 3: Sensex (Sensitive Index of Bombay Stock Exchange) tracks price movements of 30 actively traded large companies; IIP measures physical volume growth across mining, manufacturing, and electricity."
+    ]
+  },
+  {
+    "id": "rep_11eco_022",
+    "chapterName": "Index Numbers",
+    "questionText": "State four important problems/precautions in constructing an Index Number (Purpose, Base Year selection, Selection of items, Choice of weights).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Define clear purpose, pick a normal/stable base year (free from war/flood/boom) not too distant, select representative items, and assign appropriate weights.",
+    "explanationSteps": [
+      "Step 1: Clear Purpose: Specify whether the index measures retail cost of living (CPI), wholesale inflation (WPI), or industrial output (IIP).",
+      "Step 2: Selection of Base Year: Must be an economically normal, stable year free from wars, famines, or extreme booms, and not too far in the past.",
+      "Step 3: Representative Items & Appropriate Weights: Select commodities reflecting actual consumption habits and assign weights proportional to their relative importance (unweighted indices distort reality)."
+    ]
+  },
+  {
+    "id": "rep_11eco_023",
+    "chapterName": "Introduction to Microeconomics",
+    "questionText": "What is a Production Possibility Curve (PPC / PPF)? Explain its two basic properties (downward sloping and concave to origin) using Marginal Opportunity Cost (MOC / MRT).",
+    "mathExpression": "MRT = ΔY (Loss) / ΔX (Gain) — rises due to resource specialisation",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "PPC shows max combinations of 2 goods producible with given resources/tech; slopes downward (scarce resources require sacrifice of Y for more X) and is concave to origin due to INCREASING MOC (resources aren't equally efficient).",
+    "explanationSteps": [
+      "Step 1: PPC shows all maximum possible combinations of two goods an economy can produce with given fixed resources and technology when fully and efficiently utilised.",
+      "Step 2: Slopes Downward: Because resources are scarce and fully employed, producing more of Good X requires shifting resources away from Good Y (sacrificing Y).",
+      "Step 3: Concave to Origin: Because resources are NOT equally efficient in all uses, transferring specialised resources causes Marginal Opportunity Cost (MOC = ΔY/ΔX) to INCREASE with every extra unit of X.",
+      "Step 4: Points ON PPC = full utilisation; INSIDE = under-utilisation/unemployment; OUTSIDE = unattainable with current resources."
+    ]
+  },
+  {
+    "id": "rep_11eco_024",
+    "chapterName": "Introduction to Microeconomics",
+    "questionText": "Explain the three Central Problems of an Economy ('What to produce', 'How to produce', and 'For whom to produce'). Why does an economic problem arise?",
+    "mathExpression": "Economic Problem = Unlimited Wants + Scarce Resources + Alternative Uses",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Arises from scarcity & alternative uses of resources; What (consumer vs capital goods & quantity), How (labour-intensive vs capital-intensive tech), For whom (income distribution among factors).",
+    "explanationSteps": [
+      "Step 1: Root Cause: Human wants are unlimited, resources are scarce, and scarce resources have alternative uses—forcing a problem of choice.",
+      "Step 2: What to Produce: Deciding which goods (consumer vs capital, civil vs war) to produce and in what quantities.",
+      "Step 3: How to Produce: Choosing between Labour-Intensive Technique (more labour, creates jobs — suits India) and Capital-Intensive Technique (more machines, higher efficiency).",
+      "Step 4: For Whom to Produce: Deciding how national output/income is distributed among owners of land, labour, capital, and enterprise."
+    ]
+  },
+  {
+    "id": "rep_11eco_025",
+    "chapterName": "Introduction to Microeconomics",
+    "questionText": "Differentiate between: (i) Microeconomics and Macroeconomics, and (ii) Positive Economics and Normative Economics with one example each.",
+    "mathExpression": "Positive = 'What is' (verifiable) | Normative = 'What ought to be' (value judgement)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Micro studies individual units (Price Theory); Macro studies economy aggregates (Income & Employment Theory); Positive states verifiable facts, Normative gives value-based opinions.",
+    "explanationSteps": [
+      "Step 1: Micro vs Macro: Microeconomics studies individual consumers, firms, and markets (main tool: Demand & Supply); Macroeconomics studies aggregates like GDP, inflation, and unemployment (main tool: AD & AS).",
+      "Step 2: Positive Economics: Deals with factual, objective 'what is / what was' statements verifiable with data (e.g., 'India's inflation rate is 5%').",
+      "Step 3: Normative Economics: Deals with subjective value judgements of 'what ought to be' that cannot be proved true/false (e.g., 'The government should raise minimum wages')."
+    ]
+  },
+  {
+    "id": "rep_11eco_026",
+    "chapterName": "Introduction to Microeconomics",
+    "questionText": "Explain with diagrams how the PPC shifts or rotates due to: (i) 'Make in India' / FDI inflow or Skill India training, (ii) Massive earthquake/unemployment, and (iii) Technological advancement in Good X only.",
+    "mathExpression": "Growth → Rightward shift | Unemployment → Point INSIDE PPC (no shift!)",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Rightward shift (more resources/productivity); (ii) Earthquake shifts PPC LEFTWARD, whereas unemployment merely moves the economy to a point INSIDE the unchanged PPC; (iii) PPC rotates outward along X-axis only.",
+    "explanationSteps": [
+      "Step 1: (i) FDI / Skill India increases capital stock and labour efficiency, expanding productive capacity → PPC shifts RIGHTWARD.",
+      "Step 2: (ii) Earthquake destroys physical resources → PPC shifts LEFTWARD. Note the CBSE trap: Unemployment does NOT shift PPC; it places the economy at a point INSIDE the existing PPC.",
+      "Step 3: (iii) Better technology solely in Good X increases max output of X while max Y stays fixed → PPC rotates outward on the X-axis."
+    ]
+  },
+  {
+    "id": "rep_11eco_027",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "Explain Consumer's Equilibrium using Indifference Curve Analysis (Ordinal Utility Approach). Clearly state both conditions and explain what happens if MRS_XY > P_X / P_Y.",
+    "mathExpression": "Conditions: (1) MRS_XY = P_X / P_Y (Tangency) | (2) IC is Convex to origin (Diminishing MRS)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Equilibrium occurs where Budget Line is tangent to highest possible IC (MRS_XY = P_X/P_Y) and MRS is diminishing (IC convex); if MRS > P_X/P_Y, consumer buys more X and less Y until equality is restored.",
+    "explanationSteps": [
+      "Step 1: Condition 1: Slope of Indifference Curve (MRS_XY) = Slope of Budget Line (P_X / P_Y) — Budget line is tangent to the highest reachable IC.",
+      "Step 2: Condition 2: MRS_XY must be continuously diminishing at the point of tangency (i.e., IC must be strictly convex to the origin).",
+      "Step 3: If MRS_XY > P_X / P_Y: Consumer is willing to sacrifice MORE of Y for an extra unit of X than the market demands, so they buy MORE X and LESS Y; as X rises, MRS falls until MRS_XY = P_X / P_Y.",
+      "Step 4: If MRS_XY < P_X / P_Y: Consumer buys LESS X and MORE Y until MRS rises back to P_X / P_Y."
+    ]
+  },
+  {
+    "id": "rep_11eco_028",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "State the four key properties of Indifference Curves (ICs) and prove why two Indifference Curves can NEVER intersect each other.",
+    "mathExpression": "Downward sloping | Convex to origin | Higher IC = Higher satisfaction | Never intersect",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Slopes downward, convex to origin (diminishing MRS), higher IC shows higher satisfaction (monotonic preferences), never intersect (violates transitivity & monotonic preference).",
+    "explanationSteps": [
+      "Step 1: Downward Sloping: To maintain constant satisfaction, consuming more of Good X requires giving up some Good Y.",
+      "Step 2: Convex to Origin: Driven by Diminishing Marginal Rate of Substitution (MRS_XY falls as X increases).",
+      "Step 3: Higher IC = Higher Satisfaction: Due to monotonic preferences (more of at least one good without less of the other gives higher utility).",
+      "Step 4: Never Intersect: If IC₁ and IC₂ intersected at A, then A = B (on IC₁) and A = C (on IC₂) ⇒ B = C, contradicting monotonic preference since C has strictly more goods than B."
+    ]
+  },
+  {
+    "id": "rep_11eco_029",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "State the Law of Diminishing Marginal Utility and explain the relationship between Total Utility (TU) and Marginal Utility (MU). Explain Consumer's Equilibrium in the two-commodity Cardinal Utility case.",
+    "mathExpression": "MU_X / P_X = MU_Y / P_Y = MU_M (Law of Equi-Marginal Utility)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "TU rises at diminishing rate when MU > 0, peaks when MU = 0 (point of satiety), and falls when MU < 0; Two-good equilibrium: MU_X/P_X = MU_Y/P_Y = MU_M.",
+    "explanationSteps": [
+      "Step 1: Law of Diminishing MU: As a consumer consumes successive units of a commodity continuously, the additional satisfaction (MU) derived from each extra unit goes on declining.",
+      "Step 2: TU–MU Relation: (i) While MU > 0, TU increases at a diminishing rate. (ii) When MU = 0, TU reaches its MAXIMUM (point of satiety). (iii) When MU < 0, TU starts falling.",
+      "Step 3: Two-Commodity Equilibrium: MU_X / P_X = MU_Y / P_Y = MU_M (rupee's worth of MU is equal across both goods) AND MU falls as consumption rises.",
+      "Step 4: If MU_X/P_X > MU_Y/P_Y, consumer gains higher utility per rupee from X, so buys MORE X and LESS Y until MU_X falls and MU_Y rises to restore equality."
+    ]
+  },
+  {
+    "id": "rep_11eco_030",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "State the Law of Demand and explain four reasons why a demand curve slopes downward from left to right.",
+    "mathExpression": "Other things constant (ceteris paribus): P ↑ ⇒ Q_d ↓",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Inverse relation between own price and quantity demanded; Reasons: Law of Diminishing MU, Substitution Effect, Income Effect, Entry of New Consumers, Multiple Uses.",
+    "explanationSteps": [
+      "Step 1: Law of Diminishing MU: Since each extra unit yields less utility, a consumer buys more units only at a lower price.",
+      "Step 2: Substitution Effect: When a good becomes cheaper, it becomes relatively attractive compared to substitutes, boosting its demand.",
+      "Step 3: Income Effect: A price drop raises the consumer's real purchasing power, allowing them to buy more of a normal good.",
+      "Step 4: Additional Customers & Different Uses: Lower price attracts new buyers who couldn't afford it earlier and expands usage (e.g., milk/electricity)."
+    ]
+  },
+  {
+    "id": "rep_11eco_031",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "Differentiate between: (i) Change in Quantity Demanded (Movement along demand curve) vs Change in Demand (Shift of demand curve), and (ii) Normal Goods vs Inferior Goods.",
+    "mathExpression": "Own Price → Movement (Expansion/Contraction) | Other Factors → Shift (Increase/Decrease)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Movement occurs solely due to change in OWN price (Expansion/Contraction); Shift occurs due to OTHER factors like income, tastes, or related goods' prices (Increase/Decrease); Income ↑ → Normal ↑, Inferior ↓.",
+    "explanationSteps": [
+      "Step 1: Movement along Demand Curve: Caused ONLY by change in own price of the good (other factors constant) → Downward movement = Expansion, Upward movement = Contraction.",
+      "Step 2: Shift of Demand Curve: Caused by change in non-price factors (income, tastes, price of substitutes/complements, population) at the same price → Rightward = Increase, Leftward = Decrease.",
+      "Step 3: Normal vs Inferior Goods: Normal goods have a POSITIVE income effect (income rises → demand rises); Inferior goods (coarse grains/toned milk) have a NEGATIVE income effect (income rises → demand falls)."
+    ]
+  },
+  {
+    "id": "rep_11eco_032",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "Distinguish between Substitute Goods and Complementary Goods with examples, and explain how a rise in the price of one affects the demand curve of the other.",
+    "mathExpression": "Substitutes (Tea/Coffee): Direct relation | Complements (Car/Petrol): Inverse relation",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Price of substitute rises → Demand curve of given good shifts RIGHT; Price of complement rises → Demand curve of given good shifts LEFT.",
+    "explanationSteps": [
+      "Step 1: Substitute Goods (e.g., Tea & Coffee, Pepsi & Coke) are goods used in place of one another to satisfy the same want.",
+      "Step 2: When the price of Coffee rises, Tea becomes relatively cheaper, so consumers switch to Tea—shifting the demand curve of Tea RIGHTWARD (direct relationship).",
+      "Step 3: Complementary Goods (e.g., Car & Petrol, Pen & Ink) are consumed jointly; when the price of Petrol rises, operating a car becomes costlier—shifting the demand curve of Cars LEFTWARD (inverse relationship)."
+    ]
+  },
+  {
+    "id": "rep_11eco_033",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "Define Price Elasticity of Demand (E_d). Explain the five degrees of Price Elasticity of Demand and state four factors affecting E_d.",
+    "mathExpression": "E_d = (-) (ΔQ / ΔP) × (P / Q)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5 degrees: Perfectly elastic (∞), Elastic (>1), Unitary (=1), Inelastic (<1), Perfectly inelastic (0); Factors: availability of substitutes, nature of good (necessity vs luxury), proportion of income spent, time period.",
+    "explanationSteps": [
+      "Step 1: Five Degrees: E_d = ∞ (horizontal line, perfectly elastic), E_d > 1 (flatter, luxuries), E_d = 1 (rectangular hyperbola, unitary), E_d < 1 (steeper, necessities), E_d = 0 (vertical line, life-saving salt/insulin).",
+      "Step 2: Availability of Close Substitutes: More substitutes → more elastic (e.g., soaps/cold drinks); no substitutes → inelastic (salt).",
+      "Step 3: Nature of Commodity & Income Share: Necessities and tiny-budget items (matchbox/salt) have inelastic demand; luxuries and big-ticket items (AC/car) have elastic demand; longer time horizons increase elasticity."
+    ]
+  },
+  {
+    "id": "rep_11eco_034",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "A consumer buys 80 units of a good at a price of ₹5 per unit. Suppose Price Elasticity of Demand is (-)2. At what price will the consumer be willing to buy 64 units?",
+    "mathExpression": "E_d = (-) (ΔQ / ΔP) × (P / Q)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "New Price P₁ = ₹5.50 per unit.",
+    "explanationSteps": [
+      "Step 1: Given P = ₹5, Q = 80, Q₁ = 64 ⇒ ΔQ = 64 - 80 = -16, E_d = -2 (magnitude 2).",
+      "Step 2: Substitute into E_d = (ΔQ / ΔP) × (P / Q): -2 = (-16 / ΔP) × (5 / 80) = -1 / ΔP.",
+      "Step 3: Solve: ΔP = +0.50 ⇒ New Price P₁ = P + ΔP = ₹5 + ₹0.50 = ₹5.50 per unit."
+    ]
+  },
+  {
+    "id": "rep_11eco_035",
+    "chapterName": "Consumer's Equilibrium and Demand",
+    "questionText": "When price of a commodity falls by 10%, its demand rises from 100 units to 120 units. Calculate its Price Elasticity of Demand. Also explain what happens to a Budget Line (P_X·X + P_Y·Y = M) when (i) income M rises and (ii) price of Good X falls.",
+    "mathExpression": "E_d = %ΔQ / %ΔP | Budget Line: P_X·X + P_Y·Y = M",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "E_d = (-)2 (Elastic); Income rise shifts Budget Line parallel RIGHTWARD; Fall in P_X rotates Budget Line outward along X-axis.",
+    "explanationSteps": [
+      "Step 1: %ΔQ = [(120 - 100) / 100] × 100 = +20%; %ΔP = -10%.",
+      "Step 2: E_d = 20% / (-10%) = -2 (or |E_d| = 2 > 1, highly elastic).",
+      "Step 3: Budget Line shifts: Rising income M shifts the line parallel to the RIGHT; falling P_X increases max X intercept (M/P_X) while Y intercept (M/P_Y) stays fixed, rotating the line rightward on the X-axis."
+    ]
+  },
+  {
+    "id": "rep_11eco_036",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "State and explain the Law of Variable Proportions (Returns to a Factor) with a schedule and diagram, detailing its three phases and the causes of each phase.",
+    "mathExpression": "Phase I (Increasing MP) → Phase II (Diminishing MP > 0) → Phase III (Negative MP)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Short-run law: adding variable factor to fixed factor makes TP rise at increasing rate (Phase I: better utilisation/division of labour), then at diminishing rate (Phase II: fixed factor strain — rational operating stage), then fall (Phase III: overcrowding, MP < 0).",
+    "explanationSteps": [
+      "Step 1: Phase I (Increasing Returns): TP increases at an increasing rate and MP rises to its peak — caused by fuller utilisation of fixed factor and division of labour.",
+      "Step 2: Phase II (Diminishing Returns): TP increases at a diminishing rate and reaches maximum while MP falls from peak to zero — caused by optimum factor ratio being crossed and imperfect substitutability of factors.",
+      "Step 3: Phase III (Negative Returns): TP starts falling and MP becomes negative — caused by severe overcrowding and poor coordination on the fixed factor.",
+      "Step 4: A rational producer ALWAYS operates in Phase II (between max MP and MP = 0)."
+    ]
+  },
+  {
+    "id": "rep_11eco_037",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Explain the relationship between: (i) Total Product (TP) and Marginal Product (MP), and (ii) Average Product (AP) and Marginal Product (MP).",
+    "mathExpression": "MP = TP_n - TP_(n-1) | AP = TP / L",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "TP peaks when MP = 0 and falls when MP < 0; AP rises when MP > AP, reaches maximum when MP = AP, and falls when MP < AP.",
+    "explanationSteps": [
+      "Step 1: TP & MP: When MP rises, TP rises at an increasing rate; when MP falls (staying positive), TP rises at a diminishing rate; when MP = 0, TP is MAXIMUM; when MP < 0, TP falls.",
+      "Step 2: AP & MP: As long as MP > AP, AP rises; when MP = AP, AP is at its MAXIMUM (MP cuts AP from above at AP's peak).",
+      "Step 3: When MP < AP, AP falls (note: MP can become zero or negative, whereas AP always remains positive)."
+    ]
+  },
+  {
+    "id": "rep_11eco_038",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Explain the relationship between AC, AVC, AFC, and MC curves in the short run. Why is the AFC curve a rectangular hyperbola, and why do AC and AVC curves get closer as output increases yet never touch?",
+    "mathExpression": "AC = AFC + AVC | AFC × Q = TFC (constant ⇒ Rectangular Hyperbola)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "MC cuts both AVC and AC at their minimum points from below; AFC = TFC/Q is a rectangular hyperbola (never touches axes); vertical gap AC - AVC = AFC shrinks continuously yet never hits zero.",
+    "explanationSteps": [
+      "Step 1: AFC Curve: Since AFC × Q = TFC (constant), area under every point is equal ⇒ AFC is a Rectangular Hyperbola falling continuously without touching either axis.",
+      "Step 2: AC & AVC Gap: Vertical distance AC - AVC = AFC. As output rises, AFC falls continuously so AC and AVC come closer, yet since AFC can never be zero, AC and AVC NEVER intersect.",
+      "Step 3: AC & MC Relation: When MC < AC, AC falls; when MC = AC, AC is at its MINIMUM (MC cuts AC from below at its lowest point); when MC > AC, AC rises."
+    ]
+  },
+  {
+    "id": "rep_11eco_039",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Complete the Cost Schedule for Output Q = 0, 1, 2, 3, 4 given TC = [60, 90, 110, 126, 152]: calculate TFC, TVC, AFC, AVC, AC, and MC.",
+    "mathExpression": "TFC = TC at Q=0 = ₹60 | TVC = TC - TFC | MC = TC_n - TC_(n-1)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "TFC = 60 at all Q; TVC = [0, 30, 50, 66, 92]; MC = [-, 30, 20, 16, 26]; AC = [-, 90, 55, 42, 38].",
+    "explanationSteps": [
+      "Step 1: At Q = 0, TVC = 0 so TFC = TC(0) = ₹60 (constant at every output level).",
+      "Step 2: TVC = TC - 60 = [0, 30, 50, 66, 92].",
+      "Step 3: MC = ΔTC = [-, 30, 20, 16, 26]; AFC = 60/Q = [-, 60, 30, 20, 15].",
+      "Step 4: AVC = TVC/Q = [-, 30, 25, 22, 23]; AC = TC/Q = [-, 90, 55, 42, 38]."
+    ]
+  },
+  {
+    "id": "rep_11eco_040",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Explain the relationship between TR, AR, and MR under: (i) Perfect Competition (constant price) and (ii) Imperfect Competition (price falls to sell more).",
+    "mathExpression": "Perfect Comp: P = AR = MR (horizontal) | Imperfect: AR > MR (both downward)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Under constant price, AR = MR = P (horizontal line) and TR is a 45°-like straight ray from origin; under falling price, both AR and MR slope downward with MR falling twice as fast (MR < AR), and TR peaks when MR = 0.",
+    "explanationSteps": [
+      "Step 1: Constant Price (Perfect Competition): Firm sells any quantity at the same market price ⇒ Price = AR = MR (horizontal straight line), and TR increases at a constant rate (upward straight line from origin).",
+      "Step 2: Falling Price (Imperfect Competition): To sell more, firm must lower price on all units ⇒ both AR and MR slope downward with MR lying below AR.",
+      "Step 3: TR–MR Relation: While MR > 0, TR rises at diminishing rate; when MR = 0, TR is MAXIMUM; when MR < 0, TR starts falling."
+    ]
+  },
+  {
+    "id": "rep_11eco_041",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Explain Producer's Equilibrium using the MR–MC Approach with a schedule and diagram. Why is MC = MR alone NOT sufficient for equilibrium?",
+    "mathExpression": "Conditions: (1) MR = MC | (2) MC must be RISING (MC > MR after equilibrium)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Two conditions: (1) MR = MC and (2) MC cuts MR from below (MC > MR beyond equilibrium); if MC = MR while MC is falling, producing more yields extra profit so it is a loss-maximising point, not equilibrium.",
+    "explanationSteps": [
+      "Step 1: Condition 1 (MR = MC): If MR > MC, producing an extra unit adds more to revenue than cost (profit rises, so expand output); if MR < MC, extra unit adds more to cost than revenue (cut output). Thus profit stops changing only when MR = MC.",
+      "Step 2: Condition 2 (MC must be rising / MC > MR after equilibrium): Because MC is U-shaped, it cuts a horizontal MR line TWICE.",
+      "Step 3: At the first intersection (falling MC), expanding output gives MR > MC (increasing profit)—hence NOT equilibrium; at the second intersection (rising MC), any further unit gives MC > MR (reduces profit)—hence TRUE Producer's Equilibrium."
+    ]
+  },
+  {
+    "id": "rep_11eco_042",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "State the Law of Supply and explain four determinants (factors) causing a Shift in the Supply Curve of a commodity.",
+    "mathExpression": "Input Prices ↑ / Tax ↑ → Leftward Shift | Better Tech / Subsidy → Rightward Shift",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Law of Supply: Direct relation between own price and quantity supplied (ceteris paribus); Shift factors: Input prices, State of technology, Government taxation/subsidy policy, Price of other goods, Number of firms.",
+    "explanationSteps": [
+      "Step 1: Price of Inputs: Rise in wages/raw material raises cost of production, shifting Supply curve LEFTWARD (fall shifts it rightward).",
+      "Step 2: State of Technology: Technological innovation lowers unit production cost, shifting Supply curve RIGHTWARD.",
+      "Step 3: Government Policy (Taxes & Subsidies): Higher indirect taxes (GST) increase cost (Leftward shift); Subsidies reduce cost (Rightward shift).",
+      "Step 4: Price of Other Goods & Number of Firms: More firms entering the industry shifts market supply RIGHTWARD."
+    ]
+  },
+  {
+    "id": "rep_11eco_043",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "A firm supplies 500 units of a commodity at ₹10 per unit. When price rises to ₹12 per unit, quantity supplied rises to 650 units. Calculate Price Elasticity of Supply (E_s) and state the degree of elasticity.",
+    "mathExpression": "E_s = (ΔQ / ΔP) × (P / Q)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "E_s = +1.5 (Highly Elastic / More than Unitary Elastic).",
+    "explanationSteps": [
+      "Step 1: Given P = ₹10, P₁ = ₹12 ⇒ ΔP = +2; Q = 500, Q₁ = 650 ⇒ ΔQ = +150.",
+      "Step 2: Apply formula: E_s = (ΔQ / ΔP) × (P / Q) = (150 / 2) × (10 / 500) = 75 × 0.02 = 1.5.",
+      "Step 3: Since E_s = 1.5 > 1, supply is Highly Elastic (starts on positive Y-axis)."
+    ]
+  },
+  {
+    "id": "rep_11eco_044",
+    "chapterName": "Producer Behaviour and Supply",
+    "questionText": "Differentiate between Explicit Cost and Implicit Cost with two examples each. Explain the short-run vs long-run production period.",
+    "mathExpression": "Total Economic Cost = Explicit Cost + Implicit Cost",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Explicit cost = actual cash payments to hired outsiders (wages, raw materials, rent); Implicit cost = imputed value of self-owned inputs (own land rent, own capital interest); Short run has ≥1 fixed factor, Long run has all variable factors.",
+    "explanationSteps": [
+      "Step 1: Explicit Cost: Actual monetary outlay incurred by a firm for purchasing/hiring inputs from the market (e.g., factory rent paid, wages to workers, raw material bills).",
+      "Step 2: Implicit Cost: Estimated imputed value of inputs owned and self-supplied by the entrepreneur (e.g., imputed rent of own building, interest on own capital, own managerial salary).",
+      "Step 3: Short Run vs Long Run: Short run is a time period where at least one factor (land/plant) is fixed and only variable factors change; Long run allows ALL factors to be varied."
+    ]
+  },
+  {
+    "id": "rep_11eco_045",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Explain the five main features of a Perfectly Competitive Market and prove why a firm under Perfect Competition is a 'Price Taker' (facing a horizontal perfectly elastic demand curve).",
+    "mathExpression": "Perfect Competition: Large Buyers & Sellers | Homogeneous Product | Free Entry/Exit | Perfect Knowledge",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Features: very large buyers & sellers, homogeneous product, free entry/exit (zero abnormal profit in long run), perfect knowledge, zero transport cost; each firm's tiny output cannot influence industry price, making it a Price Taker.",
+    "explanationSteps": [
+      "Step 1: Very Large Number of Buyers and Sellers: Every single firm supplies a negligible fraction of total market output, so it cannot influence market price.",
+      "Step 2: Homogeneous Product: All firms sell identical perfect substitutes—if a firm raises price even slightly, it loses 100% of buyers to rivals (and has no reason to cut price since it can sell everything at market price).",
+      "Step 3: Price Taker Implication: Market price is fixed by industry Demand = Supply, and each firm passively accepts that price (horizontal AR = MR = P curve, E_d = ∞).",
+      "Step 4: Free Entry & Exit + Perfect Knowledge: Ensures firms earn ONLY Normal Profit (P = min AC) in the long run."
+    ]
+  },
+  {
+    "id": "rep_11eco_046",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Explain how Equilibrium Price and Equilibrium Quantity are determined under Perfect Competition. Trace the automatic chain of effects when Market Price is (i) above equilibrium (Excess Supply) and (ii) below equilibrium (Excess Demand).",
+    "mathExpression": "Equilibrium: Market Demand (D) = Market Supply (S)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Determined where Market Demand = Market Supply; Excess Supply (P > P_e) triggers competition among sellers pushing price DOWN; Excess Demand (P < P_e) triggers competition among buyers pushing price UP.",
+    "explanationSteps": [
+      "Step 1: Equilibrium occurs at the price where Market Demand equals Market Supply (market clears with zero surplus or shortage).",
+      "Step 2: Price ABOVE Equilibrium (Excess Supply, Q_s > Q_d): Unsold stock piles up; sellers compete to clear stock by cutting prices → falling price causes contraction of supply and expansion of demand until Q_d = Q_s.",
+      "Step 3: Price BELOW Equilibrium (Excess Demand, Q_d > Q_s): Shortage occurs; unsatisfied buyers bid prices UP → rising price causes expansion of supply and contraction of demand until equilibrium is restored."
+    ]
+  },
+  {
+    "id": "rep_11eco_047",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Using diagrams, explain the chain of effects on Equilibrium Price and Quantity when: (i) Demand increases (Supply constant), and (ii) Both Demand and Supply increase simultaneously in equal proportion.",
+    "mathExpression": "Demand ↑ (S fixed): P ↑, Q ↑ | Both D & S ↑ equally: P unchanged, Q ↑",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Demand ↑ creates excess demand at old price → both Equilibrium Price & Quantity RISE; (ii) Equal simultaneous rise in D & S leaves Equilibrium Price UNCHANGED while Quantity RISES.",
+    "explanationSteps": [
+      "Step 1: Case (i) Demand Increases (rightward shift, Supply fixed): At old price P_e, Excess Demand arises → buyers compete, bidding price UP → Supply expands and Demand contracts until new equilibrium has HIGHER Price and HIGHER Quantity.",
+      "Step 2: Case (ii) Both D and S Increase Equally: Rightward shift in demand equals rightward shift in supply → Equilibrium Price remains UNCHANGED while Equilibrium Quantity INCREASES significantly.",
+      "Step 3: Note: If ΔD > ΔS, price rises; if ΔS > ΔD, price falls."
+    ]
+  },
+  {
+    "id": "rep_11eco_048",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Explain 'Price Ceiling' (Maximum Price Legislation, e.g., essential foodgrains/medicines) with a diagram. Discuss its two major adverse consequences (Shortage & Black Marketing) and how Rationing addresses it.",
+    "mathExpression": "Effective Price Ceiling is set BELOW Equilibrium Price (P_c < P_e) ⇒ Excess Demand",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Govt-imposed maximum legal price BELOW equilibrium to protect poor consumers; creates Excess Demand (shortage), long queues, and Black Marketing; managed via Rationing (PDS fair price shops).",
+    "explanationSteps": [
+      "Step 1: Meaning: Government fixes a maximum legal price (Price Ceiling) BELOW the market equilibrium price to keep essential goods (wheat, rice, sugar, life-saving drugs) affordable for the poor.",
+      "Step 2: Market Impact: At lower price P_c < P_e, Quantity Demanded exceeds Quantity Supplied, creating persistent Excess Demand (Shortage).",
+      "Step 3: Adverse Consequences: Leads to long queues at shops and Black Marketing (unscrupulous sellers illegally charging higher than legal price to desperate buyers).",
+      "Step 4: Remedy: Government introduces Rationing (PDS ration cards) fixing a quota per family to distribute scarce supply equitably."
+    ]
+  },
+  {
+    "id": "rep_11eco_049",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Explain 'Price Floor' (Minimum Support Price / Minimum Wage Legislation) with a diagram. What problem does it create, and how does the government handle the resulting surplus?",
+    "mathExpression": "Effective Price Floor is set ABOVE Equilibrium Price (P_f > P_e) ⇒ Excess Supply (Surplus)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Govt-imposed minimum legal price ABOVE equilibrium to protect farmers (MSP) or workers (minimum wages); creates Excess Supply (surplus), which government purchases into Buffer Stocks (via FCI).",
+    "explanationSteps": [
+      "Step 1: Meaning: Government sets a minimum legal price (Price Floor) ABOVE equilibrium price to protect producers/farmers (Minimum Support Price — MSP) or workers (Minimum Wage Law) from exploitation.",
+      "Step 2: Market Impact: At higher price P_f > P_e, Quantity Supplied exceeds Quantity Demanded, creating Excess Supply (Surplus).",
+      "Step 3: Govt Solution: To stop farmers from selling below MSP illegally, the government buys up the entire unsold surplus (e.g., via FCI) to build Buffer Stocks for future scarcity and PDS distribution."
+    ]
+  },
+  {
+    "id": "rep_11eco_050",
+    "chapterName": "Forms of Market and Price Determination",
+    "questionText": "Suppose market demand and supply equations are Q_d = 1000 - 20P and Q_s = 200 + 20P. Find Equilibrium Price and Equilibrium Quantity. What happens if the government fixes a price of (i) ₹15 and (ii) ₹25?",
+    "mathExpression": "1000 - 20P = 200 + 20P ⇒ P_e = ₹20, Q_e = 600 units",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Equilibrium: P_e = ₹20, Q_e = 600 units; (i) At P = ₹15 (Ceiling): Excess Demand = 200 units; (ii) At P = ₹25 (Floor): Excess Supply = 200 units.",
+    "explanationSteps": [
+      "Step 1: Set Q_d = Q_s: 1000 - 20P = 200 + 20P ⇒ 800 = 40P ⇒ P_e = ₹20.",
+      "Step 2: Substitute P_e = 20: Q_e = 1000 - 20(20) = 600 units.",
+      "Step 3: (i) At P = ₹15: Q_d = 700, Q_s = 500 ⇒ Excess Demand (Shortage) = 200 units.",
+      "Step 4: (ii) At P = ₹25: Q_d = 500, Q_s = 700 ⇒ Excess Supply (Surplus) = 200 units."
+    ]
+  }
+]

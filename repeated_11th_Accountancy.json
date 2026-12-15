@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "rep_11acc_001",
+    "chapterName": "Introduction to Accounting",
+    "questionText": "Define Accounting. State any four qualitative characteristics of accounting information and explain two limitations of accounting.",
+    "mathExpression": "Qualitative Characteristics: Reliability | Relevance | Understandability | Comparability",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Art of recording, classifying, summarising, and interpreting financial transactions; Characteristics: Reliability, Relevance, Understandability, Comparability; Limitations: ignores qualitative elements & inflation, affected by window dressing.",
+    "explanationSteps": [
+      "Step 1: Accounting is the systematic process of identifying, measuring, recording, classifying, summarising, and communicating financial information of an enterprise.",
+      "Step 2: Four Qualitative Characteristics: (i) Reliability (free from bias/error, verifiable), (ii) Relevance (timely for decisions), (iii) Understandability (clear to users), (iv) Comparability (across years and firms).",
+      "Step 3: Limitations: Ignores non-monetary qualitative factors (employee skill, honesty), based on historical cost (ignores price-level changes), and vulnerable to window dressing."
+    ]
+  },
+  {
+    "id": "rep_11acc_002",
+    "chapterName": "Introduction to Accounting",
+    "questionText": "Differentiate between Book-Keeping and Accounting (four points), and name two Internal Users and two External Users of accounting information with their informational needs.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Book-keeping is routine clerical recording (Journal/Ledger); Accounting is analytical summarising & interpretation; Internal users: Owners, Management; External users: Banks/Creditors, Investors, Govt.",
+    "explanationSteps": [
+      "Step 1: Book-Keeping vs Accounting: Book-keeping is the primary stage involving routine clerical recording/classifying (needs basic skill); Accounting is the secondary analytical stage involving summarising, analysing, and communicating financial results (needs specialised expertise).",
+      "Step 2: Internal Users: Owners (profitability & capital safety) and Management (cost control & strategic planning).",
+      "Step 3: External Users: Banks/Lenders (creditworthiness & loan repayment), Investors (ROI & growth), and Government/Tax authorities (GST & income tax compliance)."
+    ]
+  },
+  {
+    "id": "rep_11acc_003",
+    "chapterName": "Introduction to Accounting",
+    "questionText": "Define the following basic accounting terms with one example each: (i) Capital Expenditure vs Revenue Expenditure, (ii) Trade Discount vs Cash Discount, (iii) Drawings, and (iv) Current Assets vs Non-Current Assets.",
+    "mathExpression": "Trade Discount = NOT recorded in books | Cash Discount = RECORDED in books",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Capital Exp creates long-term assets (machinery); Revenue Exp is routine (<1 yr, rent); Trade Discount deducted on invoice (unrecorded), Cash Discount encourages prompt payment (recorded); Drawings = owner's personal withdrawal.",
+    "explanationSteps": [
+      "Step 1: Capital vs Revenue Expenditure: Capital expenditure acquires/improves fixed assets yielding multi-year benefits (e.g., buying machinery); Revenue expenditure maintains day-to-day operations within one year (e.g., salary, electricity).",
+      "Step 2: Trade Discount vs Cash Discount: Trade discount is allowed at fixed % on list price to boost bulk sales and is NOT recorded separately in books; Cash discount encourages early cash settlement and IS recorded in books.",
+      "Step 3: Drawings = cash/goods withdrawn by proprietor for personal use; Current Assets convert to cash within 12 months (Debtors, Stock) vs Non-Current Assets held long-term (Building, Land)."
+    ]
+  },
+  {
+    "id": "rep_11acc_004",
+    "chapterName": "Introduction to Accounting",
+    "questionText": "Differentiate between: (i) Profit and Gain, (ii) Expense and Loss, and (iii) Debtors and Creditors.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Profit is recurring operating surplus, Gain is non-recurring incidental benefit (sale of fixed asset); Expense yields benefit, Loss gives no benefit (theft/fire); Debtors owe money TO firm, Creditors are owed BY firm.",
+    "explanationSteps": [
+      "Step 1: Profit vs Gain: Profit arises from normal recurring business operations (Sales > Expenses); Gain is an incidental non-recurring monetary benefit (e.g., profit on sale of old building or winning a lawsuit).",
+      "Step 2: Expense vs Loss: Expense is cost incurred to generate revenue (wages, rent); Loss is excess of expenses over revenue or unwanted sacrifice yielding zero benefit (goods lost by fire/theft).",
+      "Step 3: Debtors (Trade Receivables) are customers to whom goods are sold on credit; Creditors (Trade Payables) are suppliers from whom goods are bought on credit."
+    ]
+  },
+  {
+    "id": "rep_11acc_005",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "Explain the three Fundamental Accounting Assumptions (Going Concern, Consistency, and Accrual) and state the Business Entity Concept.",
+    "mathExpression": "Fundamental Assumptions (AS-1): Going Concern | Consistency | Accrual",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Going Concern (indefinite life), Consistency (same accounting policies year-to-year), Accrual (record when earned/incurred, not on cash receipt); Business Entity treats owner and business as separate entities.",
+    "explanationSteps": [
+      "Step 1: Going Concern: Assumes the enterprise will continue operating for the foreseeable future with no intention to liquidate (justifies depreciating fixed assets over useful life).",
+      "Step 2: Consistency: Same accounting methods (e.g., SLM depreciation) should be followed year after year for valid inter-period comparison.",
+      "Step 3: Accrual: Revenues and expenses are recorded in the period in which they are earned or incurred, irrespective of cash receipt/payment.",
+      "Step 4: Business Entity Concept: Business is treated as a separate entity distinct from its owner—hence owner's capital is treated as an internal liability of the business."
+    ]
+  },
+  {
+    "id": "rep_11acc_006",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "Explain the Prudence (Conservatism) Principle, Matching Principle, Materiality Principle, and Money Measurement Concept with one practical accounting example of each.",
+    "mathExpression": "Prudence: 'Anticipate no profit, provide for all possible losses'",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Prudence (closing stock at lower of cost/NRV, Provision for doubtful debts); Matching (outstanding/prepaid expenses); Materiality (small calculator charged as expense); Money Measurement (ignores employee loyalty).",
+    "explanationSteps": [
+      "Step 1: Prudence / Conservatism: 'Do not anticipate profits, but provide for all anticipated losses' — e.g., valuing Closing Stock at Cost or Net Realisable Value whichever is LOWER, and creating Provision for Doubtful Debts.",
+      "Step 2: Matching Principle: Expenses incurred in an accounting period must be matched against revenues earned in the SAME period to compute true profit (basis of outstanding & prepaid adjustments).",
+      "Step 3: Materiality Principle: Only significant facts that could influence users' decisions need detailed disclosure (e.g., cheap stationery/calculators are written off immediately as expenses rather than depreciated).",
+      "Step 4: Money Measurement Concept: Only transactions expressible in monetary terms are recorded (qualitative facts like manager honesty or strikes are ignored)."
+    ]
+  },
+  {
+    "id": "rep_11acc_007",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "Explain: (i) Revenue Recognition (Realisation) Principle, (ii) Historical Cost Concept, (iii) Full Disclosure Principle, and (iv) Dual Aspect Concept.",
+    "mathExpression": "Dual Aspect ⇒ Assets = Liabilities + Capital",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Revenue recognised when legal title passes; Cost records assets at original purchase price; Full Disclosure shows contingent liabilities/policies in footnotes; Dual Aspect gives Assets = Liabilities + Capital.",
+    "explanationSteps": [
+      "Step 1: Revenue Recognition: Revenue is recognised when the legal right to receive it arises (sale completed/title transferred), not merely when an advance order or cash arrives.",
+      "Step 2: Historical Cost Concept: Assets are recorded at their original acquisition cost (including installation/freight) rather than fluctuating market value, ensuring objectivity.",
+      "Step 3: Full Disclosure: Financial statements must disclose all material information transparently, including footnotes for contingent liabilities and accounting policies.",
+      "Step 4: Dual Aspect Concept: Every transaction has a two-fold equal debit and credit effect, forming the core equation Assets = Liabilities + Capital."
+    ]
+  },
+  {
+    "id": "rep_11acc_008",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "Differentiate between Cash Basis of Accounting and Accrual Basis of Accounting (four points). Calculate profit under both bases if: Cash Sales ₹3,00,000, Credit Sales ₹1,00,000, Cash Expenses paid ₹1,80,000, Outstanding Expenses ₹20,000.",
+    "mathExpression": "Cash Basis = Cash Inflow - Cash Outflow | Accrual = Total Earned - Total Incurred",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cash Basis Profit = ₹1,20,000 (not recognised by Companies Act 2013); Accrual Basis Profit = ₹2,00,000 (legally recognised, follows Matching Principle).",
+    "explanationSteps": [
+      "Step 1: Cash Basis records ONLY actual cash receipts and cash payments (ignores credit/outstanding/prepaid items; NOT recognised by Companies Act, 2013).",
+      "Step 2: Accrual Basis records both cash and credit transactions in the period earned/incurred (follows Matching Principle; legally recognised).",
+      "Step 3: Cash Basis Profit = ₹3,00,000 - ₹1,80,000 = ₹1,20,000.",
+      "Step 4: Accrual Basis Profit = (₹3,00,000 + ₹1,00,000) - (₹1,80,000 + ₹20,000) = ₹4,00,000 - ₹2,00,000 = ₹2,00,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_009",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "What is GST (Goods and Services Tax)? Explain its three components (CGST, SGST, IGST) and state three advantages of GST.",
+    "mathExpression": "Intra-state: CGST + SGST (split 50:50) | Inter-state: IGST (full rate)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Comprehensive destination-based indirect tax; Intra-state levies CGST + SGST equally, Inter-state levies IGST; eliminates cascading ('tax on tax') via Input Tax Credit.",
+    "explanationSteps": [
+      "Step 1: GST is a comprehensive, multi-stage, destination-based indirect tax ('One Nation, One Tax') replacing VAT, Excise, and Service Tax.",
+      "Step 2: Components: Intra-state sales (within same state) attract CGST (Centre) + SGST (State) at half-rate each (e.g., 18% = 9% CGST + 9% SGST); Inter-state sales attract full-rate IGST (Integrated GST).",
+      "Step 3: Advantages: Eliminates cascading effect ('tax on tax') through Input Tax Credit (Input GST set off against Output GST), simplifies compliance, and reduces logistics cost."
+    ]
+  },
+  {
+    "id": "rep_11acc_010",
+    "chapterName": "Theory Base of Accounting",
+    "questionText": "Identify the Accounting Principle/Concept violated or followed in each case: (i) Closing stock valued at market price ₹90,000 when cost is ₹75,000, (ii) Owner's domestic electricity bill debited to business Electricity A/c, (iii) Machinery recorded at purchase cost ₹5,00,000 even though market value is ₹6,50,000.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Prudence/Conservatism violated (must value at ₹75,000), (ii) Business Entity Concept violated (must debit Drawings A/c), (iii) Historical Cost Concept followed.",
+    "explanationSteps": [
+      "Step 1: (i) Violates Prudence (Conservatism) Principle — closing stock must be valued at Cost (₹75,000) or NRV (₹90,000), whichever is LOWER (₹75,000).",
+      "Step 2: (ii) Violates Business Entity Concept — personal expenses of owner must be debited to Drawings A/c, not business expenses.",
+      "Step 3: (iii) Follows Historical Cost Concept — fixed assets are carried at acquisition cost less depreciation, ignoring market fluctuations."
+    ]
+  },
+  {
+    "id": "rep_11acc_011",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "Prepare an Accounting Equation for: (i) Started business with Cash ₹1,00,000 and Goods ₹20,000, (ii) Sold goods costing ₹10,000 for cash ₹12,000, (iii) Bought furniture on credit ₹30,000, (iv) Paid salary ₹5,000 and Salary outstanding ₹2,000.",
+    "mathExpression": "Assets = Liabilities + Capital",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Final Equation: Assets ₹1,47,000 [Cash 1,07,000 + Stock 10,000 + Furniture 30,000] = Liabilities ₹32,000 [Creditors 30,000 + O/S Salary 2,000] + Capital ₹1,15,000.",
+    "explanationSteps": [
+      "Step 1: (i) Cash +1,00,000, Stock +20,000 = Capital +1,20,000.",
+      "Step 2: (ii) Cash +12,000, Stock -10,000 = Capital +2,000 (profit) ⇒ Cash 1,12,000 + Stock 10,000 = Capital 1,22,000.",
+      "Step 3: (iii) Furniture +30,000 = Creditors +30,000 ⇒ Assets 1,52,000 = Creditors 30,000 + Capital 1,22,000.",
+      "Step 4: (iv) Cash -5,000, O/S Salary +2,000, Capital -7,000 (total expense) ⇒ Cash 1,07,000 + Stock 10,000 + Furniture 30,000 (₹1,47,000) = Liabilities 32,000 + Capital 1,15,000 (₹1,47,000)."
+    ]
+  },
+  {
+    "id": "rep_11acc_012",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "State the Modern Rules of Debit and Credit (American Approach) and Traditional Rules (Golden Rules for Personal, Real, and Nominal accounts) with examples.",
+    "mathExpression": "Assets & Expenses: Dr ↑, Cr ↓ | Liabilities, Capital & Revenue: Cr ↑, Dr ↓",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Modern: Increase in Assets/Expenses = Dr, Increase in Liabilities/Capital/Revenue = Cr; Traditional: Personal (Dr receiver, Cr giver), Real (Dr what comes in, Cr goes out), Nominal (Dr expenses/losses, Cr incomes/gains).",
+    "explanationSteps": [
+      "Step 1: Modern Approach (5 categories): Assets & Expenses → Debit increase, Credit decrease; Liabilities, Capital & Revenues → Credit increase, Debit decrease.",
+      "Step 2: Traditional Golden Rules: Personal A/c (Ram, Bank) → Debit the receiver, Credit the giver; Real A/c (Cash, Machinery) → Debit what comes in, Credit what goes out.",
+      "Step 3: Nominal A/c (Rent, Sales, Discount) → Debit all expenses & losses, Credit all incomes & gains."
+    ]
+  },
+  {
+    "id": "rep_11acc_013",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "Pass Journal Entries with GST (CGST @ 6%, SGST @ 6% intra-state): (i) Purchased goods of list price ₹50,000 from Mohan at 10% trade discount on credit, (ii) Sold goods for ₹60,000 for cash, (iii) Goods costing ₹5,000 distributed as free samples.",
+    "mathExpression": "Trade discount deducted FIRST, then GST calculated on net amount",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Purchases Dr. 45,000, Input CGST 2,700, Input SGST 2,700 To Mohan 50,400; (ii) Cash Dr. 67,200 To Sales 60,000 To Output CGST 3,600 To Output SGST 3,600; (iii) Advertisement Dr. 5,600 To Purchases 5,000 To Input CGST 300 To Input SGST 300.",
+    "explanationSteps": [
+      "Step 1: (i) Net Purchase = ₹50,000 - 10% (₹5,000) = ₹45,000. Input CGST (6%) = ₹2,700; Input SGST (6%) = ₹2,700 ⇒ Total payable to Mohan = ₹50,400.",
+      "Step 2: (ii) Output CGST (6% of 60,000) = ₹3,600; Output SGST = ₹3,600 ⇒ Cash received = ₹67,200.",
+      "Step 3: (iii) Free samples reverse Input GST: Advertisement A/c Dr. ₹5,600 To Purchases A/c ₹5,000 To Input CGST A/c ₹300 To Input SGST A/c ₹300."
+    ]
+  },
+  {
+    "id": "rep_11acc_014",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "Pass Journal Entries for: (i) Sold goods of list price ₹40,000 to Sohan at 10% Trade Discount and 5% Cash Discount (he paid 50% immediately in cash), (ii) Bad debts ₹4,000 written off last year now recovered, (iii) Paid life insurance premium of proprietor ₹6,000.",
+    "mathExpression": "Cash Discount allowed ONLY on the cash amount paid immediately",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Net sale ₹36,000 → Cash Dr. 17,100, Discount Allowed Dr. 900, Sohan Dr. 18,000 To Sales 36,000; (ii) Cash Dr. 4,000 To Bad Debts Recovered 4,000; (iii) Drawings Dr. 6,000 To Cash 6,000.",
+    "explanationSteps": [
+      "Step 1: (i) Net Sale after 10% trade discount = ₹40,000 - ₹4,000 = ₹36,000. Half on credit (Sohan Dr. ₹18,000); half paid immediately (₹18,000) gets 5% cash discount = ₹900 ⇒ Cash received = ₹17,100.",
+      "Step 2: (ii) Bad debts recovered is a gain (NEVER credit debtor's personal name): Cash A/c Dr. ₹4,000 To Bad Debts Recovered A/c ₹4,000.",
+      "Step 3: (iii) Life insurance of proprietor is personal: Drawings A/c Dr. ₹6,000 To Cash/Bank A/c ₹6,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_015",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "Pass Journal Entries for: (i) Goods worth ₹10,000 destroyed by fire; insurance company admitted a claim of 80%, (ii) Purchased machinery for ₹1,00,000 and paid ₹10,000 wages for its installation, (iii) Mohan who owed ₹10,000 became insolvent and only 60 paise in a rupee was received.",
+    "mathExpression": "Installation wages are CAPITALISED into Machinery A/c",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Ins. Co. Dr. 8,000, Loss by Fire Dr. 2,000 To Purchases 10,000; (ii) Machinery Dr. 1,10,000 To Bank/Cash 1,10,000; (iii) Cash Dr. 6,000, Bad Debts Dr. 4,000 To Mohan 10,000.",
+    "explanationSteps": [
+      "Step 1: (i) Loss by fire: Insurance Co. A/c Dr. ₹8,000, Loss by Fire A/c Dr. ₹2,000 To Purchases A/c ₹10,000.",
+      "Step 2: (ii) Installation wages on new machinery are capital expenditure added to asset cost: Machinery A/c Dr. ₹1,10,000 To Cash/Bank A/c ₹1,10,000.",
+      "Step 3: (iii) Insolvency (60% received = ₹6,000, 40% bad debt = ₹4,000): Cash A/c Dr. ₹6,000, Bad Debts A/c Dr. ₹4,000 To Mohan ₹10,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_016",
+    "chapterName": "Recording of Transactions - I",
+    "questionText": "Differentiate between Source Documents and Accounting Vouchers. Briefly explain Debit Note, Credit Note, and Compound Journal Entry.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Source documents are original transaction proofs (Cash Memo, Invoice, Pay-in-slip); Vouchers are internal accounting documents specifying Dr/Cr; Debit Note sent on Purchase Return, Credit Note on Sales Return.",
+    "explanationSteps": [
+      "Step 1: Source Documents (Invoice, Cash Memo, Receipt, Cheque) provide objective legal evidence of a transaction; Accounting Vouchers (Cash/Transfer vouchers) are prepared internally from source documents to record Debit & Credit.",
+      "Step 2: Debit Note is prepared by the buyer when returning goods to a supplier (Purchases Return); Credit Note is prepared by the seller upon receiving returned goods from a customer (Sales Return).",
+      "Step 3: Compound Journal Entry combines two or more transactions of the same date involving a common debit or credit account into a single entry."
+    ]
+  },
+  {
+    "id": "rep_11acc_017",
+    "chapterName": "Recording of Transactions - II",
+    "questionText": "What is a Contra Entry in a Double Column Cash Book? Give the two situations in which a contra entry ('C') is passed, and explain why the Cash Column can never have a credit balance while the Bank Column can.",
+    "mathExpression": "Contra Entry (C): Cash deposited into Bank | Cash withdrawn from Bank for office use",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Contra entry affects both Cash & Bank columns simultaneously on opposite sides (cash deposited into bank; cash withdrawn for office use — NOT personal use); Bank can have credit (overdraft) balance, Cash cannot go below zero.",
+    "explanationSteps": [
+      "Step 1: Contra Entry ('C' in L.F. column): Recorded on BOTH sides of a Double Column Cash Book simultaneously—(i) Cash deposited into Bank (Dr Bank, Cr Cash), and (ii) Cash withdrawn from Bank for OFFICE use (Dr Cash, Cr Bank).",
+      "Step 2: Note: Cash withdrawn from bank for personal use (Drawings) is NOT a contra entry (recorded only on Cr Bank side).",
+      "Step 3: Cash column always shows a Debit or Nil balance because a firm cannot pay more physical cash than it holds; Bank column can show a Credit balance representing a Bank Overdraft."
+    ]
+  },
+  {
+    "id": "rep_11acc_018",
+    "chapterName": "Recording of Transactions - II",
+    "questionText": "Explain the Imprest System of Petty Cash Book. Why is a Cash Book called both a Journal (Book of Original Entry) and a Ledger (Principal Book)?",
+    "mathExpression": "Reimbursement = Actual petty expenses spent (restores fixed Imprest float)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Imprest system gives petty cashier a fixed float at period start and reimburses exact expenses spent at period end; Cash Book records cash transactions first (Journal) and serves as the Cash/Bank ledger account itself (Ledger).",
+    "explanationSteps": [
+      "Step 1: Imprest System: Chief cashier gives a fixed sum ('imprest amount', e.g., ₹5,000) to the petty cashier at the start of the month for small expenses (postage, tea, cartage).",
+      "Step 2: At month-end, petty cashier submits vouchers (say ₹3,800) and gets reimbursed the exact ₹3,800 so the next month starts again with the fixed ₹5,000—preventing fraud and overspending.",
+      "Step 3: Cash Book as Dual Book: It is a Journal because all cash/bank receipts and payments are recorded in it FIRST; it is a Ledger because it is formatted like a T-account and eliminates opening separate Cash/Bank accounts in the ledger."
+    ]
+  },
+  {
+    "id": "rep_11acc_019",
+    "chapterName": "Recording of Transactions - II",
+    "questionText": "State which transactions are recorded in the Purchases Book and which are EXCLUDED. Give three examples of transactions recorded in the Journal Proper.",
+    "mathExpression": "Purchases Book = ONLY Credit purchases of GOODS for resale",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Purchases Book records ONLY credit purchases of merchandise/goods (excludes cash purchases and credit purchases of fixed assets like furniture); Journal Proper records Opening, Closing, Adjustment, Rectification, and credit asset purchases.",
+    "explanationSteps": [
+      "Step 1: Purchases Book records ONLY credit purchases of goods in which the firm deals (net of trade discount).",
+      "Step 2: Excluded: Cash purchases of goods (go to Cash Book) and credit purchases of fixed assets like machinery/office furniture (go to Journal Proper).",
+      "Step 3: Journal Proper (Residuary book) records: (i) Opening entries, (ii) Closing & Adjustment entries (depreciation, outstanding expenses), (iii) Rectification of errors, and (iv) Credit purchase/sale of fixed assets & bad debts."
+    ]
+  },
+  {
+    "id": "rep_11acc_020",
+    "chapterName": "Recording of Transactions - II",
+    "questionText": "Explain the accounting treatment in a Double Column Cash Book when: (i) A cheque received from Ram ₹10,000 is NOT deposited on the same day, (ii) Deposited two days later, and (iii) A deposited cheque of ₹8,000 is dishonoured by the bank.",
+    "mathExpression": "Same-day deposit → Bank Dr. | Later deposit → Cheques-in-Hand A/c",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Record in Journal Proper (Cheques-in-Hand Dr. To Ram); (ii) When deposited: Bank Dr. To Cheques-in-Hand (in Cash Book); (iii) Dishonour: Credit Bank column by Debtor's name (Ram Dr. To Bank).",
+    "explanationSteps": [
+      "Step 1: Cheque received but NOT deposited same day: Passed in Journal Proper → Cheques-in-Hand A/c Dr. ₹10,000 To Ram ₹10,000 (not entered in Cash Book yet).",
+      "Step 2: When deposited into bank later: Entered on Debit (Bank column) of Cash Book as 'To Cheques-in-Hand A/c ₹10,000' (not a contra entry).",
+      "Step 3: Dishonour of deposited cheque: Entered on Credit (Bank column) of Cash Book as 'By Debtor's Name ₹8,000' (reversing the earlier debit)."
+    ]
+  },
+  {
+    "id": "rep_11acc_021",
+    "chapterName": "Recording of Transactions - II",
+    "questionText": "Differentiate between Journal and Ledger (four points). Why is Ledger called the 'Book of Final Entry'?",
+    "mathExpression": "Journal (Chronological, Primary) → Ledger (Analytical, Final)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Journal records chronologically (journalising, no balancing); Ledger classifies account-wise (posting, balanced to prepare Trial Balance & Final Accounts).",
+    "explanationSteps": [
+      "Step 1: Basis & Order: Journal is the book of original entry recording transactions chronologically (date-wise); Ledger is the principal book classifying them analytically account-wise.",
+      "Step 2: Process & Balancing: Recording in Journal is 'Journalising' (not balanced); transferring to Ledger is 'Posting' (accounts are balanced).",
+      "Step 3: Final Entry Role: Trial Balance and Financial Statements (Trading, P&L, Balance Sheet) are prepared directly from Ledger balances."
+    ]
+  },
+  {
+    "id": "rep_11acc_022",
+    "chapterName": "Bank Reconciliation Statement",
+    "questionText": "What is a Bank Reconciliation Statement (BRS)? State four main causes of difference between the Bank balance as per Cash Book and Pass Book.",
+    "mathExpression": "Timing Differences | Direct Bank Transactions | Recording Errors",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Statement prepared by account holder on a specific date to reconcile Cash Book bank column and Pass Book balances; Causes: unpresented cheques, uncredited cheques, direct bank charges/interest, and errors.",
+    "explanationSteps": [
+      "Step 1: BRS is a statement prepared periodically by the customer/firm (NOT the bank) to identify and reconcile causes of discrepancy between Cash Book (bank column) and Pass Book.",
+      "Step 2: Timing Differences: Cheques issued but not yet presented for payment; Cheques deposited but not yet cleared/collected by bank.",
+      "Step 3: Direct Bank Entries: Bank charges/interest debited by bank, interest/dividend directly credited by bank, direct customer deposits, or standing instruction payments.",
+      "Step 4: Errors/Omissions committed by either the firm's accountant or the bank."
+    ]
+  },
+  {
+    "id": "rep_11acc_023",
+    "chapterName": "Bank Reconciliation Statement",
+    "questionText": "Prepare a BRS as on 31 March 2025: (i) Debit balance as per Cash Book ₹40,000, (ii) Cheques issued worth ₹12,000 but only ₹7,000 presented till 31 March, (iii) Cheques deposited ₹15,000 but ₹6,000 not yet collected, (iv) Bank credited interest ₹1,200 and debited bank charges ₹300, (v) Direct deposit by a customer into bank ₹4,000.",
+    "mathExpression": "Balance per Pass Book = 40,000 + 5,000 - 6,000 + 1,200 - 300 + 4,000",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Credit (Favourable) Balance as per Pass Book = ₹43,900.",
+    "explanationSteps": [
+      "Step 1: Start with Favourable (Dr) Balance per Cash Book = +₹40,000.",
+      "Step 2: Plus (+) items (Pass Book is higher): Unpresented cheques (12,000 - 7,000) = +₹5,000; Bank interest credited = +₹1,200; Direct deposit by customer = +₹4,000 ⇒ Total Plus = ₹50,200.",
+      "Step 3: Minus (-) items (Pass Book is lower): Uncollected cheques = -₹6,000; Bank charges debited = -₹300 ⇒ Total Minus = ₹6,300.",
+      "Step 4: Net Balance (Credit / Favourable) as per Pass Book = ₹50,200 - ₹6,300 = ₹43,900."
+    ]
+  },
+  {
+    "id": "rep_11acc_024",
+    "chapterName": "Bank Reconciliation Statement",
+    "questionText": "Prepare a BRS from Overdraft (Credit) Balance as per Cash Book ₹25,000 on 31 March 2025: (i) Cheques deposited ₹10,000 not collected, (ii) Cheques issued ₹8,000 not presented, (iii) Bank charges ₹500 not entered in Cash Book, (iv) Interest on overdraft ₹1,500 charged by bank.",
+    "mathExpression": "Start in Minus (-) column: -25,000 | Unpresented (+8,000), Uncollected (-10,000), Charges (-500), Interest (-1,500)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Overdraft (Debit) Balance as per Pass Book = ₹29,000.",
+    "explanationSteps": [
+      "Step 1: Place Overdraft per Cash Book in Minus (-) column = -₹25,000.",
+      "Step 2: Plus (+) column: Cheques issued but not presented (reduces overdraft in Pass Book) = +₹8,000.",
+      "Step 3: Minus (-) column: Uncollected cheques (-₹10,000), Bank charges (-₹500), Overdraft interest (-₹1,500) ⇒ Total Minus = ₹37,000.",
+      "Step 4: Net Overdraft (Debit) Balance per Pass Book = ₹37,000 - ₹8,000 = ₹29,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_025",
+    "chapterName": "Bank Reconciliation Statement",
+    "questionText": "Starting with Credit Balance as per Pass Book ₹30,000, find Balance per Cash Book given: (i) Cheques issued ₹9,000 not presented, (ii) Cheques deposited ₹7,000 not credited, (iii) Insurance premium ₹2,500 paid by bank under standing instructions, (iv) Debit side of Cash Book bank column was overcast by ₹1,000.",
+    "mathExpression": "Pass Book → Cash Book: Reverse the standard Cash Book adjustments!",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Debit (Favourable) Balance as per Cash Book = ₹31,500.",
+    "explanationSteps": [
+      "Step 1: Start with Credit (Favourable) Balance per Pass Book = +₹30,000.",
+      "Step 2: Plus (+) items (Cash Book is higher): Uncredited cheques (+₹7,000), Insurance paid by bank not yet deducted in CB (+₹2,500), Cash Book Dr side overcast (+₹1,000) ⇒ Total Plus = ₹40,500.",
+      "Step 3: Minus (-) items (Cash Book is lower): Unpresented cheques already deducted in CB (-₹9,000).",
+      "Step 4: Debit Balance as per Cash Book = ₹40,500 - ₹9,000 = ₹31,500."
+    ]
+  },
+  {
+    "id": "rep_11acc_026",
+    "chapterName": "Bank Reconciliation Statement",
+    "questionText": "Explain the concept of 'Amended (Adjusted) Cash Book' before preparing a BRS. Which items go into the Amended Cash Book and which remain in the BRS?",
+    "mathExpression": "Amended CB = CB Errors + Direct Bank Entries | BRS = ONLY Timing Differences & Bank Errors",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Direct bank entries (bank charges, interest, dishonours) and Cash Book errors are rectified in Amended Cash Book first; ONLY timing differences (unpresented/uncredited cheques) & bank errors go into BRS.",
+    "explanationSteps": [
+      "Step 1: At financial year-end, preparing an Amended Cash Book yields the true bank balance for the Balance Sheet.",
+      "Step 2: Recorded in Amended Cash Book: Bank charges, bank interest, direct receipts/payments by bank, dishonoured cheques, and Cash Book errors.",
+      "Step 3: Shown ONLY in BRS (never in Amended Cash Book): Cheques issued but not presented, cheques deposited but not collected, and errors made by the bank."
+    ]
+  },
+  {
+    "id": "rep_11acc_027",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "What is a Trial Balance? State its three main objectives. Why is an agreed Trial Balance NOT conclusive proof of 100% accounting accuracy?",
+    "mathExpression": "Sum of Debit Balances = Sum of Credit Balances",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Statement listing all ledger debit/credit balances to test arithmetical accuracy and aid final accounts; NOT conclusive proof because Errors of Principle, Complete Omission, Compensating Errors, and Wrong Amount in Journal still let it tally.",
+    "explanationSteps": [
+      "Step 1: Trial Balance is a statement of debit and credit balances extracted from ledger accounts on a specific date.",
+      "Step 2: Objectives: (i) Check arithmetical accuracy of ledger postings, (ii) Help locate one-sided errors, (iii) Provide summarised balances for preparing Final Accounts.",
+      "Step 3: Not Conclusive Proof: Two-sided errors—Complete Omission, Error of Principle (capital vs revenue), Compensating Errors, and Wrong amount recorded in primary books—do not disturb Trial Balance agreement."
+    ]
+  },
+  {
+    "id": "rep_11acc_028",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "Classify and explain the four types of Accounting Errors (Errors of Omission, Commission, Principle, and Compensating Errors) with one example each.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Omission (forgot to record), Commission (wrong casting/posting/amount), Principle (violated GAAP e.g. machinery repairs debited to Machinery A/c), Compensating (two opposite errors cancel out).",
+    "explanationSteps": [
+      "Step 1: Error of Omission: Complete omission (transaction omitted completely — TB tallies) or Partial omission (one side posted — TB disagrees).",
+      "Step 2: Error of Commission: Clerical mistakes like wrong totalling of Purchases Book, posting wrong amount, or posting to wrong side/account.",
+      "Step 3: Error of Principle: Violating fundamental accounting principles, e.g., treating capital expenditure as revenue (wages for installing machinery debited to Wages A/c) — TB still tallies.",
+      "Step 4: Compensating Errors: Two or more independent errors whose net Dr/Cr effects accidentally cancel each other out (e.g., Purchases Book overcast by ₹500 AND Sales Book overcast by ₹500)."
+    ]
+  },
+  {
+    "id": "rep_11acc_029",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "Pass Rectifying Journal Entries (after Trial Balance with Suspense A/c opened): (i) Sales Book was undercast by ₹5,000, (ii) Credit purchase from Ravi ₹4,200 was posted to his account as ₹2,400, (iii) Machinery purchased for ₹20,000 was debited to Purchases A/c, (iv) Repairs to building ₹3,000 were debited to Building A/c.",
+    "mathExpression": "One-sided error → uses Suspense A/c | Two-sided error → NO Suspense A/c",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Suspense Dr. 5,000 To Sales 5,000; (ii) Suspense Dr. 1,800 To Ravi 1,800; (iii) Machinery Dr. 20,000 To Purchases 20,000; (iv) Repairs Dr. 3,000 To Building 3,000.",
+    "explanationSteps": [
+      "Step 1: (i) One-sided undercast of Sales (Cr short ₹5,000): Suspense A/c Dr. ₹5,000 To Sales A/c ₹5,000.",
+      "Step 2: (ii) One-sided short credit to Ravi (₹4,200 - ₹2,400 = ₹1,800): Suspense A/c Dr. ₹1,800 To Ravi ₹1,800.",
+      "Step 3: (iii) Two-sided Error of Principle: Machinery A/c Dr. ₹20,000 To Purchases A/c ₹20,000.",
+      "Step 4: (iv) Two-sided Error of Principle: Repairs A/c Dr. ₹3,000 To Building A/c ₹3,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_030",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "Pass Rectifying Entries using Suspense A/c: (i) Goods sold to Mohan ₹7,000 were posted to the debit of Sohan's account, (ii) Credit sale to Meera ₹5,000 was recorded in Purchases Book, (iii) Rent paid ₹4,000 was posted to the credit of Rent A/c, (iv) Cash received from Aman ₹2,500 was posted to his debit as ₹5,200.",
+    "mathExpression": "Wrong side posting = Rectify with SUM of both amounts (or 2× amount)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Mohan Dr. 7,000 To Sohan 7,000; (ii) Meera Dr. 10,000 To Sales 5,000 To Purchases 5,000; (iii) Rent Dr. 8,000 To Suspense 8,000; (iv) Suspense Dr. 7,700 To Aman 7,700.",
+    "explanationSteps": [
+      "Step 1: (i) Wrong account same side: Mohan Dr. ₹7,000 To Sohan ₹7,000.",
+      "Step 2: (ii) Recorded in wrong subsidiary book (reversing Dr Purchases 5,000 / Cr Meera 5,000 and recording Dr Meera 5,000 / Cr Sales 5,000): Meera Dr. ₹10,000 To Sales ₹5,000 To Purchases ₹5,000.",
+      "Step 3: (iii) Rent credited instead of debited (double effect = ₹8,000): Rent A/c Dr. ₹8,000 To Suspense A/c ₹8,000.",
+      "Step 4: (iv) Aman debited ₹5,200 instead of credited ₹2,500 (total credit needed = 5,200 + 2,500 = ₹7,700): Suspense A/c Dr. ₹7,700 To Aman ₹7,700."
+    ]
+  },
+  {
+    "id": "rep_11acc_031",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "What is a Suspense Account? When is it opened, how is it closed, and where is its unclosed balance shown in the Balance Sheet?",
+    "mathExpression": "Dr balance of Suspense A/c → Assets side | Cr balance → Liabilities side",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Temporary account opened to tally a disagreeing Trial Balance so Final Accounts aren't delayed; closes automatically once all one-sided errors are rectified; unclosed Dr balance goes to Assets, Cr balance to Liabilities.",
+    "explanationSteps": [
+      "Step 1: Suspense Account is a temporary account opened with the exact difference of a disagreed Trial Balance so preparation of Final Accounts is not held up.",
+      "Step 2: As one-sided errors are detected and rectified through Suspense A/c, its balance reduces and automatically closes to zero when all one-sided errors are fixed.",
+      "Step 3: If still open at year-end, a Debit balance is shown on the Assets side and a Credit balance on the Liabilities side of the Balance Sheet."
+    ]
+  },
+  {
+    "id": "rep_11acc_032",
+    "chapterName": "Trial Balance and Rectification of Errors",
+    "questionText": "How is a one-sided error rectified BEFORE preparing a Trial Balance versus AFTER preparing a Trial Balance? Illustrate with 'Purchases Book overcast by ₹2,000'.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Before TB: direct explanatory credit note in Purchases A/c ('By Overcasting of Purchases Book ₹2,000', no journal entry); After TB: Suspense A/c Dr. ₹2,000 To Purchases A/c ₹2,000.",
+    "explanationSteps": [
+      "Step 1: Before Trial Balance: No Suspense A/c exists; simply write an explanatory posting on the opposite (Credit) side of Purchases A/c: 'By Overcasting of Purchases Book ₹2,000'.",
+      "Step 2: After Trial Balance: Rectified via a formal Journal Entry using Suspense A/c: Suspense A/c Dr. ₹2,000 To Purchases A/c ₹2,000.",
+      "Step 3: Two-sided errors, however, are always rectified by full journal entries both before and after Trial Balance."
+    ]
+  },
+  {
+    "id": "rep_11acc_033",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "Differentiate between Straight Line Method (SLM) and Written Down Value Method (WDV) of charging depreciation (five points).",
+    "mathExpression": "SLM: Fixed annual dep on Original Cost | WDV: Reducing dep on Book Value",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "SLM charges equal amount on Original Cost (book value can reach zero; NOT accepted by Income Tax Act); WDV charges declining amount on Book Value (never reaches zero; accepted by Income Tax Act & balances rising repairs).",
+    "explanationSteps": [
+      "Step 1: Base & Amount: SLM calculates fixed equal depreciation every year on Original Cost; WDV calculates diminishing depreciation on Reducing Book Value.",
+      "Step 2: Book Value: Under SLM, asset book value can fall to zero at end of useful life; under WDV, book value never becomes zero.",
+      "Step 3: Combined Burden (Dep + Repairs): Rising under SLM (fixed dep + rising repairs); fairly uniform under WDV (falling dep offsets rising repairs).",
+      "Step 4: Income Tax Recognition: WDV is recognised by the Indian Income Tax Act, whereas SLM is generally not."
+    ]
+  },
+  {
+    "id": "rep_11acc_034",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "A firm purchased Machinery on 1 April 2022 for ₹1,80,000 and spent ₹20,000 on installation. On 1 October 2023, it bought another machine for ₹1,00,000. On 30 September 2024, the first machine was sold for ₹1,20,000. Calculate Profit/Loss on sale and closing balance on 31 March 2025 under SLM @ 10% p.a.",
+    "mathExpression": "Total Cost M1 = 1,80,000 + 20,000 = ₹2,00,000 | SLM Dep = 10% p.a.",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "M1 WDV on 30 Sep 2024 = ₹1,50,000 ⇒ Loss on Sale = ₹30,000; Closing Balance of M2 on 31 Mar 2025 = ₹85,000.",
+    "explanationSteps": [
+      "Step 1: Machine 1 Cost = ₹2,00,000 (annual SLM dep = ₹20,000). Dep 2022–23 = ₹20,000; Dep 2023–24 = ₹20,000; Dep 1 Apr–30 Sep 2024 (6 months) = ₹10,000.",
+      "Step 2: M1 Book Value on 30 Sep 2024 = 2,00,000 - (20,000 + 20,000 + 10,000) = ₹1,50,000. Sold for ₹1,20,000 ⇒ Loss on Sale = ₹30,000.",
+      "Step 3: Machine 2 Cost = ₹1,00,000 (bought 1 Oct 2023, annual dep = ₹10,000). Dep 2023–24 (6m) = ₹5,000; Dep 2024–25 (full year) = ₹10,000.",
+      "Step 4: Closing Balance of Machinery A/c (M2) on 31 March 2025 = 1,00,000 - 5,000 - 10,000 = ₹85,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_035",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "A company bought a machine for ₹1,00,000 on 1 April 2022 charging depreciation @ 10% p.a. on Written Down Value (WDV) method. On 1 October 2024, it sold the machine for ₹65,000. Calculate Profit or Loss on sale.",
+    "mathExpression": "WDV: Yr1 = 10,000 → 90,000 | Yr2 = 9,000 → 81,000 | Yr3 (6m) = 4,050 → 76,950",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Book Value on 1 Oct 2024 = ₹76,950; Loss on Sale = ₹11,950.",
+    "explanationSteps": [
+      "Step 1: 2022–23: Dep = 10% of ₹1,00,000 = ₹10,000 ⇒ WDV on 1 Apr 2023 = ₹90,000.",
+      "Step 2: 2023–24: Dep = 10% of ₹90,000 = ₹9,000 ⇒ WDV on 1 Apr 2024 = ₹81,000.",
+      "Step 3: 1 Apr 2024 to 1 Oct 2024 (6 months): Dep = 10% of ₹81,000 × (6/12) = ₹4,050 ⇒ WDV on sale date = ₹81,000 - ₹4,050 = ₹76,950.",
+      "Step 4: Loss on Sale = Book Value (₹76,950) - Sale Proceeds (₹65,000) = ₹11,950."
+    ]
+  },
+  {
+    "id": "rep_11acc_036",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "Explain the accounting entries when a 'Provision for Depreciation (Accumulated Depreciation) Account' is maintained alongside an 'Asset Disposal Account' upon sale of a machine.",
+    "mathExpression": "Asset A/c stays at Original Cost | Acc. Dep transferred to Asset Disposal A/c Cr.",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Yearly: Dep Dr. To Prov for Dep; On sale: (1) Asset Disposal Dr. To Asset (Cost), (2) Prov for Dep Dr. To Asset Disposal (Total Dep), (3) Bank Dr. To Asset Disposal (Sale), (4) Profit/Loss to P&L.",
+    "explanationSteps": [
+      "Step 1: Annual Depreciation: Depreciation A/c Dr. To Provision for Depreciation A/c (Asset A/c remains at Original Cost).",
+      "Step 2: On Sale — Transfer Cost: Asset Disposal A/c Dr. To Asset A/c (Original Cost of sold part).",
+      "Step 3: Transfer Total Accumulated Depreciation of sold part: Provision for Depreciation A/c Dr. To Asset Disposal A/c.",
+      "Step 4: Record Sale: Bank A/c Dr. To Asset Disposal A/c. Balancing figure of Asset Disposal A/c is Profit (Cr P&L) or Loss (Dr P&L)."
+    ]
+  },
+  {
+    "id": "rep_11acc_037",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "Differentiate between Provisions and Reserves (five points) with two examples of each.",
+    "mathExpression": "Provision = Charge against profit (known liability) | Reserve = Appropriation of profit (strengthens firm)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Provision is mandatory charge against profit for known liability (Provision for Tax/Doubtful Debts, cannot pay dividends); Reserve is optional appropriation out of profits for unknown contingencies (General Reserve, can pay dividends).",
+    "explanationSteps": [
+      "Step 1: Nature & Purpose: Provision is a mandatory CHARGE against profit created for a KNOWN liability whose exact amount is uncertain; Reserve is an APPROPRIATION of profit created to strengthen financial position.",
+      "Step 2: Effect on Profit: Provision is debited to P&L A/c (must be made even in loss); Reserve is created only when there is sufficient net profit.",
+      "Step 3: Dividend Distribution & Investment: Provisions can NEVER be used for dividends and are not invested outside; Revenue Reserves can be distributed as dividends and invested outside (Reserve Fund).",
+      "Step 4: Examples: Provisions → Provision for Depreciation, Provision for Doubtful Debts; Reserves → General Reserve, Capital Reserve, Workmen Compensation Reserve."
+    ]
+  },
+  {
+    "id": "rep_11acc_038",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "Differentiate between: (i) Depreciation, Depletion, and Amortisation, and (ii) Revenue Reserve vs Capital Reserve (and General Reserve vs Specific Reserve).",
+    "mathExpression": "Depreciation (Tangible) | Depletion (Natural Resources) | Amortisation (Intangible)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Depreciation = tangible fixed assets (machinery), Depletion = wasting natural resources (mines/oil wells), Amortisation = intangible assets (patents/copyrights); Revenue reserve from operating profits, Capital reserve from capital gains.",
+    "explanationSteps": [
+      "Step 1: Depreciation applies to tangible depreciable assets (plant, furniture); Depletion applies to natural wasting resources (coal mines, oil wells); Amortisation writes off intangible assets (patents, copyrights, trademarks).",
+      "Step 2: Revenue Reserve is created from regular business profits and available for dividends (e.g., General Reserve, Dividend Equalisation Reserve).",
+      "Step 3: Capital Reserve is created from non-operating capital profits (profit on sale of fixed assets, share forfeiture) and NOT normally available for cash dividends."
+    ]
+  },
+  {
+    "id": "rep_11acc_039",
+    "chapterName": "Depreciation, Provisions and Reserves",
+    "questionText": "Explain the formula for annual depreciation under Straight Line Method (SLM) when scrap value and useful life are given, and state three causes of depreciation.",
+    "mathExpression": "Annual Dep = (Original Cost - Scrap Value) / Estimated Useful Life",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Annual Dep = (Cost + Installation - Scrap Value) / Useful Life; Causes: wear & tear, efflux of time, obsolescence, and accidents.",
+    "explanationSteps": [
+      "Step 1: Formula: Annual Depreciation = (Total Acquisition Cost - Estimated Scrap/Residual Value) / Estimated Useful Life in years.",
+      "Step 2: Rate of Depreciation = (Annual Depreciation / Total Cost) × 100.",
+      "Step 3: Causes: (i) Physical wear and tear from constant use, (ii) Efflux (passage) of time (e.g., leases), (iii) Obsolescence due to new technology/fashion, and (iv) Accidents."
+    ]
+  },
+  {
+    "id": "rep_11acc_040",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Calculate Cost of Goods Sold (COGS), Gross Profit, Operating Profit, and Net Profit from: Net Sales ₹5,00,000; Opening Stock ₹40,000; Net Purchases ₹3,20,000; Direct Wages ₹30,000; Closing Stock ₹50,000; Office & Selling Expenses ₹60,000; Loss by Fire ₹10,000; Interest Received ₹5,000.",
+    "mathExpression": "COGS = Op. Stock + Net Purchases + Direct Exp - Cl. Stock | Op. Profit = GP - Operating Exp",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "COGS = ₹3,40,000; Gross Profit = ₹1,60,000; Operating Profit = ₹1,00,000; Net Profit = ₹95,000.",
+    "explanationSteps": [
+      "Step 1: COGS = Opening Stock (40,000) + Net Purchases (3,20,000) + Direct Wages (30,000) - Closing Stock (50,000) = ₹3,40,000.",
+      "Step 2: Gross Profit = Net Sales - COGS = ₹5,00,000 - ₹3,40,000 = ₹1,60,000.",
+      "Step 3: Operating Profit = Gross Profit - Operating Expenses = ₹1,60,000 - ₹60,000 = ₹1,00,000.",
+      "Step 4: Net Profit = Operating Profit - Non-operating Loss (10,000) + Non-operating Income (5,000) = ₹95,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_041",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "State the dual accounting treatment in Final Accounts (Trading/P&L A/c and Balance Sheet) when the following appear OUTSIDE the Trial Balance (Adjustments): (i) Closing Stock, (ii) Outstanding Expenses, (iii) Prepaid Expenses, (iv) Accrued Income, (v) Unearned Income.",
+    "mathExpression": "Outside TB → 2 effects (Trading/P&L + Balance Sheet) | Inside TB → 1 effect only",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Closing stock (Trading Cr, Assets); O/S Exp (+Exp, Liabilities); Prepaid (-Exp, Assets); Accrued Income (+Inc, Assets); Unearned Income (-Inc, Liabilities).",
+    "explanationSteps": [
+      "Step 1: Closing Stock (outside TB): Credit side of Trading A/c AND Assets side of Balance Sheet (if INSIDE TB with Adjusted Purchases, shown ONLY on Assets side).",
+      "Step 2: Outstanding Expenses: Add to respective expense in Trading/P&L Dr. AND show on Liabilities side; Prepaid Expenses: Deduct from expense in P&L Dr. AND show on Assets side.",
+      "Step 3: Accrued Income (earned, not received): Add to income in P&L Cr. AND show on Assets side; Unearned/Advance Income: Deduct from income in P&L Cr. AND show on Liabilities side."
+    ]
+  },
+  {
+    "id": "rep_11acc_042",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Trial Balance shows: Debtors ₹1,05,000, Bad Debts ₹2,000, Old Provision for Doubtful Debts ₹4,000. Adjustments: Further Bad Debts ₹5,000; Create new Provision for Doubtful Debts @ 5% on Debtors and Provision for Discount on Debtors @ 2%. Show exact treatment in P&L A/c and Balance Sheet.",
+    "mathExpression": "Order: Debtors - Further Bad Debts → New PDD (5%) → Discount Prov (2% on remaining good debtors)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Good Debtors = ₹1,00,000; New PDD = ₹5,000; Prov for Discount = ₹1,900; Net P&L Dr = ₹8,000 (Bad Debts + New PDD - Old PDD) + ₹1,900 (Discount); Net Debtors in BS = ₹93,100.",
+    "explanationSteps": [
+      "Step 1: Debtors after Further Bad Debts = ₹1,05,000 - ₹5,000 = ₹1,00,000.",
+      "Step 2: New Provision for Doubtful Debts = 5% of ₹1,00,000 = ₹5,000 ⇒ Remaining good debtors = ₹1,00,000 - ₹5,000 = ₹95,000.",
+      "Step 3: Provision for Discount on Debtors = 2% of ₹95,000 = ₹1,900 ⇒ Net Debtors on Balance Sheet Assets = ₹95,000 - ₹1,900 = ₹93,100.",
+      "Step 4: P&L Dr.: Bad Debts (2,000 + 5,000 = 7,000) + New PDD (5,000) - Old PDD (4,000) = ₹8,000; plus Provision for Discount on Debtors = ₹1,900."
+    ]
+  },
+  {
+    "id": "rep_11acc_043",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Explain the calculation and Final Accounts treatment of Manager's Commission @ 10% on Net Profit: (i) BEFORE charging such commission, and (ii) AFTER charging such commission, if Net Profit before commission is ₹1,10,000.",
+    "mathExpression": "Before = NP × (R / 100) | After = NP × [R / (100 + R)]",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Before charging: ₹11,000; (ii) After charging: ₹10,000 (Debited to P&L A/c AND shown as Outstanding Commission on Liabilities side).",
+    "explanationSteps": [
+      "Step 1: Case (i) Before charging commission: 10% of ₹1,10,000 = ₹11,000.",
+      "Step 2: Case (ii) After charging commission: ₹1,10,000 × (10 / 110) = ₹10,000 (Check: Remaining NP = ₹1,00,000, and 10% of ₹1,00,000 = ₹10,000).",
+      "Step 3: Final Accounts Treatment: Debited to Profit & Loss A/c AND shown as Current Liability ('Manager's Commission Outstanding') in Balance Sheet."
+    ]
+  },
+  {
+    "id": "rep_11acc_044",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "State the accounting treatment in Final Accounts for: (i) Abnormal Loss of Goods worth ₹15,000 by fire (Insurance claim admitted ₹12,000), (ii) Goods taken by proprietor for personal use ₹4,000, and (iii) Goods distributed as free samples ₹3,000.",
+    "mathExpression": "All three are deducted from Purchases in Trading A/c (at COST)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Deduct ₹15,000 from Purchases, Dr ₹3,000 to P&L, Assets ₹12,000 Ins. Claim; (ii) Deduct ₹4,000 from Purchases & from Capital (Drawings); (iii) Deduct ₹3,000 from Purchases & Dr ₹3,000 Advertisement in P&L.",
+    "explanationSteps": [
+      "Step 1: (i) Abnormal Loss by Fire: Deduct full cost ₹15,000 from Purchases (or credit Trading A/c); debit net loss ₹3,000 to P&L A/c; show admitted Insurance Claim ₹12,000 on Assets side of Balance Sheet.",
+      "Step 2: (ii) Goods for Personal Use: Deduct ₹4,000 from Purchases in Trading A/c AND add to Drawings (deduct from Capital) in Balance Sheet.",
+      "Step 3: (iii) Free Samples: Deduct ₹3,000 from Purchases in Trading A/c AND debit ₹3,000 as Advertisement Expense in P&L A/c."
+    ]
+  },
+  {
+    "id": "rep_11acc_045",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Explain 'Marshalling of Assets and Liabilities' in a Balance Sheet (Order of Liquidity vs Order of Permanence) and explain Contingent Liabilities with two examples.",
+    "mathExpression": "Liquidity: Cash first → Fixed Assets last | Permanence: Fixed Assets first → Cash last",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Marshalling is systematic arrangement of Balance Sheet items by Liquidity (most liquid first — sole traders/banks) or Permanence (most permanent first — companies); Contingent liabilities are uncertain future obligations shown in footnotes.",
+    "explanationSteps": [
+      "Step 1: Order of Liquidity: Most liquid assets (Cash, Bank, Debtors, Stock) and shortest-term liabilities (Creditors, Bank OD) appear first; Fixed Assets and Capital appear last.",
+      "Step 2: Order of Permanence: Exact reverse—most permanent assets (Goodwill, Land, Building) and Capital appear first; Cash and Current Liabilities appear last.",
+      "Step 3: Contingent Liabilities: Potential obligations depending on a future uncertain event (e.g., pending court case, bills discounted not yet matured); NEVER added to Balance Sheet totals, disclosed only as a footnote (Full Disclosure)."
+    ]
+  },
+  {
+    "id": "rep_11acc_046",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Differentiate between Capital Receipts and Revenue Receipts, and explain Deferred Revenue Expenditure with one example.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Capital receipts are non-recurring & shown in Balance Sheet (bank loan, sale of machinery); Revenue receipts are recurring & shown in Trading/P&L (sales, commission); Deferred Revenue Exp yields multi-year benefit (heavy initial ad campaign).",
+    "explanationSteps": [
+      "Step 1: Capital Receipts: Non-recurring receipts that create a liability or reduce a fixed asset (e.g., Capital introduced, Loan taken, Sale of old machinery) → shown in Balance Sheet.",
+      "Step 2: Revenue Receipts: Regular recurring receipts from normal business operations (e.g., Sale of goods, Rent/Commission received) → shown in Trading/P&L A/c.",
+      "Step 3: Deferred Revenue Expenditure: Revenue in nature but unusually heavy with benefits extending over 3–5 years (e.g., massive product launch advertising), written off gradually over those years."
+    ]
+  },
+  {
+    "id": "rep_11acc_047",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Explain the treatment of: (i) 'Adjusted Purchases' appearing in Trial Balance, (ii) 'Wages and Salaries' vs 'Salaries and Wages', and (iii) 'Carriage Inwards' vs 'Carriage Outwards' in Final Accounts.",
+    "mathExpression": "Adjusted Purchases = Op. Stock + Net Purchases - Cl. Stock",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "With Adjusted Purchases, ignore Opening Stock and put Closing Stock ONLY in Balance Sheet; 'Wages & Salaries' → Trading Dr, 'Salaries & Wages' → P&L Dr; Carriage Inwards → Trading Dr, Carriage Outwards → P&L Dr.",
+    "explanationSteps": [
+      "Step 1: Adjusted Purchases (already includes Opening & Closing Stock): Put Adjusted Purchases in Trading Dr., ignore Opening Stock, and show Closing Stock ONLY on the Assets side of Balance Sheet (NOT Trading Cr.).",
+      "Step 2: 'Wages and Salaries' (starts with Wages → direct) goes to Trading A/c Dr.; 'Salaries and Wages' (starts with Salaries → indirect) goes to P&L A/c Dr.",
+      "Step 3: Carriage Inwards (freight on purchases → direct) goes to Trading A/c Dr.; Carriage Outwards (freight on sales → indirect) goes to P&L A/c Dr."
+    ]
+  },
+  {
+    "id": "rep_11acc_048",
+    "chapterName": "Financial Statements of Sole Proprietorship",
+    "questionText": "Calculate Operating Profit and Gross Profit if: Cost of Goods Sold = ₹4,00,000, Gross Profit = 20% ON SALES, Office Expenses = ₹30,000, Selling Expenses = ₹25,000.",
+    "mathExpression": "20% on Sales = 25% (1/4) on Cost",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Gross Profit = ₹1,00,000 (Sales = ₹5,00,000); Operating Profit = ₹45,000.",
+    "explanationSteps": [
+      "Step 1: Let Sales = 100 ⇒ Gross Profit = 20 ⇒ COGS = 100 - 20 = 80.",
+      "Step 2: Since COGS = ₹4,00,000 corresponds to 80%, Gross Profit = ₹4,00,000 × (20 / 80) = ₹1,00,000 (and Sales = ₹5,00,000).",
+      "Step 3: Operating Profit = Gross Profit - Operating Expenses = ₹1,00,000 - (₹30,000 + ₹25,000) = ₹45,000."
+    ]
+  },
+  {
+    "id": "rep_11acc_049",
+    "chapterName": "Accounts from Incomplete Records",
+    "questionText": "What are Incomplete Records (Single Entry System)? State four limitations of the Single Entry System and differentiate between a Balance Sheet and a Statement of Affairs.",
+    "mathExpression": "Statement of Affairs: Prepared from incomplete records to find Capital (Assets - Liabilities)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Unscientific system recording mainly Cash & Personal accounts; Limitations: no Trial Balance, cannot compute true profit, prone to fraud, not accepted by tax authorities; Statement of Affairs estimates capital (not double-entry verified).",
+    "explanationSteps": [
+      "Step 1: Incomplete Records (Single Entry): An unscientific, incomplete method where only Cash Book and Personal accounts (Debtors/Creditors) are maintained while Real & Nominal accounts are ignored.",
+      "Step 2: Limitations: Trial Balance cannot be prepared (no arithmetical check), Trading/P&L cannot be drafted, difficult to detect fraud, and not accepted by tax authorities or banks.",
+      "Step 3: Balance Sheet vs Statement of Affairs: Balance Sheet is prepared from double-entry ledger accounts showing true financial position; Statement of Affairs is prepared from incomplete records/estimates primarily to ascertain Opening or Closing Capital."
+    ]
+  },
+  {
+    "id": "rep_11acc_050",
+    "chapterName": "Accounts from Incomplete Records",
+    "questionText": "A trader keeps books under Single Entry. Capital on 1 April 2024 was ₹2,00,000 and on 31 March 2025 was ₹3,20,000. During the year he withdrew ₹4,000 per month for personal use and introduced ₹50,000 additional capital. Calculate his Profit or Loss for 2024–25.",
+    "mathExpression": "Profit = Closing Capital + Drawings - Additional Capital - Opening Capital",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Net Profit = ₹1,18,000.",
+    "explanationSteps": [
+      "Step 1: Total Drawings = ₹4,000 × 12 = ₹48,000.",
+      "Step 2: Adjusted Closing Capital = Closing Capital (₹3,20,000) + Drawings (₹48,000) - Additional Capital (₹50,000) = ₹3,18,000.",
+      "Step 3: Net Profit = Adjusted Closing Capital (₹3,18,000) - Opening Capital (₹2,00,000) = ₹1,18,000."
+    ]
+  }
+]

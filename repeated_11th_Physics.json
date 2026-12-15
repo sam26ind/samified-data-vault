@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "rep_11p_001",
+    "chapterName": "Units and Measurements",
+    "questionText": "State the Principle of Homogeneity of Dimensions. Using dimensional analysis, derive the expression for the time period T of a simple pendulum depending on mass m, length l, and acceleration due to gravity g.",
+    "mathExpression": "T = k √(l / g)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "T = k √(l / g) = 2π √(l / g) (independent of mass m).",
+    "explanationSteps": [
+      "Step 1: Principle of Homogeneity: Every term in a physically correct equation must have identical dimensions.",
+      "Step 2: Let T = k · mᵃ · lᵇ · gᶜ ⇒ [M⁰L⁰T¹] = [M]ᵃ [L]ᵇ [LT⁻²]ᶜ = [Mᵃ L^(b+c) T^(-2c)].",
+      "Step 3: Equating powers: a = 0; -2c = 1 ⇒ c = -1/2; b + c = 0 ⇒ b = +1/2.",
+      "Step 4: Thus T = k · l^(1/2) · g^(-1/2) = k √(l / g) (experimentally k = 2π)."
+    ]
+  },
+  {
+    "id": "rep_11p_002",
+    "chapterName": "Units and Measurements",
+    "questionText": "Check the dimensional consistency of the equation: (i) s = ut + ½at², and (ii) ½mv² = mgh. Also convert 1 Joule into ergs using dimensional analysis.",
+    "mathExpression": "1 J = 10⁷ erg",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Both equations are dimensionally consistent ([L] and [ML²T⁻²]); 1 J = 10⁷ erg.",
+    "explanationSteps": [
+      "Step 1: For s = ut + ½at²: [s] = [L]; [ut] = [LT⁻¹][T] = [L]; [at²] = [LT⁻²][T²] = [L] ⇒ Dimensionally consistent.",
+      "Step 2: For ½mv² = mgh: [mv²] = [M][LT⁻¹]² = [ML²T⁻²]; [mgh] = [M][LT⁻²][L] = [ML²T⁻²] ⇒ Dimensionally consistent.",
+      "Step 3: Conversion (Energy = [ML²T⁻²]): n₂ = n₁(M₁/M₂)¹(L₁/L₂)²(T₁/T₂)⁻² = 1 × (10³ g / 1 g)¹ × (10² cm / 1 cm)² × (1)⁻² = 10³ × 10⁴ = 10⁷ erg."
+    ]
+  },
+  {
+    "id": "rep_11p_003",
+    "chapterName": "Units and Measurements",
+    "questionText": "Write the dimensional formulae of: (i) Universal Gravitational Constant (G), (ii) Planck's Constant (h), (iii) Coefficient of Viscosity (η), and (iv) Surface Tension (S). State two limitations of dimensional analysis.",
+    "mathExpression": "[G] = [M⁻¹L³T⁻²] | [h] = [ML²T⁻¹] | [η] = [ML⁻¹T⁻¹] | [S] = [MT⁻²]",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "G: [M⁻¹L³T⁻²], h: [ML²T⁻¹], η: [ML⁻¹T⁻¹], S: [MT⁻²]; Limitations: cannot find dimensionless constants (like 2π, ½) or derive trigonometric/exponential/sum-based formulas.",
+    "explanationSteps": [
+      "Step 1: G = Fr²/(m₁m₂) ⇒ [MLT⁻²][L²]/[M²] = [M⁻¹L³T⁻²]; h = E/ν ⇒ [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹].",
+      "Step 2: η = F / (A · dv/dx) ⇒ [MLT⁻²] / ([L²][T⁻¹]) = [ML⁻¹T⁻¹]; S = F/l ⇒ [MLT⁻²]/[L] = [MT⁻²].",
+      "Step 3: Limitations: Cannot determine dimensionless numerical constants (e.g., 2π or ½), fails if a quantity depends on >3 base quantities, and cannot handle sin/cos/log/exp terms or equations with added terms."
+    ]
+  },
+  {
+    "id": "rep_11p_004",
+    "chapterName": "Motion in a Straight Line",
+    "questionText": "Derive the three kinematic equations of uniformly accelerated motion (v = u + at, s = ut + ½at², v² - u² = 2as) using the calculus (integration) method.",
+    "mathExpression": "v = u + at | s = ut + ½at² | v² - u² = 2as",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v = u + at; s = ut + ½at²; v² - u² = 2as (derived via integration).",
+    "explanationSteps": [
+      "Step 1: First Equation: a = dv/dt ⇒ dv = a dt. Integrating from u to v (t = 0 to t): [v]_u^v = a[t]_0^t ⇒ v - u = at ⇒ v = u + at.",
+      "Step 2: Second Equation: v = ds/dt ⇒ ds = (u + at) dt. Integrating from 0 to s (t = 0 to t): s = ut + ½at².",
+      "Step 3: Third Equation: a = dv/dt = (dv/ds)(ds/dt) = v(dv/ds) ⇒ v dv = a ds.",
+      "Step 4: Integrating from u to v (0 to s): [v²/2]_u^v = a[s]_0^s ⇒ v² - u² = 2as."
+    ]
+  },
+  {
+    "id": "rep_11p_005",
+    "chapterName": "Motion in a Straight Line",
+    "questionText": "Derive the expression for the distance travelled by a uniformly accelerated body in the nth second (s_n). A body starting from rest moves with acceleration 4 m/s²; find the distance covered in the 5th second.",
+    "mathExpression": "s_n = u + (a / 2)(2n - 1)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "s_n = u + (a/2)(2n - 1); For u = 0, a = 4 m/s², n = 5: s₅ = 18 m.",
+    "explanationSteps": [
+      "Step 1: Distance in n seconds: S_n = un + ½an². Distance in (n - 1) seconds: S_(n-1) = u(n - 1) + ½a(n - 1)².",
+      "Step 2: Distance in nth second: s_n = S_n - S_(n-1) = u + ½a[n² - (n² - 2n + 1)] = u + (a/2)(2n - 1).",
+      "Step 3: Numerical: s₅ = 0 + (4/2)(2×5 - 1) = 2 × 9 = 18 m."
+    ]
+  },
+  {
+    "id": "rep_11p_006",
+    "chapterName": "Motion in a Straight Line",
+    "questionText": "The position of an object moving along x-axis is given by x = a + bt², where a = 8.5 m, b = 2.5 m/s², and t is in seconds. Find (i) velocity at t = 0 s and t = 2.0 s, and (ii) average velocity between t = 2.0 s and t = 4.0 s.",
+    "mathExpression": "v = dx/dt = 2bt | v_avg = (x₂ - x₁)/(t₂ - t₁)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) v(0) = 0 m/s, v(2) = 10 m/s; (ii) v_avg = 15 m/s.",
+    "explanationSteps": [
+      "Step 1: Instantaneous velocity v = dx/dt = d/dt(a + bt²) = 2bt = 5t m/s.",
+      "Step 2: At t = 0 s: v = 0 m/s. At t = 2.0 s: v = 5 × 2 = 10 m/s.",
+      "Step 3: x(2) = 8.5 + 2.5(4) = 18.5 m; x(4) = 8.5 + 2.5(16) = 48.5 m.",
+      "Step 4: Average velocity = (48.5 - 18.5) / (4 - 2) = 30 / 2 = 15 m/s."
+    ]
+  },
+  {
+    "id": "rep_11p_007",
+    "chapterName": "Motion in a Plane",
+    "questionText": "A projectile is fired at an angle θ with the horizontal with initial velocity u. Show that its trajectory is a parabola, and derive expressions for (i) Time of flight, (ii) Maximum height, and (iii) Horizontal range.",
+    "mathExpression": "y = x tanθ - gx²/(2u²cos²θ) | T = 2u sinθ/g | H = u²sin²θ/(2g) | R = u²sin2θ/g",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Parabolic path; T = 2u sinθ/g; H = u²sin²θ/(2g); R = u²sin(2θ)/g (max at θ = 45°).",
+    "explanationSteps": [
+      "Step 1: Horizontal motion (a_x = 0): x = (u cosθ)t ⇒ t = x / (u cosθ). Vertical motion (a_y = -g): y = (u sinθ)t - ½gt².",
+      "Step 2: Substituting t gives y = x tanθ - [g / (2u²cos²θ)]x², which is quadratic in x ⇒ parabolic trajectory.",
+      "Step 3: At highest point v_y = 0 ⇒ time to ascend t_m = u sinθ/g ⇒ Time of flight T = 2u sinθ/g, and Max Height H = u²sin²θ/(2g).",
+      "Step 4: Horizontal Range R = (u cosθ) × T = (u² sin 2θ)/g; maximum range occurs at sin 2θ = 1 ⇒ θ = 45°."
+    ]
+  },
+  {
+    "id": "rep_11p_008",
+    "chapterName": "Motion in a Plane",
+    "questionText": "State the Parallelogram Law of Vector Addition. Derive the magnitude and direction of the resultant vector R⃗ of two vectors A⃗ and B⃗ inclined at an angle θ.",
+    "mathExpression": "R = √(A² + B² + 2AB cosθ) | tanα = (B sinθ) / (A + B cosθ)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "R = √(A² + B² + 2AB cosθ); direction tanα = B sinθ / (A + B cosθ).",
+    "explanationSteps": [
+      "Step 1: Statement: If two vectors acting simultaneously at a point are represented in magnitude and direction by two adjacent sides of a parallelogram, their resultant is given by the diagonal passing through that point.",
+      "Step 2: Drop perpendicular DN from tip D of diagonal OD onto extended base OA (length A): AN = B cosθ and DN = B sinθ.",
+      "Step 3: In right △OND: R² = (A + B cosθ)² + (B sinθ)² = A² + B²(cos²θ + sin²θ) + 2AB cosθ ⇒ R = √(A² + B² + 2AB cosθ).",
+      "Step 4: Direction α with A⃗: tanα = DN / ON = (B sinθ) / (A + B cosθ)."
+    ]
+  },
+  {
+    "id": "rep_11p_009",
+    "chapterName": "Motion in a Plane",
+    "questionText": "Define Uniform Circular Motion and Centripetal Acceleration. Derive the expression a_c = v²/r = ω²r for centripetal acceleration.",
+    "mathExpression": "a_c = v² / r = ω²r",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "a_c = v² / r = ω²r, always directed radially inward toward the centre.",
+    "explanationSteps": [
+      "Step 1: In uniform circular motion, speed v is constant but velocity direction changes continuously, producing an inward centripetal acceleration.",
+      "Step 2: In small time Δt, position vector r⃗ rotates by Δθ (chord |Δr⃗| ≈ rΔθ) and velocity vector v⃗ rotates by the same Δθ (|Δv⃗| ≈ vΔθ).",
+      "Step 3: By similar triangles: |Δv⃗|/v = |Δr⃗|/r ⇒ |Δv⃗|/Δt = (v/r)(|Δr⃗|/Δt).",
+      "Step 4: Taking limit Δt → 0: a_c = (v/r)·v = v²/r = ω²r (using v = ωr)."
+    ]
+  },
+  {
+    "id": "rep_11p_010",
+    "chapterName": "Motion in a Plane",
+    "questionText": "Show that the horizontal range of a projectile is the same for two complementary angles of projection θ and (90° - θ). At what angle of projection is maximum height equal to horizontal range?",
+    "mathExpression": "H = R ⇒ tanθ = 4 ⇒ θ = tan⁻¹(4) ≈ 76°",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "R(90° - θ) = u²sin(180° - 2θ)/g = u²sin(2θ)/g = R(θ); H = R at θ = tan⁻¹(4) ≈ 75.96°.",
+    "explanationSteps": [
+      "Step 1: Range for angle θ: R₁ = u²sin(2θ)/g.",
+      "Step 2: Range for (90° - θ): R₂ = u²sin[2(90° - θ)]/g = u²sin(180° - 2θ)/g = u²sin(2θ)/g = R₁.",
+      "Step 3: For H = R: u²sin²θ/(2g) = u²(2sinθ cosθ)/g ⇒ sinθ / 2 = 2 cosθ ⇒ tanθ = 4 ⇒ θ = tan⁻¹(4) ≈ 76°."
+    ]
+  },
+  {
+    "id": "rep_11p_011",
+    "chapterName": "Laws of Motion",
+    "questionText": "Derive the expression for the maximum safe speed of a vehicle moving on a banked circular road of radius r, banking angle θ, and coefficient of friction μ. Also find the optimum speed (without wear of tyres).",
+    "mathExpression": "v_max = √[rg (μ + tanθ) / (1 - μ tanθ)] | v_opt = √(rg tanθ)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v_max = √[rg(μ + tanθ)/(1 - μ tanθ)]; Optimum speed (μ = 0): v_opt = √(rg tanθ).",
+    "explanationSteps": [
+      "Step 1: Resolve normal reaction N and friction f (down the incline at max speed) into vertical and horizontal components.",
+      "Step 2: Vertical equilibrium: N cosθ = mg + f sinθ = mg + μN sinθ ⇒ N(cosθ - μ sinθ) = mg (Eq. 1).",
+      "Step 3: Horizontal centripetal force: N sinθ + f cosθ = mv²/r ⇒ N(sinθ + μ cosθ) = mv²/r (Eq. 2).",
+      "Step 4: Divide Eq. 2 by Eq. 1 and divide numerator/denominator by cosθ: v_max = √[rg(tanθ + μ)/(1 - μ tanθ)]. Putting μ = 0 gives optimum speed v_opt = √(rg tanθ)."
+    ]
+  },
+  {
+    "id": "rep_11p_012",
+    "chapterName": "Laws of Motion",
+    "questionText": "State Newton's Second Law of Motion and show that Newton's First and Third Laws are contained in the Second Law (or derive Law of Conservation of Linear Momentum from it).",
+    "mathExpression": "F = dp / dt = ma | F_ext = 0 ⇒ p_total = constant",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "F = dp/dt; if F = 0 then v = constant (First Law); for isolated 2-body system F₁₂ + F₂₁ = d(p₁+p₂)/dt = 0 ⇒ F₁₂ = -F₂₁ (Third Law & Momentum Conservation).",
+    "explanationSteps": [
+      "Step 1: Second Law: Rate of change of linear momentum is directly proportional to applied external force: F = dp/dt = ma.",
+      "Step 2: First Law from Second: If F = 0, then a = 0 ⇒ v = constant (body remains at rest or uniform motion).",
+      "Step 3: Third Law & Momentum Conservation: For an isolated two-body system (F_ext = 0), d(p₁ + p₂)/dt = 0 ⇒ dp₁/dt + dp₂/dt = 0 ⇒ F₁₂ = -F₂₁, and total momentum p₁ + p₂ remains conserved."
+    ]
+  },
+  {
+    "id": "rep_11p_013",
+    "chapterName": "Laws of Motion",
+    "questionText": "Explain why it is easier to pull a lawn roller than to push it. Also define Angle of Friction and Angle of Repose, showing that both are equal.",
+    "mathExpression": "tanθ = μ_s | tanα = μ_s ⇒ θ = α",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Pulling reduces normal reaction (N = mg - F sinθ) hence lowers friction, while pushing increases N (N = mg + F sinθ); Angle of friction = Angle of repose = tan⁻¹(μ_s).",
+    "explanationSteps": [
+      "Step 1: Pushing at angle θ pushes downward: N = mg + F sinθ ⇒ friction f_push = μ(mg + F sinθ) increases.",
+      "Step 2: Pulling at angle θ lifts slightly: N = mg - F sinθ ⇒ friction f_pull = μ(mg - F sinθ) decreases, making pulling easier.",
+      "Step 3: Angle of Friction (θ): tanθ = f_max / N = μ_s. Angle of Repose (α): On an incline at limiting slide, mg sinα = μ_s mg cosα ⇒ tanα = μ_s. Hence θ = α."
+    ]
+  },
+  {
+    "id": "rep_11p_014",
+    "chapterName": "Laws of Motion",
+    "questionText": "State the Impulse-Momentum Theorem. Why does a cricketer pull his hands backward while catching a fast-moving ball? State three laws of limiting static friction.",
+    "mathExpression": "J = F · Δt = Δp = m(v - u)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Impulse equals change in momentum (F·Δt = Δp); pulling hands back increases Δt, reducing average impact force F = Δp/Δt on palms.",
+    "explanationSteps": [
+      "Step 1: Impulse-Momentum Theorem: Impulse J = ∫F dt = F_avg·Δt equals total change in linear momentum Δp.",
+      "Step 2: Catching a ball: For a fixed momentum change Δp, pulling hands backward increases time of impact Δt, thereby reducing average force F = Δp/Δt and preventing injury.",
+      "Step 3: Laws of Limiting Friction: (i) f_max ∝ N (f_max = μ_s N), (ii) independent of apparent contact area, (iii) depends on nature/roughness of surfaces."
+    ]
+  },
+  {
+    "id": "rep_11p_015",
+    "chapterName": "Work, Energy and Power",
+    "questionText": "State and prove the Work-Energy Theorem for a variable force.",
+    "mathExpression": "W = ∫ F dx = ΔK = ½mv² - ½mu²",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Work done by net force equals change in kinetic energy: W = K_f - K_i = ½mv² - ½mu².",
+    "explanationSteps": [
+      "Step 1: Statement: The work done by the net force acting on a body equals the change in its kinetic energy.",
+      "Step 2: Proof for variable force: Kinetic energy K = ½mv² ⇒ dK/dt = m·v·(dv/dt) = (ma)v = F·(dx/dt) ⇒ dK = F dx.",
+      "Step 3: Integrating from initial state (x_i, K_i) to final state (x_f, K_f): ∫_(K_i)^(K_f) dK = ∫_(x_i)^(x_f) F dx ⇒ K_f - K_i = W."
+    ]
+  },
+  {
+    "id": "rep_11p_016",
+    "chapterName": "Work, Energy and Power",
+    "questionText": "Discuss an Elastic Collision in one dimension between two bodies of masses m₁ and m₂ moving with velocities u₁ and u₂. Derive expressions for their final velocities v₁ and v₂ and discuss the case when m₁ = m₂.",
+    "mathExpression": "v₁ = [(m₁-m₂)u₁ + 2m₂u₂]/(m₁+m₂) | v₂ = [2m₁u₁ + (m₂-m₁)u₂]/(m₁+m₂)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v₁ = [(m₁-m₂)u₁ + 2m₂u₂]/(m₁+m₂), v₂ = [2m₁u₁ + (m₂-m₁)u₂]/(m₁+m₂); when m₁ = m₂, bodies simply exchange their velocities (v₁ = u₂, v₂ = u₁).",
+    "explanationSteps": [
+      "Step 1: Momentum conservation: m₁(u₁ - v₁) = m₂(v₂ - u₂) (Eq. 1).",
+      "Step 2: Kinetic energy conservation: ½m₁(u₁² - v₁²) = ½m₂(v₂² - u₂²) (Eq. 2).",
+      "Step 3: Dividing Eq. 2 by Eq. 1: u₁ + v₁ = v₂ + u₂ ⇒ u₁ - u₂ = v₂ - v₁ (relative velocity of approach = separation).",
+      "Step 4: Substituting v₂ = u₁ - u₂ + v₁ into Eq. 1 yields v₁ = [(m₁-m₂)u₁ + 2m₂u₂]/(m₁+m₂) and v₂ = [2m₁u₁ + (m₂-m₁)u₂]/(m₁+m₂). If m₁ = m₂, v₁ = u₂ and v₂ = u₁."
+    ]
+  },
+  {
+    "id": "rep_11p_017",
+    "chapterName": "Work, Energy and Power",
+    "questionText": "Derive the expression for potential energy stored in a stretched or compressed spring of spring constant k. Show graphically how kinetic energy, potential energy, and total energy of a spring-block system vary with displacement.",
+    "mathExpression": "U = ½kx² | E = K + U = ½kA² (constant)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Spring PE U = ½kx²; U is parabolic upward, K is parabolic downward, and Total Energy E = ½kA² is a horizontal straight line.",
+    "explanationSteps": [
+      "Step 1: By Hooke's Law, spring restoring force F_s = -kx, so external force needed to stretch slowly is F_ext = +kx.",
+      "Step 2: Work done in stretching from 0 to x: W = ∫₀^x kx dx = ½kx², stored as elastic potential energy U = ½kx².",
+      "Step 3: At extreme ends (x = ±A), K = 0 and U = ½kA²; at mean position (x = 0), U = 0 and K = ½kA²; total mechanical energy E = K + U = ½kA² remains constant."
+    ]
+  },
+  {
+    "id": "rep_11p_018",
+    "chapterName": "Work, Energy and Power",
+    "questionText": "Differentiate between Conservative and Non-Conservative forces with two examples each. Show that total mechanical energy of a freely falling body remains conserved.",
+    "mathExpression": "E = K + U = mgh (constant at all heights)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Conservative force work is path-independent & zero over closed loop (gravity, spring); Non-conservative is path-dependent & dissipates energy (friction, viscous drag); E = mgh everywhere during free fall.",
+    "explanationSteps": [
+      "Step 1: Conservative Forces (gravity, electrostatic, spring force): Work depends only on initial & final positions, is zero around a closed path, and mechanical energy is conserved.",
+      "Step 2: Non-Conservative Forces (friction, air drag): Work depends on path length, is non-zero around a closed path, and dissipates mechanical energy as heat.",
+      "Step 3: Free fall from height h: At top (A): E = 0 + mgh = mgh. After falling distance x (B): v² = 2gx ⇒ E = ½m(2gx) + mg(h-x) = mgh. At ground (C): v² = 2gh ⇒ E = mgh + 0 = mgh."
+    ]
+  },
+  {
+    "id": "rep_11p_019",
+    "chapterName": "System of Particles and Rotational Motion",
+    "questionText": "Define Torque (τ) and Angular Momentum (L). Establish the relation between them (τ = dL/dt) and state the Law of Conservation of Angular Momentum with two real-life examples.",
+    "mathExpression": "τ⃗ = r⃗ × F⃗ | L⃗ = r⃗ × p⃗ | τ⃗ = dL⃗ / dt",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "τ⃗ = dL⃗/dt; if τ_ext = 0, L = Iω = constant (examples: ice-skater pulling arms in spins faster; diver curling body in mid-air).",
+    "explanationSteps": [
+      "Step 1: Torque τ⃗ = r⃗ × F⃗ (rotational analogue of force); Angular momentum L⃗ = r⃗ × p⃗ (rotational analogue of linear momentum).",
+      "Step 2: Differentiate L⃗ w.r.t. t: dL⃗/dt = (dr⃗/dt × p⃗) + (r⃗ × dp⃗/dt) = (v⃗ × mv⃗) + (r⃗ × F⃗) = 0 + τ⃗ = τ⃗.",
+      "Step 3: Conservation Law: When net external torque τ_ext = 0, dL⃗/dt = 0 ⇒ L = Iω = constant (I₁ω₁ = I₂ω₂).",
+      "Step 4: Examples: (i) A ballet dancer/skater folds arms inward to reduce I, increasing angular speed ω. (ii) A diver tucks limbs to do fast somersaults, then stretches out before entering water."
+    ]
+  },
+  {
+    "id": "rep_11p_020",
+    "chapterName": "System of Particles and Rotational Motion",
+    "questionText": "Define Moment of Inertia (I) and Radius of Gyration (K). Write the Moment of Inertia formulae for a thin ring, uniform disc, thin rod (about centre), and solid sphere about their symmetry axes.",
+    "mathExpression": "I = ∑m_i r_i² = MK²",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Ring: MR²; Disc: ½MR²; Thin Rod (centre): (1/12)ML²; Solid Sphere (diameter): (2/5)MR².",
+    "explanationSteps": [
+      "Step 1: Moment of Inertia I = ∑m_i r_i² measures rotational inertia depending on mass distribution and axis of rotation; Radius of Gyration K = √(I/M).",
+      "Step 2: Thin circular ring (axis ⊥ plane through centre): I = MR². Uniform circular disc (axis ⊥ plane through centre): I = ½MR².",
+      "Step 3: Thin uniform rod (axis ⊥ rod through centre): I = (1/12)ML². Solid sphere (about diameter): I = (2/5)MR²."
+    ]
+  },
+  {
+    "id": "rep_11p_021",
+    "chapterName": "System of Particles and Rotational Motion",
+    "questionText": "Establish the relation between Torque and Angular Acceleration (τ = Iα) and between Rotational Kinetic Energy and Moment of Inertia (K_rot = ½Iω²).",
+    "mathExpression": "τ = Iα | K_rot = ½Iω²",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "τ = Iα; K_rot = ½Iω².",
+    "explanationSteps": [
+      "Step 1: Consider a rigid body rotating about a fixed axis with angular velocity ω and angular acceleration α. For the ith particle at distance r_i: v_i = r_iω and a_t = r_iα.",
+      "Step 2: Torque on ith particle: τ_i = r_i F_i = r_i(m_i r_i α) = m_i r_i² α ⇒ Total torque τ = (∑m_i r_i²)α = Iα.",
+      "Step 3: Rotational KE: K_rot = ∑½m_i v_i² = ∑½m_i(r_iω)² = ½(∑m_i r_i²)ω² = ½Iω²."
+    ]
+  },
+  {
+    "id": "rep_11p_022",
+    "chapterName": "System of Particles and Rotational Motion",
+    "questionText": "Define Centre of Mass (COM) of a two-particle system. Show that in the absence of external forces, the velocity of the centre of mass remains constant.",
+    "mathExpression": "R⃗_cm = (m₁r₁⃗ + m₂r₂⃗)/(m₁ + m₂) | M·A⃗_cm = F⃗_ext",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "R⃗_cm = (m₁r₁⃗ + m₂r₂⃗)/(m₁ + m₂); since internal forces cancel in pairs, F_ext = 0 ⇒ A_cm = 0 ⇒ V_cm = constant.",
+    "explanationSteps": [
+      "Step 1: Centre of Mass is the point where the entire mass of a system behaves as if concentrated for translational motion: R⃗_cm = (∑m_i r⃗_i) / M.",
+      "Step 2: Differentiating twice: M·A⃗_cm = ∑m_i a⃗_i = F⃗_ext + F⃗_int.",
+      "Step 3: By Newton's Third Law, internal forces cancel in equal and opposite pairs (F⃗_int = 0), so M·A⃗_cm = F⃗_ext. When F⃗_ext = 0, A⃗_cm = 0 ⇒ V⃗_cm = constant."
+    ]
+  },
+  {
+    "id": "rep_11p_023",
+    "chapterName": "Gravitation",
+    "questionText": "Derive expressions for the variation of acceleration due to gravity g with (i) altitude h above Earth's surface and (ii) depth d below Earth's surface. What is the value of g at the centre of the Earth?",
+    "mathExpression": "g_h = g(1 - 2h/R) [h<<R] | g_d = g(1 - d/R)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Altitude: g_h = gR²/(R+h)² ≈ g(1 - 2h/R); Depth: g_d = g(1 - d/R); At centre (d = R): g = 0.",
+    "explanationSteps": [
+      "Step 1: On surface: g = GM/R². At height h: g_h = GM/(R + h)² = g[R/(R + h)]² = g(1 + h/R)⁻².",
+      "Step 2: For h << R, binomial expansion gives g_h ≈ g(1 - 2h/R) (decreases with height).",
+      "Step 3: At depth d, effective inner sphere has radius (R - d) and mass M' = (4/3)π(R - d)³ρ ⇒ g_d = (4/3)πG(R - d)ρ = g(1 - d/R).",
+      "Step 4: At the centre of the Earth (d = R): g_centre = g(1 - 1) = 0."
+    ]
+  },
+  {
+    "id": "rep_11p_024",
+    "chapterName": "Gravitation",
+    "questionText": "Define Escape Speed (v_e) and Orbital Speed (v_o) of an Earth satellite. Derive both formulae and establish the relation between them (v_e = √2 v_o).",
+    "mathExpression": "v_e = √(2GM/R) = √(2gR) ≈ 11.2 km/s | v_o = √(gR) ≈ 7.92 km/s",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v_e = √(2gR) = 11.2 km/s; near-surface v_o = √(gR) = 7.92 km/s; v_e = √2 · v_o.",
+    "explanationSteps": [
+      "Step 1: Escape Speed: Minimum launch speed to escape Earth's gravity (reach ∞ with zero speed). By energy conservation: ½mv_e² - GMm/R = 0 ⇒ v_e = √(2GM/R) = √(2gR) ≈ 11.2 km/s.",
+      "Step 2: Orbital Speed: Centripetal force = Gravity: mv_o²/(R+h) = GMm/(R+h)² ⇒ v_o = √[GM/(R+h)].",
+      "Step 3: For a satellite very close to Earth's surface (h << R): v_o = √(GM/R) = √(gR) ≈ 7.92 km/s.",
+      "Step 4: Comparing both gives v_e = √2 · v_o."
+    ]
+  },
+  {
+    "id": "rep_11p_025",
+    "chapterName": "Gravitation",
+    "questionText": "State Kepler's three Laws of Planetary Motion. Show that Kepler's Second Law (Law of Areas) is a direct consequence of Conservation of Angular Momentum.",
+    "mathExpression": "dA / dt = L / (2m) = constant | T² ∝ a³",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Elliptical orbits, 2. Equal areas in equal times (dA/dt = L/2m = const), 3. T² ∝ a³.",
+    "explanationSteps": [
+      "Step 1: First Law (Orbits): Every planet orbits the Sun in an ellipse with the Sun at one focus. Third Law (Periods): T² ∝ a³.",
+      "Step 2: Second Law (Areas): Line joining planet to Sun sweeps equal areas in equal intervals of time.",
+      "Step 3: Proof: Infinitesimal area swept dA⃗ = ½(r⃗ × dr⃗) ⇒ areal velocity dA⃗/dt = ½(r⃗ × v⃗) = L⃗ / (2m).",
+      "Step 4: Since gravitational pull is a central force, torque τ⃗ = r⃗ × F⃗ = 0 ⇒ L⃗ = constant ⇒ dA/dt = constant."
+    ]
+  },
+  {
+    "id": "rep_11p_026",
+    "chapterName": "Gravitation",
+    "questionText": "Derive the expression for Total Energy of a satellite orbiting Earth at height h. What is the physical significance of the negative sign in total energy?",
+    "mathExpression": "K = +GMm/(2r) | U = -GMm/r | E = -GMm/(2r)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "E = -GMm / [2(R + h)]; negative sign signifies the satellite is gravitationally bound to Earth.",
+    "explanationSteps": [
+      "Step 1: Let orbital radius be r = R + h. Orbital speed v_o = √(GM/r) ⇒ Kinetic Energy K = ½mv_o² = +GMm / (2r).",
+      "Step 2: Gravitational Potential Energy U = -GMm / r.",
+      "Step 3: Total Energy E = K + U = GMm/(2r) - GMm/r = -GMm / (2r) = -GMm / [2(R + h)].",
+      "Step 4: The negative sign indicates the satellite is in a bound state—positive energy +GMm/(2r) (binding energy) must be supplied to free it to infinity."
+    ]
+  },
+  {
+    "id": "rep_11p_027",
+    "chapterName": "Mechanical Properties of Solids",
+    "questionText": "Draw and explain the Stress-Strain curve for a metallic wire under tension, clearly marking the proportional limit, elastic limit (yield point), permanent set, ultimate tensile strength, and fracture point. Differentiate between ductile and brittle materials.",
+    "mathExpression": "Hooke's Law: Stress ∝ Strain (within proportional limit)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "O–A linear (Hooke's law), B yield point, D ultimate tensile strength, E fracture point; Ductile materials have large plastic region (D–E wide), Brittle fracture right after elastic limit (D–E narrow).",
+    "explanationSteps": [
+      "Step 1: Region O to A (Proportional Limit): Curve is linear; Hooke's Law holds strictly. Point B (Elastic Limit / Yield Point): Max stress from which wire still regains original dimensions.",
+      "Step 2: Region B to D (Plastic Deformation): Unloading leaves a Permanent Set; point D marks Ultimate Tensile Strength (max stress wire can bear).",
+      "Step 3: Point E (Fracture Point): Wire thins (necks) and snaps even at lower stress.",
+      "Step 4: Ductile (Cu, steel): D and E are far apart (can be drawn into wires). Brittle (glass, cast iron): D and E are very close (shatter without stretching)."
+    ]
+  },
+  {
+    "id": "rep_11p_028",
+    "chapterName": "Mechanical Properties of Solids",
+    "questionText": "Define Young's Modulus (Y), Bulk Modulus (B), and Shear Modulus (G). Derive the expression for elastic potential energy per unit volume stored in a stretched wire.",
+    "mathExpression": "u = ½ × Stress × Strain = ½ Y (Strain)²",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Y = (F/A)/(ΔL/L), B = -ΔP/(ΔV/V), G = (F/A)/θ; Energy density u = ½ × Stress × Strain.",
+    "explanationSteps": [
+      "Step 1: Y = Longitudinal stress / Longitudinal strain = FL/(AΔL); B = Hydraulic stress / Volumetric strain = -P/(ΔV/V); G = Shearing stress / Shearing strain.",
+      "Step 2: Restoring force at extension l is F = (YA/L)l. Work done to stretch from 0 to ΔL: W = ∫₀^(ΔL) (YA/L)l dl = ½(YA/L)(ΔL)² = ½ F · ΔL.",
+      "Step 3: Energy per unit volume (Volume = AL): u = (½ F · ΔL) / (AL) = ½ (F/A)(ΔL/L) = ½ × Stress × Strain."
+    ]
+  },
+  {
+    "id": "rep_11p_029",
+    "chapterName": "Mechanical Properties of Solids",
+    "questionText": "Why is Steel more elastic than Rubber? Why are girders (beams) used in bridges shaped like the letter 'I'?",
+    "mathExpression": "Y_steel > Y_rubber | δ = Wl³ / (4Ybd³)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Steel has a much larger Young's modulus (produces smaller strain for the same stress); I-shaped girders maximise depth d (reducing sagging δ ∝ 1/d³) while saving material weight and cost.",
+    "explanationSteps": [
+      "Step 1: Elasticity is measured by Young's modulus Y = Stress / Strain. For identical dimensions and load, steel stretches far less than rubber ⇒ Y_steel >> Y_rubber ⇒ steel is more elastic.",
+      "Step 2: Depression (sagging) of a loaded beam is δ = Wl³ / (4Ybd³). Increasing depth d drastically reduces sagging (∝ 1/d³).",
+      "Step 3: An I-section provides large load-bearing surface and depth while removing unneeded middle material, preventing buckling and cutting weight/cost."
+    ]
+  },
+  {
+    "id": "rep_11p_030",
+    "chapterName": "Mechanical Properties of Fluids",
+    "questionText": "State and prove Bernoulli's Principle for the steady, incompressible, non-viscous flow of a fluid. Mention two practical applications (e.g., aerofoil lift, magnus effect, atomiser).",
+    "mathExpression": "P + ½ρv² + ρgh = constant",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "P + ½ρv² + ρgh = constant (conservation of energy for streamline flow); Applications: aeroplane wing lift, Venturimeter, spinning ball Magnus effect, perfume spray atomiser.",
+    "explanationSteps": [
+      "Step 1: Statement: Along a streamline of ideal (non-viscous, incompressible, steady) fluid flow, the sum of pressure energy, kinetic energy per unit volume, and potential energy per unit volume remains constant.",
+      "Step 2: In time Δt, fluid of mass Δm = ρΔV enters end 1 (P₁, A₁, v₁, h₁) and leaves end 2 (P₂, A₂, v₂, h₂). Net pressure work done ΔW = (P₁ - P₂)ΔV.",
+      "Step 3: By Work-Energy Theorem: ΔW = ΔK + ΔU ⇒ (P₁ - P₂)ΔV = ½ρΔV(v₂² - v₁²) + ρΔVg(h₂ - h₁).",
+      "Step 4: Dividing by ΔV and rearranging: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂ = constant."
+    ]
+  },
+  {
+    "id": "rep_11p_031",
+    "chapterName": "Mechanical Properties of Fluids",
+    "questionText": "Derive the Ascent Formula for capillary rise of a liquid of surface tension S, density ρ, and contact angle θ inside a narrow capillary tube of radius r.",
+    "mathExpression": "h = (2S cosθ) / (rρg)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "h = 2S cosθ / (rρg)",
+    "explanationSteps": [
+      "Step 1: For a wetting liquid (θ < 90°), the meniscus is concave upward with radius of curvature R = r / cosθ.",
+      "Step 2: Pressure just below the concave meniscus is less than atmospheric pressure P_a by 2S/R = (2S cosθ)/r.",
+      "Step 3: To restore pressure equilibrium at the flat outside liquid level, liquid rises to height h such that hydrostatic pressure hρg balances this pressure deficit.",
+      "Step 4: Equating: hρg = (2S cosθ)/r ⇒ h = (2S cosθ) / (rρg)."
+    ]
+  },
+  {
+    "id": "rep_11p_032",
+    "chapterName": "Mechanical Properties of Fluids",
+    "questionText": "State Stokes' Law and derive the expression for Terminal Velocity (v_t) of a small sphere of radius r and density ρ falling through a viscous fluid of density σ and viscosity η.",
+    "mathExpression": "F_v = 6πηrv | v_t = (2r²(ρ - σ)g) / (9η)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v_t = 2r²(ρ - σ)g / (9η)",
+    "explanationSteps": [
+      "Step 1: Stokes' Law: Viscous drag force opposing a sphere of radius r moving at speed v is F_v = 6πηrv.",
+      "Step 2: At terminal velocity v_t, net force is zero: Downward Weight = Upward Buoyant Force + Viscous Drag ⇒ (4/3)πr³ρg = (4/3)πr³σg + 6πηrv_t.",
+      "Step 3: Rearranging: 6πηrv_t = (4/3)πr³(ρ - σ)g ⇒ v_t = [2r²(ρ - σ)g] / (9η)."
+    ]
+  },
+  {
+    "id": "rep_11p_033",
+    "chapterName": "Mechanical Properties of Fluids",
+    "questionText": "Derive the expression for excess pressure inside (i) a liquid drop of radius R and (ii) a soap bubble of radius R in air.",
+    "mathExpression": "Drop: ΔP = 2S / R | Soap Bubble: ΔP = 4S / R",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Liquid drop (1 free surface): ΔP = 2S/R; Soap bubble (2 free surfaces): ΔP = 4S/R.",
+    "explanationSteps": [
+      "Step 1: Let excess pressure ΔP = P_i - P_o expand a liquid drop's radius from R to R + ΔR. Work done = Force × ΔR = (ΔP · 4πR²) ΔR.",
+      "Step 2: Increase in surface area ΔA = 4π(R + ΔR)² - 4πR² ≈ 8πRΔR ⇒ Increase in surface energy = S · (8πRΔR).",
+      "Step 3: Equating work and energy: ΔP(4πR²ΔR) = S(8πRΔR) ⇒ ΔP = 2S / R.",
+      "Step 4: A soap bubble has TWO liquid-air surfaces (inner and outer), doubling surface energy change ⇒ ΔP = 4S / R."
+    ]
+  },
+  {
+    "id": "rep_11p_034",
+    "chapterName": "Thermal Properties of Matter",
+    "questionText": "Define coefficients of Linear (α), Superficial (β), and Cubical (γ) thermal expansion of solids. Establish the relation α : β : γ = 1 : 2 : 3.",
+    "mathExpression": "β = 2α | γ = 3α ⇒ α : β : γ = 1 : 2 : 3",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "β = 2α and γ = 3α (hence α : β : γ = 1 : 2 : 3).",
+    "explanationSteps": [
+      "Step 1: Linear expansion: L' = L(1 + αΔT). For a square lamina of side L, new area A' = L'² = L²(1 + αΔT)² ≈ A(1 + 2αΔT) [neglecting α²ΔT²]. Comparing with A' = A(1 + βΔT) gives β = 2α.",
+      "Step 2: For a cube of side L, new volume V' = L'³ = L³(1 + αΔT)³ ≈ V(1 + 3αΔT). Comparing with V' = V(1 + γΔT) gives γ = 3α.",
+      "Step 3: Hence α : β : γ = 1 : 2 : 3."
+    ]
+  },
+  {
+    "id": "rep_11p_035",
+    "chapterName": "Thermal Properties of Matter",
+    "questionText": "Explain Anomalous Expansion of Water between 0°C and 4°C and how it preserves aquatic life in frozen lakes. Also state Wien's Displacement Law and Stefan-Boltzmann Law.",
+    "mathExpression": "λ_m · T = b (constant) | E = σT⁴",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Water has maximum density at 4°C, so ice (0°C) floats on top insulating 4°C liquid water below; Wien's Law: λ_m T = b; Stefan's Law: E = σT⁴.",
+    "explanationSteps": [
+      "Step 1: Anomalous Expansion: Unlike most liquids, water contracts when heated from 0°C to 4°C and reaches maximum density at 4°C (expanding below 4°C).",
+      "Step 2: Aquatic Survival: In winter, surface water cools to 4°C and sinks; further cooling below 4°C keeps lighter 0°C ice floating on top as an insulator, leaving 4°C liquid water below for fish.",
+      "Step 3: Radiation Laws: Wien's Displacement Law: λ_m · T = b (2.9 × 10⁻³ m·K); Stefan-Boltzmann Law: Radiant energy per unit area per second E = σT⁴."
+    ]
+  },
+  {
+    "id": "rep_11p_036",
+    "chapterName": "Thermal Properties of Matter",
+    "questionText": "State Newton's Law of Cooling. A pan filled with hot food cools from 94°C to 86°C in 2 minutes when room temperature is 20°C. How long will it take to cool from 71°C to 69°C?",
+    "mathExpression": "(T₁ - T₂)/t = K[(T₁ + T₂)/2 - T₀]",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Rate of cooling ∝ temperature excess over surroundings; Time = 42 seconds (0.7 min).",
+    "explanationSteps": [
+      "Step 1: Average temperature in Case 1 = (94 + 86)/2 = 90°C; excess over room temp = 90 - 20 = 70°C. Rate: (94 - 86)/2 = K(70) ⇒ 4 = 70K ⇒ K = 4/70.",
+      "Step 2: Average temperature in Case 2 = (71 + 69)/2 = 70°C; excess = 70 - 20 = 50°C.",
+      "Step 3: Apply Newton's Law: (71 - 69)/t = (4/70)(50) ⇒ 2/t = 20/7 ⇒ t = 7/10 = 0.7 min = 42 seconds."
+    ]
+  },
+  {
+    "id": "rep_11p_037",
+    "chapterName": "Thermodynamics",
+    "questionText": "State the First Law of Thermodynamics and use it to derive Mayer's Formula (C_p - C_v = R) for one mole of an ideal gas.",
+    "mathExpression": "ΔQ = ΔU + PΔV | C_p - C_v = R",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ΔQ = ΔU + ΔW (energy conservation); C_p - C_v = R.",
+    "explanationSteps": [
+      "Step 1: First Law of Thermodynamics: Heat supplied ΔQ goes into increasing internal energy ΔU and doing external work ΔW = PΔV: ΔQ = ΔU + PΔV.",
+      "Step 2: At constant volume (ΔV = 0): ΔQ_v = C_v ΔT = ΔU (for 1 mole ideal gas, U depends only on T).",
+      "Step 3: At constant pressure: ΔQ_p = C_p ΔT = ΔU + PΔV. From ideal gas law PV = RT ⇒ PΔV = RΔT.",
+      "Step 4: Substituting ΔU = C_v ΔT and PΔV = RΔT gives C_p ΔT = C_v ΔT + RΔT ⇒ C_p - C_v = R."
+    ]
+  },
+  {
+    "id": "rep_11p_038",
+    "chapterName": "Thermodynamics",
+    "questionText": "Derive the expression for work done during an (i) Isothermal expansion and (ii) Adiabatic expansion of n moles of an ideal gas from volume V₁ to V₂.",
+    "mathExpression": "W_iso = 2.303 nRT log(V₂/V₁) | W_adia = nR(T₁ - T₂)/(γ - 1)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "W_iso = nRT ln(V₂/V₁) = 2.303 nRT log₁₀(V₂/V₁); W_adia = nR(T₁ - T₂)/(γ - 1) = (P₁V₁ - P₂V₂)/(γ - 1).",
+    "explanationSteps": [
+      "Step 1: Isothermal (T constant, PV = nRT): W = ∫_(V₁)^(V₂) P dV = ∫_(V₁)^(V₂) (nRT/V) dV = nRT ln(V₂/V₁) = 2.303 nRT log₁₀(V₂/V₁).",
+      "Step 2: Adiabatic (ΔQ = 0, PV^γ = K): W = ∫_(V₁)^(V₂) (K / V^γ) dV = K [V^(1-γ) / (1 - γ)]_(V₁)^(V₂).",
+      "Step 3: Using K = P₁V₁^γ = P₂V₂^γ: W = (P₂V₂ - P₁V₁)/(1 - γ) = (P₁V₁ - P₂V₂)/(γ - 1) = nR(T₁ - T₂)/(γ - 1)."
+    ]
+  },
+  {
+    "id": "rep_11p_039",
+    "chapterName": "Thermodynamics",
+    "questionText": "Show that the slope of an adiabatic curve is γ times steeper than the slope of an isothermal curve at their point of intersection on a P-V diagram.",
+    "mathExpression": "(dP/dV)_adia = γ · (dP/dV)_iso",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(dP/dV)_iso = -P/V; (dP/dV)_adia = -γ(P/V) ⇒ adiabatic curve is γ (>1) times steeper.",
+    "explanationSteps": [
+      "Step 1: Isothermal: PV = constant. Differentiating: P dV + V dP = 0 ⇒ (dP/dV)_iso = -P/V.",
+      "Step 2: Adiabatic: PV^γ = constant. Differentiating: P(γV^(γ-1)dV) + V^γ dP = 0 ⇒ (dP/dV)_adia = -γ(P/V).",
+      "Step 3: Ratio of slopes = γ > 1, proving the adiabatic curve is steeper than the isothermal curve."
+    ]
+  },
+  {
+    "id": "rep_11p_040",
+    "chapterName": "Thermodynamics",
+    "questionText": "State the Kelvin-Planck and Clausius statements of the Second Law of Thermodynamics. Also state the Zeroth Law of Thermodynamics and the physical quantity it defines.",
+    "mathExpression": "Zeroth Law → Temperature | Second Law → Direction of heat flow / Entropy",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Zeroth law defines Temperature; Kelvin-Planck: no heat engine has 100% efficiency; Clausius: heat cannot flow spontaneously from cold to hot body without external work.",
+    "explanationSteps": [
+      "Step 1: Zeroth Law: If two systems A and B are separately in thermal equilibrium with a third system C, then A and B are in thermal equilibrium with each other—this defines Temperature.",
+      "Step 2: Kelvin-Planck Statement: No process is possible whose sole result is complete absorption of heat from a reservoir and its 100% conversion into work.",
+      "Step 3: Clausius Statement: No process is possible whose sole result is the transfer of heat from a colder object to a hotter object without external work."
+    ]
+  },
+  {
+    "id": "rep_11p_041",
+    "chapterName": "Kinetic Theory",
+    "questionText": "Based on the assumptions of Kinetic Theory of Gases, derive the expression for pressure exerted by an ideal gas (P = ⅓ρv²_rms). Hence give the kinetic interpretation of temperature.",
+    "mathExpression": "P = ⅓ ρ v²_rms | K_avg = (3/2) k_B T",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "P = ⅓(mn/V)v²_rms = ⅓ρv²_rms; Average translational KE per molecule = (3/2)k_B T ∝ T.",
+    "explanationSteps": [
+      "Step 1: Consider N molecules (mass m each) inside a cube of side l. A molecule hitting a y-z wall elastically reverses x-velocity: Δp_x = 2mv_x; time between successive hits = 2l/v_x ⇒ Force = mv_x²/l.",
+      "Step 2: Total pressure on wall (area l²): P = (m/l³)∑v_x² = (mN/V)⟨v_x²⟩. By isotropy, ⟨v_x²⟩ = ⟨v_y²⟩ = ⟨v_z²⟩ = ⅓v²_rms.",
+      "Step 3: Thus P = ⅓(mN/V)v²_rms = ⅓ρv²_rms.",
+      "Step 4: Kinetic Interpretation of T: PV = ⅓Nmv²_rms = (2/3)N(½mv²_rms). Equating to PV = Nk_B T yields average KE per molecule = (3/2)k_B T (T measures average translational KE)."
+    ]
+  },
+  {
+    "id": "rep_11p_042",
+    "chapterName": "Kinetic Theory",
+    "questionText": "State the Law of Equipartition of Energy. Using it, calculate the values of C_v, C_p, and γ = C_p/C_v for (i) Monoatomic gas (f = 3) and (ii) Rigid Diatomic gas (f = 5).",
+    "mathExpression": "E_per_dof = ½ k_B T | γ = 1 + 2/f",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Monoatomic (f=3): C_v = 3R/2, C_p = 5R/2, γ = 5/3 = 1.67; Diatomic (f=5): C_v = 5R/2, C_p = 7R/2, γ = 7/5 = 1.40.",
+    "explanationSteps": [
+      "Step 1: Law of Equipartition: In thermal equilibrium, total energy is equally distributed among all degrees of freedom, with each degree of freedom having average energy ½k_B T per molecule (½RT per mole).",
+      "Step 2: For f degrees of freedom: U = (f/2)RT ⇒ C_v = dU/dT = (f/2)R, C_p = C_v + R = (f/2 + 1)R, and γ = 1 + 2/f.",
+      "Step 3: Monoatomic (He, Ar; f = 3): C_v = (3/2)R, C_p = (5/2)R, γ = 5/3 = 1.67.",
+      "Step 4: Rigid Diatomic (O₂, N₂; f = 5): C_v = (5/2)R, C_p = (7/2)R, γ = 7/5 = 1.4."
+    ]
+  },
+  {
+    "id": "rep_11p_043",
+    "chapterName": "Kinetic Theory",
+    "questionText": "Define Mean Free Path (λ) of a gas molecule and write its formula. State how mean free path depends on temperature T and pressure P.",
+    "mathExpression": "λ = 1 / (√2 π n d²) = k_B T / (√2 π d² P)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Average distance travelled between two successive collisions; λ = 1/(√2 πnd²), directly proportional to T and inversely proportional to P.",
+    "explanationSteps": [
+      "Step 1: Mean free path is the average distance covered by a gas molecule between two consecutive collisions.",
+      "Step 2: Formula: λ = 1 / (√2 π n d²), where n is number density (N/V) and d is molecular diameter.",
+      "Step 3: Since P = nk_B T ⇒ n = P/(k_B T), λ = k_B T / (√2 π d² P) ⇒ λ ∝ T and λ ∝ 1/P."
+    ]
+  },
+  {
+    "id": "rep_11p_044",
+    "chapterName": "Oscillations",
+    "questionText": "Show that the motion of a simple pendulum for small angular displacements is Simple Harmonic Motion (SHM) and derive its time period T = 2π√(l/g). What is the length of a seconds pendulum?",
+    "mathExpression": "T = 2π √(l / g) | Seconds pendulum: T = 2 s ⇒ l ≈ 1 m",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Restoring torque τ ≈ -mglθ ⇒ α = -(g/l)θ (SHM); T = 2π√(l/g); Seconds pendulum length ≈ 0.993 m (~1 m).",
+    "explanationSteps": [
+      "Step 1: Displace bob of mass m and string length l by small angle θ. Tangential restoring force F = -mg sinθ.",
+      "Step 2: For small θ, sinθ ≈ θ = x/l ⇒ F = -(mg/l)x ⇒ acceleration a = -(g/l)x.",
+      "Step 3: Comparing with SHM equation a = -ω²x gives ω² = g/l ⇒ ω = √(g/l), proving SHM.",
+      "Step 4: Time period T = 2π/ω = 2π√(l/g). For a seconds pendulum (T = 2 s), l = gT²/(4π²) ≈ 0.993 m ≈ 1 m."
+    ]
+  },
+  {
+    "id": "rep_11p_045",
+    "chapterName": "Oscillations",
+    "questionText": "Derive expressions for Kinetic Energy (K), Potential Energy (U), and Total Mechanical Energy (E) of a particle executing SHM: x = A sin(ωt). Show that Total Energy is constant and independent of time.",
+    "mathExpression": "K = ½mω²(A² - x²) | U = ½mω²x² | E = ½mω²A²",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "K = ½mω²(A² - x²), U = ½mω²x², E = K + U = ½mω²A² = ½kA² (constant).",
+    "explanationSteps": [
+      "Step 1: Displacement x = A sin(ωt) ⇒ velocity v = dx/dt = Aω cos(ωt) = ω√(A² - x²).",
+      "Step 2: Kinetic Energy K = ½mv² = ½mω²(A² - x²) = ½mω²A² cos²(ωt).",
+      "Step 3: Potential Energy U = ∫₀^x kx dx = ½kx² = ½mω²x² = ½mω²A² sin²(ωt).",
+      "Step 4: Total Energy E = K + U = ½mω²A²(cos²ωt + sin²ωt) = ½mω²A² (constant, independent of x and t)."
+    ]
+  },
+  {
+    "id": "rep_11p_046",
+    "chapterName": "Oscillations",
+    "questionText": "Derive the expressions for displacement, velocity, and acceleration of a particle in SHM, and find the phase difference between (i) displacement and velocity, and (ii) displacement and acceleration.",
+    "mathExpression": "x = A sin(ωt) | v = Aω cos(ωt) | a = -ω²x",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Phase diff(x, v) = π/2 rad (90°); Phase diff(x, a) = π rad (180°).",
+    "explanationSteps": [
+      "Step 1: Displacement x = A sin(ωt).",
+      "Step 2: Velocity v = dx/dt = Aω cos(ωt) = Aω sin(ωt + π/2) ⇒ velocity leads displacement by π/2 rad.",
+      "Step 3: Acceleration a = dv/dt = -Aω² sin(ωt) = Aω² sin(ωt + π) = -ω²x ⇒ acceleration leads displacement by π rad (opposite phase)."
+    ]
+  },
+  {
+    "id": "rep_11p_047",
+    "chapterName": "Oscillations",
+    "questionText": "Find the effective spring constant and time period of a mass m connected to two springs of constants k₁ and k₂ in (i) series combination and (ii) parallel combination.",
+    "mathExpression": "Series: 1/k_s = 1/k₁ + 1/k₂ | Parallel: k_p = k₁ + k₂",
+    "years": [
+      2019,
+      2021,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Series: T = 2π√[m(k₁+k₂)/(k₁k₂)]; Parallel: T = 2π√[m/(k₁+k₂)].",
+    "explanationSteps": [
+      "Step 1: Series: Same restoring force F acts on both springs while total extension x = x₁ + x₂ ⇒ F/k_s = F/k₁ + F/k₂ ⇒ k_s = k₁k₂/(k₁ + k₂) ⇒ T_s = 2π√[m(k₁ + k₂)/(k₁k₂)].",
+      "Step 2: Parallel: Same extension x occurs in both springs while restoring forces add F = F₁ + F₂ ⇒ k_p x = (k₁ + k₂)x ⇒ k_p = k₁ + k₂ ⇒ T_p = 2π√[m/(k₁ + k₂)].",
+      "Step 3: Parallel combination is stiffer (higher frequency, shorter time period) than series."
+    ]
+  },
+  {
+    "id": "rep_11p_048",
+    "chapterName": "Waves",
+    "questionText": "Write Newton's formula for the speed of sound in a gas. Why did it disagree with experimental value, and how did Laplace correct it?",
+    "mathExpression": "Newton: v = √(P/ρ) ≈ 280 m/s | Laplace: v = √(γP/ρ) ≈ 331.5 m/s",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Newton assumed isothermal propagation (v = √(P/ρ) = 280 m/s, ~16% error); Laplace corrected it to adiabatic propagation (v = √(γP/ρ) = 331.5 m/s matching experiment).",
+    "explanationSteps": [
+      "Step 1: Newton's Formula: Assumed compressions and rarefactions occur slowly (isothermally, B_iso = P), giving v = √(P/ρ) ≈ 280 m/s at STP—far below experimental 332 m/s.",
+      "Step 2: Laplace's Correction: Pointed out that sound oscillations are too rapid and air is a poor heat conductor, so propagation is ADIABATIC (B_adia = γP).",
+      "Step 3: Corrected formula: v = √(γP/ρ). Using γ = 1.4 for air gives v = √1.4 × 280 ≈ 331.5 m/s, closely matching experiment."
+    ]
+  },
+  {
+    "id": "rep_11p_049",
+    "chapterName": "Waves",
+    "questionText": "Discuss the formation of Stationary (Standing) Waves in (i) an Open Organ Pipe and (ii) a Closed Organ Pipe. Show that a closed organ pipe produces ONLY odd harmonics, whereas an open pipe produces ALL harmonics.",
+    "mathExpression": "Open Pipe: ν_n = nv/(2L) [1:2:3] | Closed Pipe: ν_n = (2n-1)v/(4L) [1:3:5]",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Open pipe has antinodes at both ends (ν₁ : ν₂ : ν₃ = 1 : 2 : 3); Closed pipe has node at closed end & antinode at open end (ν₁ : ν₃ : ν₅ = 1 : 3 : 5, odd harmonics only).",
+    "explanationSteps": [
+      "Step 1: Open Organ Pipe (both ends open → antinodes at both ends): Fundamental length L = λ₁/2 ⇒ ν₁ = v/(2L). Next modes: L = 2(λ₂/2), 3(λ₃/2) ⇒ ν_n = nv/(2L) → ratio 1 : 2 : 3 (all harmonics).",
+      "Step 2: Closed Organ Pipe (closed end = node, open end = antinode): Fundamental length L = λ₁/4 ⇒ ν₁ = v/(4L).",
+      "Step 3: Next resonant modes: L = 3λ₃/4 ⇒ ν₃ = 3v/(4L) = 3ν₁; L = 5λ₅/4 ⇒ ν₅ = 5v/(4L) = 5ν₁.",
+      "Step 4: Ratio in closed pipe = 1 : 3 : 5 (only odd harmonics; hence open pipe sounds richer/sweeter)."
+    ]
+  },
+  {
+    "id": "rep_11p_050",
+    "chapterName": "Waves",
+    "questionText": "What are Beats? Prove analytically that the beat frequency equals the difference in frequencies of the two superposing waves (ν_beat = |ν₁ - ν₂|). State two differences between Progressive and Stationary waves.",
+    "mathExpression": "ν_beat = |ν₁ - ν₂|",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Periodic waxing and waning of sound intensity from two slightly different frequencies; ν_beat = |ν₁ - ν₂|; Progressive waves transport energy, Stationary waves trap energy between nodes.",
+    "explanationSteps": [
+      "Step 1: Let two waves of equal amplitude a and close frequencies ν₁, ν₂ superpose: y = a sin(2πν₁t) + a sin(2πν₂t) = [2a cos(π(ν₁ - ν₂)t)] sin(π(ν₁ + ν₂)t).",
+      "Step 2: Resultant amplitude A(t) = 2a cos[π(ν₁ - ν₂)t] reaches maximum (±2a) whenever π(ν₁ - ν₂)t = nπ ⇒ t = n / (ν₁ - ν₂).",
+      "Step 3: Time between two consecutive maxima (beat period) = 1 / |ν₁ - ν₂| ⇒ Beat frequency ν_beat = |ν₁ - ν₂|.",
+      "Step 4: Progressive vs Stationary: Progressive waves transfer energy forward with equal amplitude at all points; Stationary waves do not transfer net energy and have fixed nodes (zero amplitude) and antinodes (max amplitude)."
+    ]
+  }
+]

@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "rep_11cs_001",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Draw/explain the block diagram of a Computer System (Von Neumann Architecture), stating the functions of Input Unit, CPU (ALU + CU + Registers), Primary Memory, and Output Unit.",
+    "mathExpression": "Input → CPU (ALU + CU + Registers) ↔ Memory → Output",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "CPU is the brain: ALU executes arithmetic/logic operations, CU directs signals/instruction flow, Registers store ultra-fast temporary data; Buses (Data, Address, Control) connect components.",
+    "explanationSteps": [
+      "Step 1: Input Unit (keyboard, mouse, scanner) converts user data into binary form; Output Unit (monitor, printer) converts processed binary results into human-readable form.",
+      "Step 2: CPU consists of ALU (performs arithmetic +, -, *, / and logical >, <, == operations), CU (controls instruction fetch-decode-execute cycle and data flow), and high-speed Registers.",
+      "Step 3: System Bus (Data Bus, Address Bus, Control Bus) transfers binary signals between CPU, Primary Memory (RAM/ROM), and I/O devices."
+    ]
+  },
+  {
+    "id": "rep_11cs_002",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Differentiate between: (i) RAM and ROM, (ii) Primary Memory, Secondary Memory, and Cache Memory.",
+    "mathExpression": "Speed: Registers > Cache > RAM > SSD/HDD",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "RAM is volatile read/write workspace; ROM is non-volatile permanent boot firmware; Cache is ultra-fast SRAM sitting between CPU and RAM to cut memory latency.",
+    "explanationSteps": [
+      "Step 1: RAM vs ROM: RAM (Random Access Memory) is volatile (loses data on power-off) and stores active programs; ROM (Read-Only Memory) is non-volatile and holds permanent startup firmware (BIOS/UEFI).",
+      "Step 2: Cache Memory: Small, very high-speed memory located between CPU and RAM that caches frequently accessed instructions/data to bridge the CPU–RAM speed gap.",
+      "Step 3: Secondary Storage (SSD, HDD, Pen Drive): Non-volatile, high-capacity, cheaper long-term storage (slower than RAM)."
+    ]
+  },
+  {
+    "id": "rep_11cs_003",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Differentiate between Compiler, Interpreter, and Assembler. Also distinguish between System Software and Application Software with two examples each.",
+    "mathExpression": "Compiler: Whole program at once | Interpreter: Line-by-line (Python)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Compiler translates entire source code at once (fast execution, C/C++); Interpreter translates line-by-line (easy debugging, Python); Assembler converts assembly language to machine code.",
+    "explanationSteps": [
+      "Step 1: Compiler translates the whole high-level program into object/machine code in one go and lists all syntax errors together (faster runtime).",
+      "Step 2: Interpreter translates and executes source code line-by-line, stopping immediately at the first error (easier debugging; used by Python).",
+      "Step 3: Assembler converts low-level Assembly language mnemonics to machine code. System Software (OS, device drivers) runs hardware; Application Software (LibreOffice, browsers) performs specific user tasks."
+    ]
+  },
+  {
+    "id": "rep_11cs_004",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "State and verify De Morgan's Laws using a Truth Table, and draw the logic circuit diagram for the Boolean expression: F(A, B, C) = (A' + B) · (B + C').",
+    "mathExpression": "(A + B)' = A' · B' | (A · B)' = A' + B'",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "De Morgan's Laws: (A+B)' = A'·B' and (A·B)' = A'+B' (verified for all 4 input pairs 00, 01, 10, 11); Circuit uses 2 NOT gates, 2 OR gates, and 1 final AND gate.",
+    "explanationSteps": [
+      "Step 1: Law 1: (A + B)' = A' · B' — Truth table for (A,B) = (0,0)→1, (0,1)→0, (1,0)→0, (1,1)→0 on BOTH sides.",
+      "Step 2: Law 2: (A · B)' = A' + B' — Truth table for (A,B) = (0,0)→1, (0,1)→1, (1,0)→1, (1,1)→0 on BOTH sides.",
+      "Step 3: Logic Circuit for (A' + B)·(B + C'): Pass A through NOT → OR with B; Pass C through NOT → OR with B; feed both OR outputs into a single AND gate to get F."
+    ]
+  },
+  {
+    "id": "rep_11cs_005",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Perform the following Number System conversions showing complete steps: (i) (245)₁₀ to Binary, (ii) (101101.101)₂ to Decimal, (iii) (2F9)₁₆ to Binary and Octal.",
+    "mathExpression": "Hex ↔ 4-bit Binary | Octal ↔ 3-bit Binary",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) (11110101)₂; (ii) (45.625)₁₀; (iii) Binary = (001011111001)₂, Octal = (1371)₈.",
+    "explanationSteps": [
+      "Step 1: (245)₁₀ → Binary (repeated ÷ 2, read remainders bottom-up): 245 = 128+64+32+16+4+1 = (11110101)₂.",
+      "Step 2: (101101.101)₂ → Decimal: (32 + 8 + 4 + 1) + (0.5 + 0 + 0.125) = 45.625₁₀.",
+      "Step 3: (2F9)₁₆ → 4-bit Binary: 2 = 0010, F(15) = 1111, 9 = 1001 ⇒ (001011111001)₂.",
+      "Step 4: Regroup into 3-bit chunks from right for Octal: 001 | 011 | 111 | 001 ⇒ (1371)₈."
+    ]
+  },
+  {
+    "id": "rep_11cs_006",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Why are NAND and NOR gates called 'Universal Gates'? Show how NOT, AND, and OR gates are implemented using NAND gates only.",
+    "mathExpression": "NOT(A) = (A·A)' | AND(A,B) = ((A·B)')' | OR(A,B) = (A' · B')'",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Any basic gate or Boolean circuit can be built using ONLY NAND gates (or ONLY NOR gates).",
+    "explanationSteps": [
+      "Step 1: Universal Gates: NAND and NOR can individually replicate NOT, AND, OR, and therefore any digital logic circuit.",
+      "Step 2: NOT using NAND: Tie both inputs of a NAND gate to A → (A·A)' = A'. AND using NAND: Pass (A·B)' into a second NAND-NOT gate → ((A·B)')' = A·B.",
+      "Step 3: OR using NAND: Invert A and B using two NAND-NOT gates to get A' and B', then feed both into a 3rd NAND gate → (A'·B')' = A + B (by De Morgan's Law)."
+    ]
+  },
+  {
+    "id": "rep_11cs_007",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "Differentiate between ASCII, ISCII, and Unicode (UTF-8 / UTF-32) character encoding schemes. Why is Unicode needed globally?",
+    "mathExpression": "ASCII: 7-bit (128 chars) | ISCII: 8-bit Indian scripts | Unicode: Universal global scripts",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "ASCII encodes 128 English characters (7-bit); ISCII encodes Indian scripts (8-bit); Unicode assigns a unique code point to every character/emoji across all world languages for seamless multilingual exchange.",
+    "explanationSteps": [
+      "Step 1: ASCII (American Standard Code for Information Interchange): 7-bit code representing 128 English letters, digits, and control symbols (e.g., 'A'=65, 'a'=97).",
+      "Step 2: ISCII (Indian Script Code for Information Interchange): 8-bit standard developed in India keeping ASCII in 0–127 and Indian language scripts (Devanagari, Tamil, etc.) in 128–255.",
+      "Step 3: Unicode (UTF-8, UTF-16, UTF-32): Universal encoding standard covering over 140,000+ characters from all global languages and emojis so text displays identically across all platforms."
+    ]
+  },
+  {
+    "id": "rep_11cs_008",
+    "chapterName": "Computer Systems and Organisation",
+    "questionText": "List the units of computer memory from Bit to Yottabyte. Convert 4 GB into (i) Megabytes (MB) and (ii) Kilobytes (KB).",
+    "mathExpression": "1 KB = 1024 B | 1 MB = 1024 KB | 1 GB = 1024 MB",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Bit → Nibble (4b) → Byte (8b) → KB → MB → GB → TB → PB → EB → ZB → YB; 4 GB = 4,096 MB = 4,194,304 KB.",
+    "explanationSteps": [
+      "Step 1: Hierarchy: 1 Bit (0/1) → 1 Nibble = 4 bits → 1 Byte = 8 bits → KB → MB → GB → TB → PB → EB → ZB → YB (each step × 1024 = 2¹⁰).",
+      "Step 2: 4 GB in MB = 4 × 1024 = 4,096 MB.",
+      "Step 3: 4 GB in KB = 4,096 × 1024 = 4,194,304 KB."
+    ]
+  },
+  {
+    "id": "rep_11cs_009",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Differentiate between Algorithm, Flowchart, and Pseudocode. List four standard flowchart symbols and their meanings.",
+    "mathExpression": "Oval (Start/Stop) | Parallelogram (I/O) | Rectangle (Process) | Diamond (Decision)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Algorithm = finite step-by-step instructions; Flowchart = visual diagram using standard symbols; Pseudocode = informal code-like English outline.",
+    "explanationSteps": [
+      "Step 1: Algorithm is a finite, unambiguous, step-by-step procedure to solve a problem; Pseudocode expresses logic in structured English independent of any programming language syntax.",
+      "Step 2: Flowchart visually represents control flow using symbols: Oval/Terminator (Start/End), Parallelogram (Input/Output).",
+      "Step 3: Rectangle (Processing/Calculation), Diamond (Decision/Condition with Yes/No branches), and Arrows (Flow lines)."
+    ]
+  },
+  {
+    "id": "rep_11cs_010",
+    "chapterName": "Getting Started with Python",
+    "questionText": "What are Tokens in Python? State four rules for naming valid Identifiers, and identify which of these are INVALID identifiers with reason: total_marks, 2nd_rank, while, my-score, _count.",
+    "mathExpression": "Tokens: Keywords, Identifiers, Literals, Operators, Punctuators",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Valid: total_marks, _count; Invalid: 2nd_rank (starts with digit), while (reserved keyword), my-score (contains hyphen '-').",
+    "explanationSteps": [
+      "Step 1: Tokens are the smallest individual lexical units in a Python program: Keywords, Identifiers, Literals, Operators, and Delimiters/Punctuators.",
+      "Step 2: Identifier Rules: Must start with a letter or underscore '_'; can contain only letters, digits, and '_'; cannot contain spaces or special symbols; cannot be a Python keyword; case-sensitive.",
+      "Step 3: Evaluation: 2nd_rank (invalid — begins with digit), while (invalid — reserved keyword), my-score (invalid — hyphen not allowed); total_marks and _count are valid."
+    ]
+  },
+  {
+    "id": "rep_11cs_011",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Differentiate between Implicit Type Conversion (Type Coercion) and Explicit Type Conversion (Type Casting) in Python with one example each.",
+    "mathExpression": "Implicit: 5 + 2.5 → 7.5 | Explicit: int('25') + 5 → 30",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Implicit conversion is done automatically by Python to prevent data loss (int + float → float); Explicit casting is forced manually by the programmer using int(), float(), str().",
+    "explanationSteps": [
+      "Step 1: Implicit Type Conversion: Python automatically promotes a smaller data type to a wider one in mixed expressions (e.g., x = 10 + 3.5 automatically promotes 10 to 10.0, giving 13.5).",
+      "Step 2: Explicit Type Conversion (Type Casting): Programmer manually converts one type to another using built-in functions int(), float(), str(), bool() (e.g., age = int(input('Enter age: '))).",
+      "Step 3: Explicit conversion may cause data truncation (e.g., int(7.9) becomes 7)."
+    ]
+  },
+  {
+    "id": "rep_11cs_012",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Differentiate between the following Python operators with examples: (i) / vs // vs %, (ii) = vs ==, and (iii) 'is' vs '==' (Identity vs Equality).",
+    "mathExpression": "7 / 2 = 3.5 | 7 // 2 = 3 | 7 % 2 = 1",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "/ gives float quotient, // gives floor integer quotient, % gives remainder; = assigns value, == tests value equality; 'is' checks identical memory address (id).",
+    "explanationSteps": [
+      "Step 1: Division Operators: 7 / 2 = 3.5 (true float division), 7 // 2 = 3 (floor division; note -7 // 2 = -4), 7 % 2 = 1 (modulus remainder).",
+      "Step 2: = vs ==: '=' is the assignment operator (a = 5); '==' is the relational equality operator returning True/False (a == 5).",
+      "Step 3: 'is' vs '==': '==' compares object values, while 'is' checks whether both variables point to the exact same object in memory (id(a) == id(b))."
+    ]
+  },
+  {
+    "id": "rep_11cs_013",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Evaluate the following Python expressions step-by-step using operator precedence: (i) 2 ** 3 ** 2, (ii) 15 // 4 * 2 + 10 % 3, (iii) not (5 > 3 and 2 == 4) or 10 < 5.",
+    "mathExpression": "** is Right-to-Left associative | ** > *,/,//,% > +,- > relational > not > and > or",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) 512; (ii) 7; (iii) True.",
+    "explanationSteps": [
+      "Step 1: (i) Exponentiation '**' is right-associative: 2 ** (3 ** 2) = 2 ** 9 = 512 (NOT 64).",
+      "Step 2: (ii) Left-to-right for //, *, %: (15 // 4) = 3 → 3 * 2 = 6; (10 % 3) = 1 → 6 + 1 = 7.",
+      "Step 3: (iii) (5 > 3 and 2 == 4) = (True and False) = False → not False = True → True or False = True."
+    ]
+  },
+  {
+    "id": "rep_11cs_014",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Differentiate between Syntax Error, Logical Error, and Runtime Error in Python with one example of each.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Syntax error breaks grammar (missing colon); Runtime error crashes during execution (10/0 ZeroDivisionError); Logical error runs fine but gives wrong output (using + instead of * for area).",
+    "explanationSteps": [
+      "Step 1: Syntax Error: Violation of Python grammar detected before execution begins (e.g., if x == 5 print(x) — missing colon ':').",
+      "Step 2: Runtime Error (Exception): Syntactically valid code that fails abnormally during execution (e.g., ZeroDivisionError on 10 / 0 or ValueError on int('hi')).",
+      "Step 3: Logical Error: Program runs without crashing but produces incorrect results due to flawed logic (e.g., writing avg = a + b / 2 instead of (a + b) / 2)."
+    ]
+  },
+  {
+    "id": "rep_11cs_015",
+    "chapterName": "Getting Started with Python",
+    "questionText": "Differentiate between Interactive Mode and Script Mode in Python, and explain the role of 'sep' and 'end' parameters in print().",
+    "mathExpression": "print('A', 'B', sep='-', end='!') → A-B!",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Interactive executes one command immediately (>>>, not saved); Script saves reusable .py files; 'sep' sets delimiter between arguments (default space), 'end' sets trailing char (default '\\n').",
+    "explanationSteps": [
+      "Step 1: Interactive Mode (REPL >>>) runs single statements immediately for quick testing but does not save programs; Script Mode writes full multi-line code in a .py file for saving and repeated execution.",
+      "Step 2: 'sep' parameter specifies the separator string printed between multiple arguments (default is a single space ' ').",
+      "Step 3: 'end' parameter specifies what is printed at the end of the line (default is newline '\\n'). Example: print(1, 2, 3, sep=':', end='#') outputs '1:2:3#'."
+    ]
+  },
+  {
+    "id": "rep_11cs_016",
+    "chapterName": "Flow of Control",
+    "questionText": "Differentiate between 'break' and 'continue' statements in Python loops, and explain the purpose of the loop 'else' clause with a short example.",
+    "mathExpression": "break → exits loop immediately | continue → skips to next iteration",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "'break' terminates the entire loop immediately; 'continue' skips remaining statements of current iteration and jumps to next iteration; loop 'else' runs ONLY if the loop finishes normally without hitting 'break'.",
+    "explanationSteps": [
+      "Step 1: break terminates the enclosing for/while loop completely and transfers control to the statement right after the loop.",
+      "Step 2: continue skips the rest of the current loop body and immediately starts the next iteration.",
+      "Step 3: Loop 'else' block executes ONLY when the loop terminates naturally (exhausting range or condition becoming False)—it is SKIPPED if the loop exited via 'break' (very useful in prime-number checks)."
+    ]
+  },
+  {
+    "id": "rep_11cs_017",
+    "chapterName": "Flow of Control",
+    "questionText": "Write a Python program to input a positive integer and check whether it is a Prime Number or a Composite Number using a for-else loop.",
+    "mathExpression": "Check divisors from 2 to int(n**0.5) + 1",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Handle n <= 1 ('Neither prime nor composite'), loop i in range(2, int(n**0.5)+1): if n % i == 0: print('Composite'); break; else: print('Prime').",
+    "explanationSteps": [
+      "Step 1: Input n = int(input('Enter number: ')). If n <= 1, print 'Neither prime nor composite'.",
+      "Step 2: Loop for i in range(2, int(n**0.5) + 1): if n % i == 0: print(n, 'is Composite'); break.",
+      "Step 3: Attach else: print(n, 'is Prime') — runs only if no divisor triggered break."
+    ]
+  },
+  {
+    "id": "rep_11cs_018",
+    "chapterName": "Flow of Control",
+    "questionText": "Write a Python program to input a 3-digit integer and check whether it is an Armstrong Number (e.g., 153 = 1³ + 5³ + 3³) and also check if it is a Palindrome number.",
+    "mathExpression": "digit = temp % 10 | temp //= 10",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Extract digits via while temp > 0: d = temp % 10; arm += d**3; rev = rev*10 + d; temp //= 10; compare arm == n and rev == n.",
+    "explanationSteps": [
+      "Step 1: Store original n and copy temp = n; initialize arm = 0, rev = 0.",
+      "Step 2: Loop while temp > 0: d = temp % 10; arm += d ** 3; rev = rev * 10 + d; temp //= 10.",
+      "Step 3: Check if arm == n (Armstrong) and if rev == n (Palindrome), and print appropriate messages."
+    ]
+  },
+  {
+    "id": "rep_11cs_019",
+    "chapterName": "Flow of Control",
+    "questionText": "Write a Python program to print the first N terms of the Fibonacci series (0, 1, 1, 2, 3, 5, 8, ...).",
+    "mathExpression": "a, b = 0, 1 → a, b = b, a + b",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Initialize a, b = 0, 1; loop N times printing a and updating a, b = b, a + b.",
+    "explanationSteps": [
+      "Step 1: Read n = int(input('Enter N: ')) and initialize a, b = 0, 1.",
+      "Step 2: Loop for i in range(n): print(a, end=' '); a, b = b, a + b.",
+      "Step 3: For N = 7, prints: 0 1 1 2 3 5 8."
+    ]
+  },
+  {
+    "id": "rep_11cs_020",
+    "chapterName": "Flow of Control",
+    "questionText": "Write a Python program to calculate the sum of the series: S = x - x²/2! + x³/3! - x⁴/4! + ... ± x^n/n! for given inputs x and n.",
+    "mathExpression": "term_i = ((-1)**(i+1)) * (x**i) / fact",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Maintain running fact *= i and sign = -sign inside loop i in range(1, n+1): total += sign * (x**i) / fact.",
+    "explanationSteps": [
+      "Step 1: Read x = float(input()) and n = int(input()); initialize total = 0, fact = 1, sign = 1.",
+      "Step 2: Loop for i in range(1, n + 1): fact *= i; total += sign * (x ** i) / fact; sign = -sign.",
+      "Step 3: Display print('Sum of series =', total)."
+    ]
+  },
+  {
+    "id": "rep_11cs_021",
+    "chapterName": "Flow of Control",
+    "questionText": "Write nested-loop Python programs to print the following patterns for n = 4: (i) 1 / 1 2 / 1 2 3 / 1 2 3 4, and (ii) A / A B / A B C / A B C D.",
+    "mathExpression": "chr(65) = 'A' | ord('A') = 65",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Outer loop i in range(1, 5); inner loop j in range(1, i+1) prints j (for pattern i) or chr(64 + j) (for pattern ii).",
+    "explanationSteps": [
+      "Step 1: Pattern (i): for i in range(1, 5): for j in range(1, i + 1): print(j, end=' '); print().",
+      "Step 2: Pattern (ii): Use ASCII code of 'A' = 65 → for i in range(1, 5): for j in range(i): print(chr(65 + j), end=' '); print().",
+      "Step 3: The inner print(..., end=' ') keeps items on one row, and the outer print() moves to the next line."
+    ]
+  },
+  {
+    "id": "rep_11cs_022",
+    "chapterName": "Flow of Control",
+    "questionText": "Convert the following for-loop into an equivalent while-loop and predict its exact output: s = 0; for i in range(10, 2, -2): if i == 6: continue; s += i; print(i, end=' '); print('\\nSum =', s)",
+    "mathExpression": "range(10, 2, -2) → 10, 8, 6, 4",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Output: 10 8 4 \\n Sum = 22 (remember to decrement i BEFORE continue in while-loop to avoid infinite loop!).",
+    "explanationSteps": [
+      "Step 1: Trace for-loop: i takes 10, 8, 6 (skipped), 4 → prints '10 8 4', Sum = 10 + 8 + 4 = 22.",
+      "Step 2: Equivalent while-loop: s = 0; i = 10; while i > 2: if i == 6: i -= 2; continue; s += i; print(i, end=' '); i -= 2; print('\\nSum =', s).",
+      "Step 3: Crucial CBSE trap: Always update the loop variable (i -= 2) BEFORE 'continue' inside a while-loop, otherwise it becomes an infinite loop."
+    ]
+  },
+  {
+    "id": "rep_11cs_023",
+    "chapterName": "Flow of Control",
+    "questionText": "Write a Python program to find the HCF (GCD) and LCM of two positive integers entered by the user.",
+    "mathExpression": "LCM(a, b) = (a × b) // HCF(a, b)",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Use Euclidean algorithm: while y: x, y = y, x % y → hcf = x; lcm = (a * b) // hcf.",
+    "explanationSteps": [
+      "Step 1: Input a, b and copy x, y = a, b.",
+      "Step 2: Apply Euclidean loop: while y != 0: x, y = y, x % y ⇒ hcf = x.",
+      "Step 3: Compute lcm = (a * b) // hcf and print both HCF and LCM."
+    ]
+  },
+  {
+    "id": "rep_11cs_024",
+    "chapterName": "Strings",
+    "questionText": "Predict the output of the following Python string slicing expressions for S = 'PYTHON PROGRAMMING': (i) S[0:6], (ii) S[-11:-4], (iii) S[::3], (iv) S[::-1][:4].",
+    "mathExpression": "S[start:stop:step] (stop index is EXCLUDED)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) 'PYTHON', (ii) 'PROGRAM', (iii) 'PH OAI', (iv) 'GNIM'.",
+    "explanationSteps": [
+      "Step 1: Length of 'PYTHON PROGRAMMING' is 18 (indices 0..17, negative -18..-1). S[0:6] picks indices 0..5 → 'PYTHON'.",
+      "Step 2: S[-11:-4] corresponds to indices 7..13 → 'PROGRAM'.",
+      "Step 3: S[::3] picks indices 0,3,6,9,12,15 → 'P','H',' ','O','A','I' → 'PH OAI'. S[::-1][:4] reverses string ('GNIMMARGORP NOHTYP') and takes first 4 chars → 'GNIM'."
+    ]
+  },
+  {
+    "id": "rep_11cs_025",
+    "chapterName": "Strings",
+    "questionText": "Differentiate between the following Python string methods with examples: (i) find() vs index(), (ii) split() vs partition(), and (iii) title() vs capitalize().",
+    "mathExpression": "split() → list | partition() → 3-tuple",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "find() returns -1 if absent, index() raises ValueError; split() returns list of all substrings (removes sep), partition() returns 3-tuple keeping sep; title() capitalises every word, capitalize() only first char.",
+    "explanationSteps": [
+      "Step 1: find() vs index(): Both return the first index of a substring; when not found, find() returns -1 whereas index() raises ValueError.",
+      "Step 2: split() vs partition(): 'a-b-c'.split('-') returns ['a', 'b', 'c'] (list, drops '-'); 'a-b-c'.partition('-') splits at the FIRST '-' only and returns ('a', '-', 'b-c') (3-tuple).",
+      "Step 3: title() vs capitalize(): 'hello world'.title() → 'Hello World'; 'hello world'.capitalize() → 'Hello world'."
+    ]
+  },
+  {
+    "id": "rep_11cs_026",
+    "chapterName": "Strings",
+    "questionText": "Write a Python program to input a line of text and count the number of uppercase letters, lowercase letters, digits, vowels, and spaces in it.",
+    "mathExpression": "ch.isupper() | ch.islower() | ch.isdigit() | ch.isspace()",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Iterate each character ch in text using isupper(), islower(), isdigit(), isspace(), and ch in 'aeiouAEIOU' counters.",
+    "explanationSteps": [
+      "Step 1: Read s = input('Enter a line: ') and initialize up = low = dig = vow = sp = 0.",
+      "Step 2: Loop for ch in s: check if ch.isupper(): up+=1; elif ch.islower(): low+=1; elif ch.isdigit(): dig+=1; elif ch.isspace(): sp+=1.",
+      "Step 3: Separately check if ch in 'aeiouAEIOU': vow += 1 (separate 'if' so vowels are also counted in upper/lower). Print all five counts."
+    ]
+  },
+  {
+    "id": "rep_11cs_027",
+    "chapterName": "Strings",
+    "questionText": "Write a Python program to check whether an input string is a Palindrome (ignoring case) and convert the case of every character (toggle case) without using swapcase().",
+    "mathExpression": "s.lower() == s.lower()[::-1]",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Palindrome if s.lower() == s.lower()[::-1]; toggle case builds new string converting ch.upper() / ch.lower() per character.",
+    "explanationSteps": [
+      "Step 1: Palindrome check: clean = s.lower(); if clean == clean[::-1]: print('Palindrome') else: print('Not Palindrome').",
+      "Step 2: Toggle case (since strings are immutable, build a new string): res = ''; for ch in s: if ch.isupper(): res += ch.lower(); elif ch.islower(): res += ch.upper(); else: res += ch.",
+      "Step 3: Print toggled string res."
+    ]
+  },
+  {
+    "id": "rep_11cs_028",
+    "chapterName": "Strings",
+    "questionText": "Predict the exact output of the following Python string loop: msg = 'Exam2025@CS'; out = ''; for ch in msg: if ch.isupper(): out += ch.lower(); elif ch.isdigit(): out += str(int(ch) + 1); elif ch.islower(): out += ch.upper(); else: out += '*'; print(out)",
+    "mathExpression": "Trace character-by-character",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "eXAM3136*cs",
+    "explanationSteps": [
+      "Step 1: 'E' (upper) → 'e'; 'x','a','m' (lower) → 'X','A','M' ⇒ 'eXAM'.",
+      "Step 2: '2','0','2','5' (digits + 1 each) → '3','1','3','6' ⇒ 'eXAM3136'.",
+      "Step 3: '@' (other) → '*'; 'C','S' (upper) → 'c','s' ⇒ Final output: 'eXAM3136*cs'."
+    ]
+  },
+  {
+    "id": "rep_11cs_029",
+    "chapterName": "Strings",
+    "questionText": "Explain why Strings are Immutable in Python. What error occurs when executing S = 'Hello'; S[0] = 'J'? How can you achieve the desired modification?",
+    "mathExpression": "TypeError: 'str' object does not support item assignment",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Raises TypeError because characters in a string cannot be altered in-place; create a new string via slicing/concatenation: S = 'J' + S[1:].",
+    "explanationSteps": [
+      "Step 1: Immutability means once a string object is created in memory, its individual characters cannot be modified in-place.",
+      "Step 2: Executing S[0] = 'J' raises: TypeError: 'str' object does not support item assignment.",
+      "Step 3: Solution: Create a new string object using slicing or replace(): S = 'J' + S[1:] (gives 'Jello')."
+    ]
+  },
+  {
+    "id": "rep_11cs_030",
+    "chapterName": "Strings",
+    "questionText": "Write a Python program to input a sentence and display the longest word along with its length, and count the total number of words.",
+    "mathExpression": "words = sentence.split()",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Split sentence with words = s.split(), count with len(words), and track longest = max(words, key=len) or via loop.",
+    "explanationSteps": [
+      "Step 1: Input s = input('Enter sentence: ') and split into list: words = s.split().",
+      "Step 2: Total words = len(words). Initialize longest = '' and iterate: for w in words: if len(w) > len(longest): longest = w.",
+      "Step 3: Print total word count, longest word, and len(longest)."
+    ]
+  },
+  {
+    "id": "rep_11cs_031",
+    "chapterName": "Lists",
+    "questionText": "Differentiate between the following List methods in Python with output examples: (i) append() vs extend(), (ii) sort() vs sorted(), and (iii) pop() vs remove() vs del.",
+    "mathExpression": "L.sort() → in-place (returns None) | sorted(L) → returns new list",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "append adds 1 element, extend unpacks an iterable; sort() modifies list in-place returning None, sorted() returns a new sorted list; pop deletes by index returning value, remove deletes first matching value, del deletes index/slice.",
+    "explanationSteps": [
+      "Step 1: append vs extend: [1,2].append([3,4]) → [1,2,[3,4]]; [1,2].extend([3,4]) → [1,2,3,4].",
+      "Step 2: sort() vs sorted(): L.sort() sorts L in-place and returns None; newL = sorted(L) keeps L unchanged and returns a new sorted list (works on any iterable).",
+      "Step 3: pop() vs remove() vs del: L.pop(i) removes & returns item at index i; L.remove(val) deletes first occurrence of val; del L[a:b] removes an index, slice, or entire list variable."
+    ]
+  },
+  {
+    "id": "rep_11cs_032",
+    "chapterName": "Lists",
+    "questionText": "Write a Python program to input a list of integers and swap the first half of the list with the second half (e.g., [10, 20, 30, 40, 50, 60] → [40, 50, 60, 10, 20, 30]) without creating a second list.",
+    "mathExpression": "mid = len(L) // 2 | L[i], L[mid + i] = L[mid + i], L[i]",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "For even-length list, loop i in range(len(L)//2): L[i], L[mid + i] = L[mid + i], L[i].",
+    "explanationSteps": [
+      "Step 1: Input list L and find mid = len(L) // 2.",
+      "Step 2: Loop for i in range(mid): L[i], L[mid + i] = L[mid + i], L[i] (for odd lengths, use offset = (len(L) + 1) // 2 if middle stays fixed).",
+      "Step 3: Print modified list L: [10,20,30,40,50,60] becomes [40,50,60,10,20,30]."
+    ]
+  },
+  {
+    "id": "rep_11cs_033",
+    "chapterName": "Lists",
+    "questionText": "Write a Python program to perform Linear Search on a list of numbers and display ALL index positions where the target element occurs (or 'Not Found').",
+    "mathExpression": "for i in range(len(L)): if L[i] == key:",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Iterate index i from 0 to len(L)-1, record/print every index where L[i] == key, and print 'Not Found' if found flag remains False.",
+    "explanationSteps": [
+      "Step 1: Read list L and search target key; set found = False.",
+      "Step 2: Loop for i in range(len(L)): if L[i] == key: print('Found at index:', i); found = True.",
+      "Step 3: After loop: if not found: print('Element Not Found')."
+    ]
+  },
+  {
+    "id": "rep_11cs_034",
+    "chapterName": "Lists",
+    "questionText": "Write a Python program to find the largest and second largest element in a list of numbers WITHOUT using sort() or max().",
+    "mathExpression": "if num > first: second, first = first, num",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Track first and second in one single pass: update both when num > first, or update second when first > num > second.",
+    "explanationSteps": [
+      "Step 1: Initialize first = second = float('-inf').",
+      "Step 2: Loop for num in L: if num > first: second = first; first = num; elif first > num > second: second = num.",
+      "Step 3: Print first (largest) and second (second largest)."
+    ]
+  },
+  {
+    "id": "rep_11cs_035",
+    "chapterName": "Lists",
+    "questionText": "Write a Python program to remove duplicate elements from a list while preserving the original order of elements.",
+    "mathExpression": "if item not in unique: unique.append(item)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Create unique = []; loop item in L: if item not in unique: unique.append(item).",
+    "explanationSteps": [
+      "Step 1: Initialize an empty list unique = [].",
+      "Step 2: Traverse the original list: for item in L: if item not in unique: unique.append(item).",
+      "Step 3: Print unique (e.g., [4, 2, 4, 1, 2, 5] → [4, 2, 1, 5], preserving first-seen order unlike set())."
+    ]
+  },
+  {
+    "id": "rep_11cs_036",
+    "chapterName": "Lists",
+    "questionText": "Explain the difference between List Aliasing (L2 = L1) and List Copying (L2 = L1.copy() or L1[:]) in Python with an output example.",
+    "mathExpression": "L2 = L1 (same memory id) | L2 = L1.copy() (independent copy)",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Aliasing makes both variables point to the same list (modifying L2 alters L1); Copying creates a separate list in memory so changes to L2 do not affect L1.",
+    "explanationSteps": [
+      "Step 1: Aliasing: L1 = [10, 20]; L2 = L1; L2.append(30) → BOTH L1 and L2 become [10, 20, 30] because id(L1) == id(L2).",
+      "Step 2: True Copy: L3 = L1.copy() (or list(L1) or L1[:]); L3.append(40) → L3 is [10, 20, 30, 40] while L1 stays [10, 20, 30].",
+      "Step 3: Knowing this prevents accidental data mutation bugs in Python programs."
+    ]
+  },
+  {
+    "id": "rep_11cs_037",
+    "chapterName": "Lists",
+    "questionText": "Predict the output of the following Python list code: L = [10, 20, 30, 40, 50]; L.insert(2, 25); x = L.pop(4); L.extend([60, 70]); print(L[1::2], x)",
+    "mathExpression": "Trace mutations step-by-step",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "[20, 30, 60] 40",
+    "explanationSteps": [
+      "Step 1: Start: [10, 20, 30, 40, 50]. After L.insert(2, 25): [10, 20, 25, 30, 40, 50].",
+      "Step 2: x = L.pop(4) removes index 4 (40) ⇒ x = 40, L = [10, 20, 25, 30, 50].",
+      "Step 3: After L.extend([60, 70]): L = [10, 20, 25, 30, 50, 60, 70]. Slice L[1::2] picks indices 1, 3, 5 → [20, 30, 60]. Output: [20, 30, 60] 40."
+    ]
+  },
+  {
+    "id": "rep_11cs_038",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "How do you create a single-element Tuple in Python? Explain Tuple Packing and Tuple Unpacking with an example, and explain what happens when a tuple contains a mutable list inside it.",
+    "mathExpression": "T = (10,) → tuple | T = (10) → int",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Single-element tuple MUST have a trailing comma: T = (10,); Packing bundles values into a tuple, Unpacking extracts them to variables; a mutable list inside a tuple CAN be modified in-place.",
+    "explanationSteps": [
+      "Step 1: Single-Element Tuple: T = (10,) is a tuple, whereas (10) is merely an integer in parentheses.",
+      "Step 2: Packing & Unpacking: t = 10, 20, 30 (packing); a, b, c = t (unpacking assigns a=10, b=20, c=30).",
+      "Step 3: Mutable Element Inside Tuple: If T = (1, [2, 3]), T[0] = 9 fails (TypeError), but T[1].append(4) SUCCEEDS producing (1, [2, 3, 4]) because the list's reference inside the tuple didn't change."
+    ]
+  },
+  {
+    "id": "rep_11cs_039",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Why must Dictionary keys be Immutable in Python? Which of the following are valid dictionary keys: (1, 2), [1, 2], 'name', {1: 'a'}, 45?",
+    "mathExpression": "Valid Keys: int, float, str, tuple (immutable) | Invalid: list, dict, set (mutable)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Python hashes keys for fast O(1) lookup, so keys cannot change; Valid: (1, 2), 'name', 45; Invalid: [1, 2] (list) and {1: 'a'} (dict) — raise TypeError: unhashable type.",
+    "explanationSteps": [
+      "Step 1: Dictionaries use internal hash tables to locate values by key; if a key could mutate, its hash would change and break lookup.",
+      "Step 2: Valid immutable keys: (1, 2) (tuple of immutables), 'name' (str), and 45 (int).",
+      "Step 3: Invalid mutable keys: [1, 2] (list) and {1: 'a'} (dict) — both raise TypeError: unhashable type."
+    ]
+  },
+  {
+    "id": "rep_11cs_040",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Write a Python program to input a string and create a Dictionary storing the frequency (count) of each character in the string.",
+    "mathExpression": "freq[ch] = freq.get(ch, 0) + 1",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "freq = {}; for ch in s: freq[ch] = freq.get(ch, 0) + 1; print(freq).",
+    "explanationSteps": [
+      "Step 1: Input string s = input('Enter string: ') and create empty dictionary freq = {}.",
+      "Step 2: Loop for ch in s: if ch in freq: freq[ch] += 1 else: freq[ch] = 1 (or concisely: freq[ch] = freq.get(ch, 0) + 1).",
+      "Step 3: Print freq (e.g., 'BANANA' → {'B': 1, 'A': 3, 'N': 2})."
+    ]
+  },
+  {
+    "id": "rep_11cs_041",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Write a Python program to create a dictionary of N students with RollNo as key and [Name, Marks] as value, then display the names of students who scored more than 75 marks.",
+    "mathExpression": "D[roll] = [name, marks] | if val[1] > 75:",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Populate D[rno] = [name, marks] in a loop, then iterate D.values() and print v[0] whenever v[1] > 75.",
+    "explanationSteps": [
+      "Step 1: Input n = int(input('No. of students: ')) and initialize D = {}.",
+      "Step 2: Loop n times: read rno, name, marks and store D[rno] = [name, marks].",
+      "Step 3: Filter & display: for rno, info in D.items(): if info[1] > 75: print(rno, info[0], info[1])."
+    ]
+  },
+  {
+    "id": "rep_11cs_042",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Explain the functions get(), keys(), values(), items(), update(), and pop() on Python Dictionaries. How does D.get(k) differ from D[k] when key k is missing?",
+    "mathExpression": "D[missing] → KeyError | D.get(missing, default) → default / None",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "D[k] raises KeyError if k is absent, while D.get(k, default) safely returns None (or default); update() merges/overwrites key-value pairs; pop(k) removes key and returns its value.",
+    "explanationSteps": [
+      "Step 1: D[k] vs D.get(k, default): If k doesn't exist, D[k] crashes with KeyError, whereas D.get(k, 0) safely returns the fallback value (default None).",
+      "Step 2: D.keys(), D.values(), and D.items() return view objects of all keys, all values, and all (key, value) tuples respectively.",
+      "Step 3: D.update(D2) merges D2 into D (updating existing keys and adding new ones); D.pop(k) deletes key k and returns its value."
+    ]
+  },
+  {
+    "id": "rep_11cs_043",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Predict the output of the following Python Dictionary code: D1 = {'a': 10, 'b': 20, 'c': 30}; D2 = {'b': 200, 'd': 40}; D1.update(D2); val = D1.pop('c'); print(D1.get('c', -1), val, len(D1), sum(D1.values()))",
+    "mathExpression": "D1 after update & pop → {'a': 10, 'b': 200, 'd': 40}",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "-1 30 3 250",
+    "explanationSteps": [
+      "Step 1: After D1.update(D2): 'b' updates to 200 and 'd': 40 is added ⇒ D1 = {'a': 10, 'b': 200, 'c': 30, 'd': 40}.",
+      "Step 2: val = D1.pop('c') removes 'c' and sets val = 30 ⇒ D1 = {'a': 10, 'b': 200, 'd': 40}.",
+      "Step 3: D1.get('c', -1) = -1; val = 30; len(D1) = 3; sum(D1.values()) = 10 + 200 + 40 = 250 ⇒ Output: -1 30 3 250."
+    ]
+  },
+  {
+    "id": "rep_11cs_044",
+    "chapterName": "Tuples and Dictionaries",
+    "questionText": "Write a Python program to input a tuple of numbers and display its maximum, minimum, sum, and mean without converting it to a list, plus count how many elements are greater than the mean.",
+    "mathExpression": "mean = sum(T) / len(T)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Use built-ins max(T), min(T), sum(T), mean = sum(T)/len(T), and count elements with sum(1 for x in T if x > mean).",
+    "explanationSteps": [
+      "Step 1: Input tuple T = eval(input('Enter tuple of numbers: ')).",
+      "Step 2: Compute mx = max(T), mn = min(T), total = sum(T), mean = total / len(T).",
+      "Step 3: Count above mean: count = 0; for x in T: if x > mean: count += 1; print all results."
+    ]
+  },
+  {
+    "id": "rep_11cs_045",
+    "chapterName": "Societal Impacts",
+    "questionText": "What is a Digital Footprint? Differentiate between Active Digital Footprint and Passive Digital Footprint with two examples each.",
+    "mathExpression": "Active = Intentional sharing | Passive = Automatic background tracking",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Trail of online data left behind by a user; Active is shared deliberately (posts, emails, forms); Passive is collected automatically without explicit awareness (IP address, browser cookies, search history).",
+    "explanationSteps": [
+      "Step 1: Digital Footprint is the permanent trail of data, activities, and interactions a user leaves behind while using the internet.",
+      "Step 2: Active Digital Footprint: Data intentionally submitted by the user (e.g., social media posts, sending emails, filling online forms, posting reviews).",
+      "Step 3: Passive Digital Footprint: Data logged automatically in the background without active submission (e.g., IP address, website cookies, GPS location history, browsing logs)."
+    ]
+  },
+  {
+    "id": "rep_11cs_046",
+    "chapterName": "Societal Impacts",
+    "questionText": "Define Intellectual Property Rights (IPR). Differentiate between Copyright, Patent, and Trademark with one example each. What is Plagiarism?",
+    "mathExpression": "Copyright (Art/Code) | Patent (Inventions) | Trademark (Logos/Brands)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Copyright protects creative works (books/music/software); Patent protects novel inventions (20 yrs); Trademark protects brand identity (logos/names); Plagiarism is passing off another's work as your own without credit.",
+    "explanationSteps": [
+      "Step 1: IPR protects legal rights of creators over creations of the human mind.",
+      "Step 2: Copyright protects literary, artistic, musical works and software code; Patent grants exclusive rights to a novel technological invention (usually 20 years); Trademark protects distinctive brand names, logos, and slogans.",
+      "Step 3: Plagiarism is the unethical act of copying someone else's ideas, text, or code and presenting it as one's own without proper citation."
+    ]
+  },
+  {
+    "id": "rep_11cs_047",
+    "chapterName": "Societal Impacts",
+    "questionText": "Differentiate between Free and Open Source Software (FOSS), Proprietary Software, and Freeware. Briefly explain GPL and Creative Commons (CC) licenses.",
+    "mathExpression": "FOSS: Free to use, study, modify & share source code (Linux, Python, LibreOffice)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "FOSS provides open source code free to modify/share (Linux, Python); Freeware is free to use but closed-source; Proprietary is paid & closed-source (Windows, MS Office).",
+    "explanationSteps": [
+      "Step 1: FOSS (Linux, Python, LibreOffice): Source code is openly available with freedom to use, inspect, modify, and redistribute.",
+      "Step 2: Freeware (Adobe Reader, Skype): Free of cost to download/use, but source code is closed and cannot be modified. Proprietary Software (Windows, Photoshop): Paid license with closed source code.",
+      "Step 3: GNU GPL ensures modified FOSS derivatives remain open-source; Creative Commons (CC) lets creators share creative works (art, books, photos) publicly under flexible attribution/non-commercial terms."
+    ]
+  },
+  {
+    "id": "rep_11cs_048",
+    "chapterName": "Societal Impacts",
+    "questionText": "Explain the following Cyber Crimes and Malware types: (i) Phishing, (ii) Identity Theft, (iii) Cyberbullying, (iv) Ransomware, and (v) Trojan Horse.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Phishing (fake emails/links stealing passwords), Identity Theft (impersonating someone using stolen personal info), Cyberbullying (online harassment), Ransomware (encrypts files demanding ransom), Trojan (malware disguised as legit software).",
+    "explanationSteps": [
+      "Step 1: Phishing: Fraudulent emails, SMS, or spoofed websites masquerading as banks/trusted portals to trick users into revealing passwords, OTPs, or card details.",
+      "Step 2: Identity Theft & Cyberbullying: Stealing personal credentials (Aadhaar, PAN, login) to commit financial fraud; using digital platforms to harass, threaten, or humiliate a victim.",
+      "Step 3: Ransomware: Malware that locks/encrypts a victim's files and demands payment (ransom) to unlock them.",
+      "Step 4: Trojan Horse: Malicious software disguised as a harmless/useful app or game that creates a backdoor once installed (unlike a virus, it does not self-replicate)."
+    ]
+  },
+  {
+    "id": "rep_11cs_049",
+    "chapterName": "Societal Impacts",
+    "questionText": "What is E-Waste? State two environmental/health hazards of improper e-waste disposal and explain the 3Rs (Reduce, Reuse, Recycle) of responsible e-waste management.",
+    "mathExpression": "Toxic metals in e-waste: Lead (Pb), Mercury (Hg), Cadmium (Cd)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Discarded electronic devices; leaches toxic Lead, Mercury, and Cadmium into soil/groundwater harming nervous systems; manage via Reduce, Reuse (donate/refurbish), and Certified Recycling.",
+    "explanationSteps": [
+      "Step 1: E-Waste refers to discarded, obsolete, or broken electrical and electronic devices (old phones, laptops, batteries, monitors).",
+      "Step 2: Hazards: Contains toxic heavy metals like Lead, Mercury, Cadmium, and Beryllium which leach into soil and groundwater, causing neurological, kidney, and respiratory diseases.",
+      "Step 3: E-Waste Management (3Rs): Reduce (maintain devices longer, avoid unnecessary upgrades), Reuse (donate or refurbish working electronics), and Recycle (hand over to authorised e-waste recyclers)."
+    ]
+  },
+  {
+    "id": "rep_11cs_050",
+    "chapterName": "Societal Impacts",
+    "questionText": "State the role of the Indian Information Technology Act, 2000 (IT Act 2000 / Amended 2008) and list four essential Netiquettes and Cyber Safety practices for students.",
+    "mathExpression": "IT Act 2000 → Legal recognition to e-transactions & penalties for cybercrimes",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "IT Act 2000 legally recognises electronic records/digital signatures and penalises hacking, identity theft & cyber terrorism; Practices: strong passwords + 2FA, HTTPS check, avoid public Wi-Fi banking, polite respectful online conduct.",
+    "explanationSteps": [
+      "Step 1: Indian IT Act 2000 (amended 2008): India's primary cyber law giving legal validity to electronic contracts and digital signatures, defining cybercrimes (hacking, identity theft, data theft), and prescribing fines/imprisonment.",
+      "Step 2: Netiquettes: Be ethical and respectful (no cyberbullying/trolling), avoid typing in ALL CAPS (shouting), respect privacy/copyright, and verify facts before forwarding.",
+      "Step 3: Cyber Safety: Use strong unique passwords with 2FA, check for HTTPS padlock before entering details, keep OS/antivirus updated, and never share OTPs or click unknown links."
+    ]
+  }
+]

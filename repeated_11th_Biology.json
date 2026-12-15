@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "rep_11b_001",
+    "chapterName": "The Living World",
+    "questionText": "What is Binomial Nomenclature? State the four universal rules of binomial nomenclature proposed by Carolus Linnaeus with one example.",
+    "mathExpression": "Mangifera indica Linn. (Genus + species)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Two-word Latinised scientific naming (Genus + specific epithet); italicised in print or underlined separately when handwritten; Genus starts with capital letter, species with small letter.",
+    "explanationSteps": [
+      "Step 1: Binomial Nomenclature (Carolus Linnaeus) assigns each organism a universal two-part scientific name: first word = Genus, second word = specific epithet (e.g., Mangifera indica).",
+      "Step 2: Rule 1 & 2: Biological names are generally in Latin and printed in italics (or separately underlined when handwritten).",
+      "Step 3: Rule 3 & 4: Genus name starts with a CAPITAL letter, specific epithet starts with a small letter; author's abbreviated name may appear at the end in Roman script (e.g., Mangifera indica Linn.)."
+    ]
+  },
+  {
+    "id": "rep_11b_002",
+    "chapterName": "The Living World",
+    "questionText": "Arrange the seven obligate taxonomic categories in ascending/descending order of hierarchy and write the complete taxonomic classification of Human (Homo sapiens) or Mango (Mangifera indica).",
+    "mathExpression": "Kingdom → Phylum/Division → Class → Order → Family → Genus → Species",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Species → Genus → Family → Order → Class → Phylum/Division → Kingdom; Common characters decrease as we go up from Species to Kingdom.",
+    "explanationSteps": [
+      "Step 1: Ascending hierarchy: Species → Genus → Family → Order → Class → Phylum (animals) / Division (plants) → Kingdom.",
+      "Step 2: Human classification: Kingdom Animalia → Phylum Chordata → Class Mammalia → Order Primata → Family Hominidae → Genus Homo → Species sapiens.",
+      "Step 3: Mango classification: Plantae → Angiospermae → Dicotyledonae → Sapindales → Anacardiaceae → Mangifera → indica."
+    ]
+  },
+  {
+    "id": "rep_11b_003",
+    "chapterName": "Biological Classification",
+    "questionText": "State the five criteria used by R.H. Whittaker (1969) for his Five-Kingdom Classification and compare Monera, Protista, and Fungi on cell type, cell wall, and mode of nutrition.",
+    "mathExpression": "Monera | Protista | Fungi | Plantae | Animalia",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5 criteria: cell structure, body organisation, mode of nutrition, reproduction, and phylogenetic relationships; Monera (prokaryotic), Protista (unicellular eukaryotic), Fungi (chitinous heterotrophic).",
+    "explanationSteps": [
+      "Step 1: Whittaker's 5 Criteria: (1) Cell structure, (2) Body organisation, (3) Mode of nutrition, (4) Reproduction, and (5) Phylogenetic relationships.",
+      "Step 2: Monera: Prokaryotic, non-cellulosic cell wall (polysaccharide + amino acid), autotrophic or heterotrophic (bacteria, cyanobacteria).",
+      "Step 3: Protista: Unicellular eukaryotic, cell wall present in some (diatoms/dinoflagellates), autotrophic or heterotrophic.",
+      "Step 4: Fungi: Multicellular eukaryotic (except yeast), cell wall made of CHITIN, strictly heterotrophic (saprophytic/parasitic)."
+    ]
+  },
+  {
+    "id": "rep_11b_004",
+    "chapterName": "Biological Classification",
+    "questionText": "Differentiate between the four classes of Fungi (Phycomycetes, Ascomycetes, Basidiomycetes, and Deuteromycetes) based on mycelium, fruiting body, and sexual spores with one example each.",
+    "mathExpression": "Deuteromycetes = 'Imperfect Fungi' (no sexual stage known)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Phycomycetes (aseptate coenocytic; Rhizopus), Ascomycetes (septate, endogenous ascospores; Yeast/Penicillium), Basidiomycetes (septate, exogenous basidiospores; Agaricus), Deuteromycetes (imperfect fungi; Alternaria).",
+    "explanationSteps": [
+      "Step 1: Phycomycetes (e.g., Mucor, Rhizopus, Albugo): Aseptate, coenocytic mycelium; asexual zoospores/aplanospores; sexual zygospore.",
+      "Step 2: Ascomycetes / Sac fungi (e.g., Yeast, Penicillium, Neurospora): Branched septate mycelium; asexual conidia; sexual endogenous ascospores inside asci.",
+      "Step 3: Basidiomycetes / Club fungi (e.g., Agaricus/mushroom, Puccinia, Ustilago): Branched septate mycelium; exogenous basidiospores on basidia (dikaryon phase).",
+      "Step 4: Deuteromycetes / Imperfect fungi (e.g., Alternaria, Colletotrichum, Trichoderma): Branched septate mycelium; only asexual/vegetative reproduction known."
+    ]
+  },
+  {
+    "id": "rep_11b_005",
+    "chapterName": "Biological Classification",
+    "questionText": "Distinguish between Viruses, Viroids, Prions, and Lichens. Why are viruses not included in Whittaker's Five-Kingdom Classification?",
+    "mathExpression": "Virus = Nucleic acid + Capsid | Viroid = Free RNA | Prion = Misfolded Protein",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Viruses are acellular non-living crystals outside host; Viroids are free infectious RNA (T.O. Diener — potato spindle tuber); Prions are infectious folded proteins (mad cow disease); Lichens = Algae + Fungi symbiosis.",
+    "explanationSteps": [
+      "Step 1: Viruses: Acellular nucleoprotein entities (DNA or RNA never both + protein capsid); inert outside living cells, hence excluded from Whittaker's 5 kingdoms.",
+      "Step 2: Viroids (T.O. Diener, 1971): Smaller than viruses, consist of free low-molecular-weight RNA without a protein coat (cause Potato Spindle Tuber disease).",
+      "Step 3: Prions: Abnormally folded infectious proteins causing neurological diseases (BSE/mad cow disease, CJD). Lichens: Mutualistic association of phycobiont (algae) and mycobiont (fungi); act as SO₂ pollution indicators."
+    ]
+  },
+  {
+    "id": "rep_11b_006",
+    "chapterName": "Plant Kingdom",
+    "questionText": "Compare the three classes of Algae — Chlorophyceae, Phaeophyceae, and Rhodophyceae — on the basis of major pigments, stored food, cell wall, and flagellar number with two examples each.",
+    "mathExpression": "Green (Chl a,b) | Brown (Chl a,c + Fucoxanthin) | Red (Chl a,d + Phycoerythrin)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Chlorophyceae (Chl a,b; Starch; 2–8 equal flagella; Spirogyra/Volvox), Phaeophyceae (Chl a,c, fucoxanthin; Mannitol/Laminarin; 2 unequal lateral; Laminaria/Sargassum), Rhodophyceae (Chl a,d, phycoerythrin; Floridean starch; NO flagella; Polysiphonia/Gelidium).",
+    "explanationSteps": [
+      "Step 1: Chlorophyceae (Green algae — Chlamydomonas, Volvox, Spirogyra): Pigments Chl a, b; Stored food = Starch; Cell wall = Cellulose; 2–8 equal apical flagella.",
+      "Step 2: Phaeophyceae (Brown algae — Ectocarpus, Laminaria, Sargassum, Fucus): Pigments Chl a, c, fucoxanthin; Stored food = Mannitol & Laminarin; Cell wall = Cellulose + Algin; 2 unequal lateral flagella.",
+      "Step 3: Rhodophyceae (Red algae — Polysiphonia, Porphyra, Gracilaria, Gelidium): Pigments Chl a, d, r-phycoerythrin; Stored food = Floridean starch; Cell wall = Cellulose + Pectin + Polysulphate esters; Flagella ABSENT."
+    ]
+  },
+  {
+    "id": "rep_11b_007",
+    "chapterName": "Plant Kingdom",
+    "questionText": "Why are Bryophytes called the 'amphibians of the plant kingdom'? Differentiate between Liverworts and Mosses, and explain Heterospory in Pteridophytes as a precursor to seed habit.",
+    "mathExpression": "Heterosporous Pteridophytes: Selaginella & Salvinia",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Bryophytes live on soil yet depend on water for sexual reproduction (flagellated antherozoids); Heterospory (microspores + megaspores retained on sporophyte in Selaginella/Salvinia) led to evolution of the seed habit.",
+    "explanationSteps": [
+      "Step 1: Amphibians of Plant Kingdom: Bryophytes grow in damp soil/rocks but strictly require water for motile male gametes (antherozoids) to swim to the archegonium for fertilisation.",
+      "Step 2: Liverworts (Marchantia) have dorsiventral thallus and unicellular rhizoids; Mosses (Funaria, Sphagnum) have creeping filamentous protonema stage, upright leafy gametophyte, and multicellular branched rhizoids.",
+      "Step 3: Heterospory: Genera like Selaginella and Salvinia produce two spore types—microspores and megaspores; female gametophyte stays retained on the parent sporophyte where zygote develops into an embryo—an evolutionary precursor to seed habit."
+    ]
+  },
+  {
+    "id": "rep_11b_008",
+    "chapterName": "Plant Kingdom",
+    "questionText": "State four distinguishing features of Gymnosperms. Differentiate between Gymnosperms and Angiosperms (three points) and mention the special roots of Pinus and Cycas.",
+    "mathExpression": "Pinus → Mycorrhiza (fungal) | Cycas → Coralloid roots (N₂-fixing cyanobacteria)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Gymnosperms have naked ovules/seeds (no ovary wall/fruit), haploid endosperm, wind pollination; Pinus has mycorrhizal roots, Cycas has coralloid roots with cyanobacteria.",
+    "explanationSteps": [
+      "Step 1: Gymnosperm Features: Naked ovules not enclosed by any ovary wall (hence naked seeds, no true fruits), heterosporous, needle-like leaves with thick cuticle and sunken stomata to cut water loss.",
+      "Step 2: Gymnosperms vs Angiosperms: Naked seeds vs fruit-enclosed seeds; haploid pre-fertilisation endosperm vs triploid post-fertilisation endosperm (double fertilisation); xylem generally lacks vessels (except Gnetales).",
+      "Step 3: Root Associations: Pinus forms mycorrhiza (symbiotic fungus); Cycas forms specialised coralloid roots hosting N₂-fixing cyanobacteria."
+    ]
+  },
+  {
+    "id": "rep_11b_009",
+    "chapterName": "Animal Kingdom",
+    "questionText": "Differentiate between Coelomates, Pseudocoelomates, and Acoelomates with one phylum example each. Explain Metamerism and Open vs Closed circulatory systems.",
+    "mathExpression": "Acoelomate (Platyhelminthes) | Pseudocoelomate (Aschelminthes) | Coelomate (Annelida–Chordata)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Coelomates have mesoderm-lined body cavity (Annelida–Chordata); Pseudocoelomates have scattered mesoderm pouches (Aschelminthes); Acoelomates lack body cavity (Platyhelminthes).",
+    "explanationSteps": [
+      "Step 1: Coelomates: True body cavity lined on all sides by mesoderm (Annelids, Molluscs, Arthropods, Echinoderms, Hemichordates, Chordates).",
+      "Step 2: Pseudocoelomates: Body cavity is NOT lined by mesoderm; mesoderm occurs as scattered pouches between ectoderm and endoderm (Aschelminthes / roundworms).",
+      "Step 3: Acoelomates: Body cavity is absent (Platyhelminthes / flatworms). Metamerism = true external + internal serial body segmentation (Earthworm/Annelida)."
+    ]
+  },
+  {
+    "id": "rep_11b_010",
+    "chapterName": "Animal Kingdom",
+    "questionText": "State the four fundamental diagnostic features of Phylum Chordata and differentiate between Chordates and Non-Chordates (four points).",
+    "mathExpression": "Notochord | Dorsal Hollow Nerve Cord | Paired Pharyngeal Gill Slits | Post-anal Tail",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Chordates have notochord, dorsal hollow single nerve cord, paired pharyngeal gill slits, post-anal tail, and ventral heart; Non-chordates lack notochord & have ventral solid double nerve cord and dorsal heart.",
+    "explanationSteps": [
+      "Step 1: Notochord: Present in Chordates (at least in embryonic stage); absent in Non-chordates.",
+      "Step 2: Central Nervous System: Dorsal, hollow, and single in Chordates; ventral, solid, and double in Non-chordates.",
+      "Step 3: Pharyngeal Gill Slits & Post-anal Tail: Both present in Chordates; both absent in Non-chordates.",
+      "Step 4: Heart Position: Ventral in Chordates; dorsal (if present) in Non-chordates."
+    ]
+  },
+  {
+    "id": "rep_11b_011",
+    "chapterName": "Animal Kingdom",
+    "questionText": "Differentiate between Chondrichthyes (Cartilaginous fishes) and Osteichthyes (Bony fishes) on four bases. Mention three flight adaptations of Class Aves.",
+    "mathExpression": "Chondrichthyes: No operculum, no air bladder | Osteichthyes: Operculum + Air bladder",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Chondrichthyes: cartilaginous endoskeleton, placoid scales, ventral mouth, no operculum/air bladder (Scoliodon); Osteichthyes: bony, cycloid/ctenoid scales, terminal mouth, operculum & air bladder (Labeo/Rohu).",
+    "explanationSteps": [
+      "Step 1: Endoskeleton & Scales: Chondrichthyes (shark/Scoliodon) have cartilaginous skeleton and placoid scales; Osteichthyes (Rohu/Catla) have bony skeleton and cycloid/ctenoid scales.",
+      "Step 2: Gills & Buoyancy: Chondrichthyes have separate gill slits WITHOUT operculum and NO air bladder (must swim constantly to avoid sinking); Osteichthyes have 4 pairs of gills covered by operculum and an air bladder for buoyancy.",
+      "Step 3: Flight Adaptations in Aves (Birds): Forelimbs modified into wings, hollow pneumatic bones with air cavities, feathers, crop/gizzard, and air sacs supplementing lungs."
+    ]
+  },
+  {
+    "id": "rep_11b_012",
+    "chapterName": "Morphology of Flowering Plants",
+    "questionText": "Explain the four types of Aestivation (Valvate, Twisted, Imbricate, Vexillary) and five types of Placentation (Marginal, Axile, Parietal, Free Central, Basal) in flowers with one example each.",
+    "mathExpression": "Vexillary (Pea): 1 Standard + 2 Wings + 2 Keel petals",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Aestivation: Valvate (Calotropis), Twisted (China rose), Imbricate (Cassia/Gulmohur), Vexillary (Pea/Bean); Placentation: Marginal (Pea), Axile (Tomato/Lemon), Parietal (Mustard), Free central (Dianthus), Basal (Sunflower/Marigold).",
+    "explanationSteps": [
+      "Step 1: Aestivation (arrangement of sepals/petals): Valvate (margins just touch, Calotropis), Twisted (regular one-way overlap, China rose/Lady's finger), Imbricate (irregular overlap, Cassia/Gulmohur), Vexillary (1 large standard overlapping 2 wings overlapping 2 fused keel petals, Pea/Bean).",
+      "Step 2: Placentation (ovule arrangement): Marginal (ridge along ventral suture, Pea), Axile (central axis in multilocular ovary, China rose/Tomato/Lemon).",
+      "Step 3: Parietal (inner wall of ovary with false septum replum, Mustard/Argemone), Free central (central axis without septa, Dianthus/Primrose), Basal (single ovule at base, Sunflower/Marigold)."
+    ]
+  },
+  {
+    "id": "rep_11b_013",
+    "chapterName": "Morphology of Flowering Plants",
+    "questionText": "Classify flowers into Hypogynous, Perigynous, and Epigynous based on the position of the ovary with two examples each. Also write the floral formula of Family Solanaceae (or Brassicaceae).",
+    "mathExpression": "Solanaceae: ⊕ ⚥ K_(5) C_(5)⌒A_5 G̲_(2)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hypogynous (superior ovary: Mustard, China rose, Brinjal), Perigynous (half-inferior: Plum, Rose, Peach), Epigynous (inferior ovary: Guava, Cucumber, Sunflower ray florets).",
+    "explanationSteps": [
+      "Step 1: Hypogynous: Gynoecium occupies highest position while other parts sit below → Superior ovary (Mustard, China rose, Brinjal).",
+      "Step 2: Perigynous: Gynoecium sits in centre with other parts on rim of thalamus at same level → Half-inferior ovary (Plum, Rose, Peach).",
+      "Step 3: Epigynous: Thalamus encloses ovary completely and fuses with it; other parts arise above → Inferior ovary (Guava, Cucumber, ray florets of Sunflower)."
+    ]
+  },
+  {
+    "id": "rep_11b_014",
+    "chapterName": "Anatomy of Flowering Plants",
+    "questionText": "Differentiate between the internal anatomy of a Dicot Stem and a Monocot Stem (four points), and between a Dicot Root and a Monocot Root.",
+    "mathExpression": "Dicot Stem: Ring of conjoint open VBs | Monocot Stem: Scattered closed VBs",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Dicot stem: collenchymatous hypodermis, ring of open VBs with cambium, pith present; Monocot stem: sclerenchymatous hypodermis, scattered closed VBs, no distinct pith.",
+    "explanationSteps": [
+      "Step 1: Dicot vs Monocot Stem — Hypodermis: Collenchymatous in dicot vs Sclerenchymatous in monocot.",
+      "Step 2: Vascular Bundles (Stem): Arranged in a ring, conjoint, collateral, and OPEN (cambium present → secondary growth) in dicot vs SCATTERED, CLOSED (no cambium), surrounded by sclerenchymatous bundle sheath in monocot.",
+      "Step 3: Dicot vs Monocot Root: Dicot root has 2–4 xylem bundles (diarch–tetrarch), small pith, and undergoes secondary growth; Monocot root is polyarch (>6 xylem bundles), has a large well-developed pith, and NO secondary growth."
+    ]
+  },
+  {
+    "id": "rep_11b_015",
+    "chapterName": "Anatomy of Flowering Plants",
+    "questionText": "Explain the structure of the Stomatal Apparatus in dicots vs monocots. Differentiate between Dorsiventral (Dicot) Leaf and Isobilateral (Monocot) Leaf, including the role of Bulliform cells.",
+    "mathExpression": "Dicot guard cells: Bean-shaped | Monocot (grass) guard cells: Dumb-bell shaped",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Dicot leaf has differentiated palisade & spongy mesophyll and more stomata on lower surface; Monocot leaf has undifferentiated mesophyll, equal stomata on both surfaces, and bulliform cells that curl leaves to reduce water loss.",
+    "explanationSteps": [
+      "Step 1: Stomatal Apparatus: Comprises stomatal aperture, two guard cells (bean-shaped in dicots, dumb-bell shaped in grasses), and surrounding subsidiary cells.",
+      "Step 2: Dorsiventral (Dicot) Leaf: More stomata on abaxial (lower) surface; mesophyll clearly differentiated into upper palisade parenchyma and lower spongy parenchyma.",
+      "Step 3: Isobilateral (Monocot) Leaf: Stomata equally distributed on both surfaces; undifferentiated mesophyll; large empty colourless Bulliform cells on upper epidermis become flaccid during water stress, curling leaves inward to minimise transpiration."
+    ]
+  },
+  {
+    "id": "rep_11b_016",
+    "chapterName": "Structural Organisation in Animals",
+    "questionText": "Explain the morphology and sexual dimorphism of Frog (Rana tigrina). How do frogs respire on land, in water, and during aestivation/hibernation?",
+    "mathExpression": "Cutaneous (Skin) | Pulmonary (Lungs) | Buccal respiration",
+    "years": [
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Male frogs have sound-producing vocal sacs and a copulatory pad on the first digit of forelimbs (absent in females); respire via skin (water/aestivation/hibernation) and lungs + buccal cavity + skin on land.",
+    "explanationSteps": [
+      "Step 1: Sexual Dimorphism: Male frogs possess sound-producing vocal sacs on the throat and a copulatory pad on the first digit of forelimbs (used during amplexus), both absent in females.",
+      "Step 2: Aquatic & Dormant Respiration: In water and during summer sleep (aestivation) or winter sleep (hibernation), frogs respire purely through moist vascular skin (Cutaneous respiration).",
+      "Step 3: Terrestrial Respiration: On land, frogs use buccal cavity, skin, and a pair of elongated pink lungs (Pulmonary respiration)."
+    ]
+  },
+  {
+    "id": "rep_11b_017",
+    "chapterName": "Structural Organisation in Animals",
+    "questionText": "Describe the circulatory system (3-chambered heart & portal systems) and male reproductive system (Bidder's canal & cloaca) of Frog (Rana tigrina).",
+    "mathExpression": "Heart = 2 Atria + 1 Ventricle (Sinus venosus + Conus arteriosus)",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Closed double-incomplete circulation with 3-chambered heart, nucleated RBCs, hepatic & renal portal systems; in males, vasa efferentia open into Bidder's canal inside kidney → urinogenital duct → cloaca.",
+    "explanationSteps": [
+      "Step 1: Circulatory System: Closed vascular system with 3-chambered heart (2 atria, 1 ventricle), triangular sinus venosus (dorsal), conus arteriosus (ventral), nucleated biconvex RBCs, and both Hepatic and Renal portal systems.",
+      "Step 2: Male Reproductive System: Pair of yellowish ovoid testes attached to upper kidney by mesorchium; 10–12 vasa efferentia enter kidneys and open into Bidder's canal.",
+      "Step 3: Bidder's canal communicates with the urinogenital duct (carrying both urine and sperm), opening into the common chamber called Cloaca."
+    ]
+  },
+  {
+    "id": "rep_11b_018",
+    "chapterName": "Cell: The Unit of Life",
+    "questionText": "Describe the Fluid Mosaic Model of the Plasma Membrane proposed by Singer and Nicolson (1972). Differentiate between Active Transport and Passive Transport across the membrane.",
+    "mathExpression": "Quasi-fluid lipid bilayer + Integral & Peripheral proteins",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Phospholipid bilayer (hydrophilic heads out, hydrophobic tails in) with quasi-fluid nature enabling lateral protein movement; Passive needs no ATP (down gradient), Active uses ATP (against gradient, e.g., Na⁺/K⁺ pump).",
+    "explanationSteps": [
+      "Step 1: Fluid Mosaic Model (Singer & Nicolson, 1972): Membrane consists of a phospholipid bilayer (polar hydrophilic heads facing outward, non-polar saturated tails protected inward) plus cholesterol and proteins.",
+      "Step 2: Proteins are peripheral (surface) or integral (partially/totally buried); quasi-fluid lipid nature allows lateral movement of proteins ('fluidity'), vital for cell growth, endocytosis, and division.",
+      "Step 3: Passive Transport: Moves molecules down concentration gradient (high → low) with NO ATP (simple diffusion, osmosis, facilitated diffusion).",
+      "Step 4: Active Transport: Moves ions/molecules AGAINST concentration gradient (low → high) using ATP energy (e.g., Na⁺/K⁺ pump)."
+    ]
+  },
+  {
+    "id": "rep_11b_019",
+    "chapterName": "Cell: The Unit of Life",
+    "questionText": "Why are Mitochondria and Chloroplasts called 'semi-autonomous cell organelles'? Describe the structure and function of both.",
+    "mathExpression": "Own circular dsDNA + 70S ribosomes + double membrane",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Both possess their own circular DNA, RNA, and 70S ribosomes to synthesize some of their own proteins and divide by fission; Mitochondria make ATP (cristae), Chloroplasts perform photosynthesis (thylakoids/stroma).",
+    "explanationSteps": [
+      "Step 1: Semi-Autonomous Nature: Both double-membrane organelles contain their own naked circular dsDNA, RNA, and 70S ribosomes, allowing them to self-replicate by fission and make partial proteins.",
+      "Step 2: Mitochondria ('Powerhouse of cell'): Inner membrane folds into Cristae (increasing surface area for aerobic respiration & ATP synthesis); matrix contains Krebs cycle enzymes.",
+      "Step 3: Chloroplasts: Contain flattened membranous sacs called Thylakoids stacked into Grana (light reaction/chlorophyll) suspended in Stroma (Calvin cycle enzymes for sugar synthesis)."
+    ]
+  },
+  {
+    "id": "rep_11b_020",
+    "chapterName": "Cell: The Unit of Life",
+    "questionText": "What is the Endomembrane System? Name the four organelles included in it and state one primary function of each. Why are lysosomes called 'suicidal bags'?",
+    "mathExpression": "Endomembrane System = ER + Golgi Apparatus + Lysosomes + Vacuoles",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ER (RER = protein synthesis, SER = lipid synthesis), Golgi (packaging/glycoprotein formation), Lysosomes (hydrolytic digestion at acidic pH), Vacuoles (tonoplast osmoregulation/storage).",
+    "explanationSteps": [
+      "Step 1: Endomembrane System includes four organelles whose functions are coordinated: ER, Golgi complex, Lysosomes, and Vacuoles (excludes mitochondria, chloroplasts, peroxisomes).",
+      "Step 2: RER synthesizes/secretes proteins while SER synthesizes lipids/steroids; Golgi apparatus modifies, packages, and forms glycoproteins/glycolipids; Vacuole (bound by tonoplast) stores water/sap.",
+      "Step 3: Lysosomes contain potent acid hydrolases (lipases, proteases, carbohydrases) active at acidic pH; if a cell is damaged, lysosomes burst and digest the entire cell ('suicidal bags')."
+    ]
+  },
+  {
+    "id": "rep_11b_021",
+    "chapterName": "Cell: The Unit of Life",
+    "questionText": "Classify Chromosomes into four types based on the position of the Centromere. Also differentiate between Prokaryotic and Eukaryotic cells (four points).",
+    "mathExpression": "Metacentric (V) | Sub-metacentric (L) | Acrocentric (J) | Telocentric (I)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Metacentric (middle, equal arms), Sub-metacentric (slightly off-centre), Acrocentric (close to end), Telocentric (terminal); Prokaryotes lack nuclear membrane & membrane-bound organelles and have 70S ribosomes.",
+    "explanationSteps": [
+      "Step 1: Metacentric: Centromere exactly in middle forming two equal arms (V-shaped in anaphase). Sub-metacentric: Slightly away from middle (1 short + 1 long arm, L-shaped).",
+      "Step 2: Acrocentric: Close to one end (1 extremely short + 1 very long arm, J-shaped). Telocentric: Terminal centromere (I-shaped).",
+      "Step 3: Prokaryotic vs Eukaryotic: Prokaryotes lack true nuclear envelope, lack membrane-bound organelles, have circular naked DNA + plasmids, and 70S ribosomes (vs 80S cytoplasmic ribosomes in eukaryotes)."
+    ]
+  },
+  {
+    "id": "rep_11b_022",
+    "chapterName": "Biomolecules",
+    "questionText": "Explain the Lock-and-Key / Enzyme-Substrate Complex mechanism of enzyme action (E + S ⇌ ES → EP → E + P) and discuss three factors affecting enzyme activity (Temperature, pH, Substrate Concentration / K_m).",
+    "mathExpression": "Enzymes lower Activation Energy (E_a) | Competitive inhibitor: Malonate on Succinic dehydrogenase",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Enzymes bind substrate at active site forming transient ES complex, lowering activation energy; activity peaks at optimum T/pH and saturates at V_max; malonate competitively inhibits succinic dehydrogenase.",
+    "explanationSteps": [
+      "Step 1: Catalytic Cycle: Substrate binds enzyme's active site (E + S ⇌ ES), inducing conformational fit and breaking/forming bonds to yield EP → releases product P and free enzyme E unchanged.",
+      "Step 2: Temperature & pH: Enzymes show peak activity at optimum T and pH (bell-shaped curve); low T preserves enzymes inactive, while high T denatures tertiary protein structure.",
+      "Step 3: Substrate Concentration: Reaction velocity rises with [S] until all enzyme active sites saturate at V_max (K_m = [S] at half V_max).",
+      "Step 4: Competitive Inhibition: Inhibitor closely resembling substrate competes for active site (e.g., Malonate inhibiting Succinic dehydrogenase)."
+    ]
+  },
+  {
+    "id": "rep_11b_023",
+    "chapterName": "Biomolecules",
+    "questionText": "Describe the four structural levels of Proteins (Primary, Secondary, Tertiary, and Quaternary) with one example of each. Which structure is essential for biological enzyme activity?",
+    "mathExpression": "1° (Peptide) → 2° (α-helix/β-sheet, H-bonds) → 3° (3D hollow woollen ball) → 4° (Haemoglobin α₂β₂)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1° = linear amino acid sequence; 2° = α-helix/β-pleated sheet; 3° = 3D folded crevices (essential for enzyme catalytic activity); 4° = assembly of multiple subunits (Haemoglobin: 2α + 2β).",
+    "explanationSteps": [
+      "Step 1: Primary (1°): Exact positional sequence of amino acids linked by peptide bonds (N-terminal left to C-terminal right).",
+      "Step 2: Secondary (2°): Polypeptide folds into right-handed α-helix or β-pleated sheets stabilised by hydrogen bonds.",
+      "Step 3: Tertiary (3°): 3D folding like a hollow woollen ball stabilised by disulphide, ionic, and H-bonds—ESSENTIAL for biological activity of enzymes (forms active-site crevices).",
+      "Step 4: Quaternary (4°): Assembly of two or more polypeptide subunits (e.g., Adult Human Haemoglobin has 2α and 2β chains)."
+    ]
+  },
+  {
+    "id": "rep_11b_024",
+    "chapterName": "Biomolecules",
+    "questionText": "What are Co-factors of enzymes? Differentiate between Prosthetic groups, Co-enzymes, and Metal ions with one example each.",
+    "mathExpression": "Holoenzyme = Apoenzyme (protein) + Co-factor (non-protein)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Prosthetic groups bind tightly (Haem in peroxidase/catalase); Co-enzymes bind transiently & contain vitamins (NAD/NADP — niacin); Metal ions form coordination bonds (Zn²⁺ for carboxypeptidase).",
+    "explanationSteps": [
+      "Step 1: Non-protein constituents bound to the protein portion (apoenzyme) to make an enzyme catalytically active are called Co-factors.",
+      "Step 2: Prosthetic Groups: Organic compounds tightly bound to apoenzyme (e.g., Haem in peroxidase and catalase).",
+      "Step 3: Co-enzymes: Organic compounds associating transiently during catalysis, often containing vitamins (e.g., NAD and NADP contain vitamin niacin). Metal Ions: Form coordination bonds at active site (e.g., Zn²⁺ for carboxypeptidase)."
+    ]
+  },
+  {
+    "id": "rep_11b_025",
+    "chapterName": "Cell Cycle and Cell Division",
+    "questionText": "Describe the five substages of Prophase I of Meiosis I (Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis), clearly highlighting Synapsis, Crossing Over, and Chiasmata.",
+    "mathExpression": "Leptotene → Zygotene (Synapsis) → Pachytene (Crossing Over) → Diplotene (Chiasmata) → Diakinesis (Terminalisation)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Zygotene = synapsis (bivalent/synaptonemal complex); Pachytene = crossing over via recombinase; Diplotene = X-shaped chiasmata; Diakinesis = terminalisation of chiasmata.",
+    "explanationSteps": [
+      "Step 1: Leptotene: Chromosomes gradually compact and become visible under light microscope.",
+      "Step 2: Zygotene: Homologous chromosomes pair longitudinally (Synapsis) via synaptonemal complex, forming bivalents/tetrads.",
+      "Step 3: Pachytene: Crossing over (exchange of genetic segments between non-sister chromatids of homologous chromosomes) occurs at recombination nodules mediated by enzyme Recombinase.",
+      "Step 4: Diplotene: Synaptonemal complex dissolves leaving homologous chromosomes joined at X-shaped sites called Chiasmata. Diakinesis: Terminalisation of chiasmata, nucleolus and nuclear envelope disappear."
+    ]
+  },
+  {
+    "id": "rep_11b_026",
+    "chapterName": "Cell Cycle and Cell Division",
+    "questionText": "Explain the phases of Interphase (G₁, S, G₂) and the Quiescent Stage (G₀) of the cell cycle. What happens to DNA content (2C → 4C) and chromosome number (2n) during the S-phase?",
+    "mathExpression": "S-phase: DNA doubles (2C → 4C), Chromosome number stays SAME (2n → 2n)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "G₁ (metabolically active growth), S (DNA replication: 2C→4C, centriole duplicates, 2n unchanged), G₂ (protein synthesis for mitosis), G₀ (metabolically active non-dividing cells like heart cells).",
+    "explanationSteps": [
+      "Step 1: G₁ (Gap 1): Cell is metabolically active and grows continuously, but does NOT replicate DNA.",
+      "Step 2: S (Synthesis) Phase: DNA replication doubles DNA amount from 2C to 4C (and centriole duplicates in animal cytoplasm), but chromosome number remains strictly 2n (unchanged).",
+      "Step 3: G₂ (Gap 2): Proteins (like tubulin) are synthesized in preparation for mitosis; G₀ (Quiescent stage): Non-dividing cells (e.g., heart cells) exit G₁ into G₀ staying metabolically active until signalled."
+    ]
+  },
+  {
+    "id": "rep_11b_027",
+    "chapterName": "Cell Cycle and Cell Division",
+    "questionText": "Differentiate between Mitosis (Equational division) and Meiosis (Reductional division) on five bases. State two points of significance of Meiosis.",
+    "mathExpression": "Mitosis: 1 cell (2n) → 2 identical cells (2n) | Meiosis: 1 cell (2n) → 4 haploid cells (n)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mitosis occurs in somatic cells giving 2 identical 2n daughters (no crossing over); Meiosis occurs in germ cells giving 4 genetically varied haploid (n) gametes via crossing over.",
+    "explanationSteps": [
+      "Step 1: Site & Divisions: Mitosis occurs in somatic cells (single division → 2 daughter cells); Meiosis occurs in diploid germ cells (two divisions → 4 daughter cells).",
+      "Step 2: Chromosome Number: Maintained identical (2n → 2n, equational) in Mitosis; halved (2n → n, reductional) in Meiosis.",
+      "Step 3: Crossing Over & Variation: Absent in Mitosis (genetically identical clones); occurs in Pachytene of Meiosis I (creates genetic variation).",
+      "Step 4: Significance of Meiosis: Conserves constant chromosome number across generations in sexually reproducing organisms and generates genetic variations driving evolution."
+    ]
+  },
+  {
+    "id": "rep_11b_028",
+    "chapterName": "Cell Cycle and Cell Division",
+    "questionText": "Distinguish between Anaphase of Mitosis and Anaphase I of Meiosis, and between Cytokinesis in animal cells vs plant cells.",
+    "mathExpression": "Animal Cytokinesis: Cell furrow (centripetal) | Plant Cytokinesis: Cell plate (centrifugal)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Mitotic Anaphase splits centromeres separating sister chromatids; Anaphase I keeps centromeres intact and separates homologous chromosomes; Animals form inward furrow, plants form outward cell plate.",
+    "explanationSteps": [
+      "Step 1: Mitotic Anaphase: Centromeres split longitudinally and sister chromatids separate toward opposite poles.",
+      "Step 2: Anaphase I of Meiosis: Centromeres do NOT split; whole homologous chromosomes separate to opposite poles (halving chromosome number).",
+      "Step 3: Cytokinesis: Animal cells divide via an inward plasma membrane cleavage furrow; Plant cells (rigid cell wall) form a Cell Plate starting at the centre and growing outward to meet existing walls."
+    ]
+  },
+  {
+    "id": "rep_11b_029",
+    "chapterName": "Photosynthesis in Higher Plants",
+    "questionText": "Differentiate between Cyclic Photophosphorylation and Non-Cyclic Photophosphorylation (Z-Scheme) on five bases.",
+    "mathExpression": "Non-cyclic: PS II + PS I → ATP + NADPH + O₂ | Cyclic: PS I only → ATP only",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Non-cyclic uses PS II + PS I in grana thylakoids, splits H₂O, evolves O₂, makes ATP + NADPH; Cyclic uses only PS I in stroma lamellae, no photolysis/O₂, makes ATP only.",
+    "explanationSteps": [
+      "Step 1: Photosystems & Location: Non-cyclic involves BOTH PS II (P680) and PS I (P700) in grana thylakoid membranes; Cyclic involves ONLY PS I (P700) in stroma lamellae.",
+      "Step 2: Electron Flow: Non-cyclic electrons move from H₂O → PS II → PS I → NADP⁺ (never return); Cyclic electrons cycle back from PS I through ETS to PS I.",
+      "Step 3: Photolysis & O₂: Water splits releasing O₂ in Non-cyclic; NO water splitting and NO O₂ release in Cyclic.",
+      "Step 4: Products: Non-cyclic yields ATP + NADPH + O₂; Cyclic yields ONLY ATP."
+    ]
+  },
+  {
+    "id": "rep_11b_030",
+    "chapterName": "Photosynthesis in Higher Plants",
+    "questionText": "Explain the Chemiosmotic Hypothesis (Peter Mitchell) for ATP synthesis in chloroplasts. State the three mechanisms that create the proton gradient across the thylakoid membrane.",
+    "mathExpression": "High H⁺ inside Thylakoid Lumen → Flow via CF₀–CF₁ ATP Synthase → ATP",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Proton accumulation inside thylakoid lumen occurs via (1) photolysis of H₂O inside lumen, (2) H⁺ pumping by plastoquinone (PQ), and (3) H⁺ consumption in stroma to make NADPH; H⁺ efflux via CF₀–CF₁ ATP synthase drives ATP synthesis.",
+    "explanationSteps": [
+      "Step 1: Source 1 (Photolysis): Splitting of water occurs on the INNER side of the thylakoid membrane, releasing H⁺ directly into the lumen.",
+      "Step 2: Source 2 (H-carrier PQ): As electrons move through PS II → PQ → Cytochrome b₆f, plastoquinone picks up H⁺ from stroma and releases it into the thylakoid lumen.",
+      "Step 3: Source 3 (NADP Reductase): Located on the stromal side, NADP reductase removes H⁺ from stroma to reduce NADP⁺ to NADPH + H⁺, lowering stromal H⁺.",
+      "Step 4: ATP Synthesis: The resulting electrochemical proton gradient breaks down as H⁺ diffuses back into stroma through the CF₀–CF₁ ATP synthase channel, causing conformational change in CF₁ to phosphorylate ADP → ATP."
+    ]
+  },
+  {
+    "id": "rep_11b_031",
+    "chapterName": "Photosynthesis in Higher Plants",
+    "questionText": "Describe the three stages of the Calvin Cycle (C₃ Pathway: Carboxylation, Reduction, Regeneration). How many ATP and NADPH molecules are needed to synthesize ONE molecule of Glucose (C₆H₁₂O₆)?",
+    "mathExpression": "6 CO₂ + 18 ATP + 12 NADPH → 1 Glucose + 18 ADP + 12 NADP⁺",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Carboxylation (RuBP + CO₂ via RuBisCO → 2×3-PGA), Reduction (2 ATP + 2 NADPH per CO₂), Regeneration of RuBP (1 ATP per CO₂); Total for 1 Glucose (6 turns) = 18 ATP + 12 NADPH.",
+    "explanationSteps": [
+      "Step 1: Carboxylation: CO₂ combines with 5C RuBP catalysed by RuBisCO to form two molecules of 3C 3-Phosphoglyceric acid (3-PGA).",
+      "Step 2: Reduction: 3-PGA is reduced to triose phosphate using 2 ATP and 2 NADPH per CO₂ fixed.",
+      "Step 3: Regeneration: RuBP is regenerated to continue the cycle using 1 ATP per CO₂.",
+      "Step 4: Energy Budget: Fixing 1 CO₂ takes 3 ATP + 2 NADPH ⇒ Making 1 Glucose (6 CO₂, 6 turns) requires 18 ATP and 12 NADPH."
+    ]
+  },
+  {
+    "id": "rep_11b_032",
+    "chapterName": "Photosynthesis in Higher Plants",
+    "questionText": "Explain the C₄ Pathway (Hatch and Slack Pathway) and Kranz Anatomy in maize/sugarcane. Why are C₄ plants more productive and free from Photorespiration compared to C₃ plants?",
+    "mathExpression": "Mesophyll (PEPcase → OAA, 4C) → Bundle Sheath (RuBisCO → Calvin Cycle)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "C₄ plants have wreath-like Kranz bundle sheath cells; mesophyll PEPcase fixes CO₂ into 4C OAA/malic acid and pumps concentrated CO₂ to bundle sheath RuBisCO, completely suppressing wasteful photorespiration.",
+    "explanationSteps": [
+      "Step 1: Kranz Anatomy: Large thick-walled bundle sheath cells arranged wreath-like around vascular bundles with abundant chloroplasts and no intercellular spaces.",
+      "Step 2: Mesophyll Fixation: Primary CO₂ acceptor PEP (3C) fixes CO₂ via PEPcase (lacks oxygenase activity) into 4C Oxaloacetic acid (OAA) → Malic acid.",
+      "Step 3: Bundle Sheath Decarboxylation: Malic acid moves to bundle sheath cells and releases concentrated CO₂ right next to RuBisCO for the Calvin cycle, sending 3C pyruvate back to mesophyll.",
+      "Step 4: Zero Photorespiration: High intracellular CO₂ concentration guarantees RuBisCO functions purely as carboxylase (never oxygenase), giving C₄ plants higher productivity and heat tolerance."
+    ]
+  },
+  {
+    "id": "rep_11b_033",
+    "chapterName": "Respiration in Plants",
+    "questionText": "Outline the 10 steps of Glycolysis (EMP Pathway). Where does it occur in the cell, and what are the net products formed from one molecule of Glucose?",
+    "mathExpression": "1 Glucose → 2 Pyruvic acid + 2 ATP (net) + 2 NADH + H⁺",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Occurs in cytoplasm (common to aerobic & anaerobic); consumes 2 ATP, generates 4 ATP + 2 NADH → Net gain per glucose = 2 Pyruvate + 2 ATP + 2 NADH.",
+    "explanationSteps": [
+      "Step 1: Site: Cytoplasm of all living cells (oxygen-independent; discovered by Embden, Meyerhof, Parnas).",
+      "Step 2: Preparatory Phase (uses 2 ATP): Glucose → Glucose-6-P → Fructose-6-P → Fructose-1,6-bisphosphate → splits into 2 Triose phosphates (PGAL + DHAP).",
+      "Step 3: Payoff Phase (yields 4 ATP + 2 NADH): 2 PGAL → 2 (1,3-BPGA) [makes 2 NADH] → 2 (3-PGA) [makes 2 ATP] → 2 (2-PGA) → 2 PEP → 2 Pyruvic acid [makes 2 ATP].",
+      "Step 4: Net Gain: 2 Pyruvic acid + 2 ATP (4 - 2) + 2 NADH + H⁺."
+    ]
+  },
+  {
+    "id": "rep_11b_034",
+    "chapterName": "Respiration in Plants",
+    "questionText": "Describe the Tricarboxylic Acid (TCA / Krebs) Cycle occurring in the mitochondrial matrix. Write its net summary equation for one molecule of Pyruvic acid and calculate total ATP yield per Glucose in aerobic respiration.",
+    "mathExpression": "1 Pyruvate → 3 CO₂ + 4 NADH + 1 FADH₂ + 1 ATP | Total Aerobic Yield = 38 ATP",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Acetyl-CoA (2C) + OAA (4C) → Citric acid (6C) → α-Ketoglutaric (5C) → Succinyl-CoA → Succinic → Malic → OAA; Net aerobic ATP yield per glucose = 38 ATP (NCERT balance sheet).",
+    "explanationSteps": [
+      "Step 1: Link Reaction: Pyruvate (3C) → Acetyl-CoA (2C) + CO₂ + NADH (pyruvate dehydrogenase).",
+      "Step 2: Krebs Cycle (per Acetyl-CoA): Condenses with 4C OAA → 6C Citric acid → Isocitrate → 5C α-Ketoglutarate (CO₂ + NADH) → 4C Succinyl-CoA (CO₂ + NADH) → Succinic acid (GTP/ATP) → Fumarate (FADH₂) → Malate → OAA (NADH).",
+      "Step 3: Per Glucose (2 turns): Glycolysis (2 ATP + 2 NADH) + Link (2 NADH) + Krebs (2 ATP + 6 NADH + 2 FADH₂) = 4 ATP + 10 NADH + 2 FADH₂.",
+      "Step 4: Via ETS (1 NADH = 3 ATP, 1 FADH₂ = 2 ATP): 4 + 30 + 4 = 38 ATP net yield per glucose (NCERT)."
+    ]
+  },
+  {
+    "id": "rep_11b_035",
+    "chapterName": "Respiration in Plants",
+    "questionText": "Define Respiratory Quotient (RQ). Write the RQ values for Carbohydrates, Fats (Tripalmitin), Proteins, and Anaerobic respiration. Why is the respiratory pathway called an 'Amphibolic Pathway'?",
+    "mathExpression": "RQ = Volume of CO₂ evolved / Volume of O₂ consumed",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Carbohydrates = 1.0, Fats ≈ 0.7, Proteins ≈ 0.9, Anaerobic = ∞; Called Amphibolic because it involves both catabolism (breakdown) and anabolism (intermediates like Acetyl-CoA/α-KG used to synthesize fatty acids/amino acids).",
+    "explanationSteps": [
+      "Step 1: RQ = Volume of CO₂ evolved / Volume of O₂ consumed.",
+      "Step 2: RQ Values: Carbohydrates (glucose) = 6/6 = 1.0; Fats (Tripalmitin) = 102/145 = 0.7; Proteins ≈ 0.9; Anaerobic respiration (no O₂ used) = ∞.",
+      "Step 3: Amphibolic Pathway: Respiration breaks down substrates (catabolism) AND its intermediates (Acetyl-CoA, α-ketoglutaric acid) are withdrawn to synthesize fatty acids and amino acids (anabolism)."
+    ]
+  },
+  {
+    "id": "rep_11b_036",
+    "chapterName": "Plant Growth and Development",
+    "questionText": "Write two major physiological functions and agricultural applications of each of the five Plant Growth Regulators (PGRs): Auxins, Gibberellins, Cytokinins, Ethylene, and Abscisic Acid (ABA).",
+    "mathExpression": "Promoters: Auxin, GA, Cytokinin | Inhibitor: ABA | Gaseous: Ethylene",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Auxin (apical dominance, 2,4-D weedicide, rooting); GA (bolting, malting, sugarcane stem elongation); Cytokinin (cell division, delays senescence); Ethylene (fruit ripening/ethephon); ABA ('stress hormone', closes stomata).",
+    "explanationSteps": [
+      "Step 1: Auxins (IAA, 2,4-D): Promote apical dominance, initiate rooting in stem cuttings, induce parthenocarpy in tomatoes, and act as dicot weedicide (2,4-D).",
+      "Step 2: Gibberellins (GA₃): Increase sugarcane stem length (boosting yield), induce bolting in rosette plants (cabbage/beet), speed malting in breweries.",
+      "Step 3: Cytokinins (Kinetin, Zeatin): Stimulate cell division, overcome apical dominance, and delay leaf senescence (Richmond-Lang effect).",
+      "Step 4: Ethylene (gaseous; Ethephon): Hastens fruit ripening (respiratory climactic) & promotes female flowers in cucumbers. ABA ('Stress Hormone'): Closes stomata during drought & enforces seed dormancy."
+    ]
+  },
+  {
+    "id": "rep_11b_037",
+    "chapterName": "Plant Growth and Development",
+    "questionText": "Define Differentiation, Dedifferentiation, Redifferentiation, and Plasticity in plants with one example each.",
+    "mathExpression": "Heterophylly (Plasticity): Cotton, Coriander, Larkspur, Buttercup",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Differentiation (meristem → specialised cells like tracheids), Dedifferentiation (mature cells regain division → interfascicular/cork cambium), Redifferentiation (form secondary xylem/cork), Plasticity (heterophylly in cotton/buttercup).",
+    "explanationSteps": [
+      "Step 1: Differentiation: Meristematic cells mature to perform specialised functions (e.g., loss of protoplasm to form lignified tracheary elements).",
+      "Step 2: Dedifferentiation: Differentiated permanent cells regain the capacity to divide under certain conditions (e.g., parenchyma forming interfascicular cambium and cork cambium).",
+      "Step 3: Redifferentiation: Dedifferentiated cells divide and mature again into specialised tissues (secondary xylem/phloem, cork). Plasticity: Ability to follow different pathways in response to environment/phase (e.g., heterophylly in buttercup, cotton, coriander)."
+    ]
+  },
+  {
+    "id": "rep_11b_038",
+    "chapterName": "Breathing and Exchange of Gases",
+    "questionText": "Explain the mechanism of Breathing (Inspiration and Expiration) in humans. Define Tidal Volume (TV), Vital Capacity (VC), and Residual Volume (RV) with their normal values.",
+    "mathExpression": "VC = IRV + TV + ERV (≈ 3500–4500 mL) | TV = 500 mL | RV = 1100–1200 mL",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Inspiration: diaphragm & external intercostals contract → thoracic volume rises → intra-pulmonary pressure drops below atm → air rushes in; Expiration is reverse; TV = 500 mL, RV = 1100–1200 mL.",
+    "explanationSteps": [
+      "Step 1: Inspiration (Active): Diaphragm contracts (flattens) and external intercostal muscles lift ribs/sternum → thoracic volume increases → intra-pulmonary pressure falls below atmospheric pressure → air flows in.",
+      "Step 2: Expiration (Passive): Diaphragm and intercostal muscles relax → thoracic volume decreases → intra-pulmonary pressure exceeds atmospheric pressure → air is expelled.",
+      "Step 3: Lung Volumes: Tidal Volume (TV) = ~500 mL (normal breath); Residual Volume (RV) = 1100–1200 mL (air remaining after forced expiration); Vital Capacity (VC = ERV + TV + IRV) = max air breathed in after forced expiration."
+    ]
+  },
+  {
+    "id": "rep_11b_039",
+    "chapterName": "Breathing and Exchange of Gases",
+    "questionText": "Explain how Oxygen (O₂) and Carbon Dioxide (CO₂) are transported in human blood. Describe the Oxygen Dissociation Curve and state four factors that shift it to the right (favouring O₂ dissociation in tissues).",
+    "mathExpression": "O₂: 97% Oxyhaemoglobin, 3% Plasma | CO₂: 70% HCO₃⁻, 20–25% Carbamino-Hb, 7% Plasma",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Sigmoid O₂-Hb curve shifts RIGHT (dissociation in tissues) under Low pO₂, High pCO₂, High H⁺ (low pH), and High Temperature; 70% CO₂ travels as bicarbonate (HCO₃⁻) via Carbonic Anhydrase.",
+    "explanationSteps": [
+      "Step 1: O₂ Transport: 97% carried by RBC haemoglobin as Oxyhaemoglobin (1 Hb binds 4 O₂), 3% dissolved in plasma.",
+      "Step 2: Oxygen Dissociation Curve: Sigmoid plot of % Hb saturation vs pO₂. In alveoli: High pO₂, low pCO₂, low H⁺, low T favour oxyhaemoglobin formation; in tissues: Low pO₂, high pCO₂, high H⁺, high T shift curve RIGHT, releasing O₂.",
+      "Step 3: CO₂ Transport: ~70% as Bicarbonate ions (HCO₃⁻, catalysed by Carbonic Anhydrase in RBCs: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻), 20–25% as Carbamino-haemoglobin, and ~7% dissolved in plasma."
+    ]
+  },
+  {
+    "id": "rep_11b_040",
+    "chapterName": "Body Fluids and Circulation",
+    "questionText": "Explain the Cardiac Cycle (Atrial Systole, Ventricular Systole, Joint Diastole) and the origin of the two heart sounds ('Lub' and 'Dub'). Define Stroke Volume and Cardiac Output.",
+    "mathExpression": "Cardiac Output = Stroke Volume (70 mL) × Heart Rate (72/min) ≈ 5040 mL (~5 L/min)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1 cardiac cycle = 0.8 s (Atrial systole 0.1 s, Ventricular systole 0.3 s, Joint diastole 0.4 s); 'Lub' = closure of tricuspid/bicuspid valves; 'Dub' = closure of semilunar valves; Cardiac Output ≈ 5 L/min.",
+    "explanationSteps": [
+      "Step 1: Joint Diastole (0.4 s): All 4 chambers relaxed; AV valves open allowing passive blood filling (~70%).",
+      "Step 2: Atrial Systole (0.1 s): SA node fires, atria contract pushing remaining ~30% blood into ventricles.",
+      "Step 3: Ventricular Systole (0.3 s): Ventricles contract; closure of AV (tricuspid & bicuspid) valves produces 1st heart sound 'LUB'; blood pumps into aorta & pulmonary artery. When ventricles relax, closure of semilunar valves produces 2nd sound 'DUB'.",
+      "Step 4: Stroke Volume = 70 mL per beat; Cardiac Output = 70 × 72 ≈ 5,040 mL (~5 litres/min)."
+    ]
+  },
+  {
+    "id": "rep_11b_041",
+    "chapterName": "Body Fluids and Circulation",
+    "questionText": "Draw and explain a standard Electrocardiogram (ECG), clearly stating what the P-wave, QRS complex, and T-wave represent. Why is the SA node called the 'Pacemaker of the heart'?",
+    "mathExpression": "P (Atrial depol.) → QRS (Ventricular depol.) → T (Ventricular repol.)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "P-wave = atrial depolarisation (contraction); QRS complex = ventricular depolarisation; T-wave = ventricular repolarisation; SA node initiates highest intrinsic action potentials (70–75/min).",
+    "explanationSteps": [
+      "Step 1: P-wave: Represents electrical excitation (depolarisation) of the atria, leading to atrial contraction.",
+      "Step 2: QRS Complex: Represents depolarisation of the ventricles, initiating ventricular contraction (counting QRS complexes gives heart rate).",
+      "Step 3: T-wave: Represents return of ventricles from excited to normal state (repolarisation); end of T-wave marks end of systole.",
+      "Step 4: SA Node (Pacemaker): Generates the maximum number of rhythmic action potentials (70–75/min) automatically, setting the pace for the entire myogenic heart."
+    ]
+  },
+  {
+    "id": "rep_11b_042",
+    "chapterName": "Body Fluids and Circulation",
+    "questionText": "Explain the mechanism of Blood Coagulation (Clotting cascade) and the role of Ca²⁺ ions and Thrombokinase. Briefly explain Erythroblastosis Foetalis (Rh incompatibility).",
+    "mathExpression": "Prothrombin —(Thrombokinase, Ca²⁺)→ Thrombin | Fibrinogen —(Thrombin)→ Fibrin mesh",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Thrombokinase + Ca²⁺ converts Prothrombin → Thrombin, which converts soluble Fibrinogen → insoluble Fibrin threads trapping blood cells; Rh⁻ mother carrying 2nd Rh⁺ baby faces maternal anti-Rh IgG attack (prevented by anti-Rh antibodies after 1st delivery).",
+    "explanationSteps": [
+      "Step 1: Blood Clotting: Injury activates platelets/tissues to release cascade factors forming enzyme complex Thrombokinase.",
+      "Step 2: Thrombokinase (with Ca²⁺) converts inactive Prothrombin → active Thrombin; Thrombin converts soluble Fibrinogen → insoluble Fibrin network trapping dead/damaged cells to form a clot.",
+      "Step 3: Erythroblastosis Foetalis: When an Rh⁻ mother carries a 2nd Rh⁺ foetus after sensitisation during 1st delivery, maternal Rh-antibodies cross the placenta destroying foetal RBCs (causing severe anaemia/jaundice); prevented by administering anti-Rh antibodies immediately after 1st birth."
+    ]
+  },
+  {
+    "id": "rep_11b_043",
+    "chapterName": "Excretory Products and their Elimination",
+    "questionText": "Explain the three steps of Urine Formation in a nephron (Ultrafiltration, Selective Reabsorption, and Tubular Secretion) and describe the Counter-Current Mechanism of concentrating urine.",
+    "mathExpression": "GFR = 125 mL/min (180 L/day) → Urine = ~1.5 L/day (99% reabsorbed)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Glomerular filtration (180 L/day) + Reabsorption (PCT/Henle/DCT) + Secretion (H⁺, K⁺, NH₃); Counter-current between Henle's loop and vasa recta maintains 300→1200 mOsmol/L medullary gradient to concentrate urine 4×.",
+    "explanationSteps": [
+      "Step 1: Glomerular Ultrafiltration: Blood filters across 3 layers (endothelium, basement membrane, podocyte slit pores) producing ~125 mL/min (180 L/day) protein-free filtrate.",
+      "Step 2: Selective Reabsorption & Secretion: Nearly 99% filtrate is reabsorbed (PCT reabsorbs 100% glucose/amino acids + 70–80% water/electrolytes); tubular cells actively secrete H⁺, K⁺, and NH₃ to maintain pH/ionic balance.",
+      "Step 3: Counter-Current Mechanism: Opposite flow in the two limbs of Henle's loop and surrounding Vasa Recta transports NaCl (ascending limb) and urea (collecting duct) into medullary interstitium, building an osmolarity gradient from 300 mOsmol/L (cortex) to 1200 mOsmol/L (inner medulla) so collecting duct reabsorbs water producing 4× concentrated urine."
+    ]
+  },
+  {
+    "id": "rep_11b_044",
+    "chapterName": "Excretory Products and their Elimination",
+    "questionText": "Explain how kidney function is regulated by (i) ADH (Vasopressin), (ii) Renin-Angiotensin-Aldosterone System (JGA / RAAS), and (iii) ANF (Atrial Natriuretic Factor).",
+    "mathExpression": "RAAS raises BP & GFR | ANF lowers BP (check on RAAS)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "ADH boosts water reabsorption in DCT/CD; Low GFR triggers JGA Renin → Angiotensin II (vasoconstrictor) → Aldosterone (Na⁺/water retention); High BP triggers cardiac ANF causing vasodilation.",
+    "explanationSteps": [
+      "Step 1: ADH (Hypothalamus/Neurohypophysis): Released upon fluid loss; increases water reabsorption in DCT and collecting duct, preventing diuresis.",
+      "Step 2: JGA / RAAS: Fall in GFR/BP activates JG cells to release Renin, converting Angiotensinogen → Angiotensin I → Angiotensin II (potent vasoconstrictor that raises BP and stimulates adrenal cortex to release Aldosterone for Na⁺ & water reabsorption).",
+      "Step 3: ANF (Heart Atria): Released when blood flow/BP increases; causes vasodilation and lowers BP, acting as a natural check on RAAS."
+    ]
+  },
+  {
+    "id": "rep_11b_045",
+    "chapterName": "Locomotion and Movement",
+    "questionText": "Explain the Sliding Filament Theory of muscle contraction, detailing the roles of Ca²⁺ ions, Troponin, Tropomyosin, Actin, Myosin cross-bridges, and ATP.",
+    "mathExpression": "Neural Signal → ACh → Sarcoplasmic Reticulum releases Ca²⁺ → Cross-bridge sliding",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Thin actin filaments slide over thick myosin filaments shortening the sarcomere (A-band stays constant, I-band & H-zone shorten) driven by Ca²⁺ binding troponin and ATP hydrolysis.",
+    "explanationSteps": [
+      "Step 1: Signal & Ca²⁺ Release: Motor neuron releases acetylcholine at neuromuscular junction, generating an action potential that prompts sarcoplasmic reticulum to release Ca²⁺ into sarcoplasm.",
+      "Step 2: Unmasking Active Sites: Ca²⁺ binds to subunit of Troponin on actin filaments, shifting Tropomyosin and exposing myosin-binding sites on actin.",
+      "Step 3: Cross-Bridge Formation & Sliding: Energised myosin head (via ATP → ADP + Pi) binds actin forming a cross-bridge, pulling thin actin filaments inward toward the M-line (Z-lines come closer, I-band & H-zone shorten, A-band length stays UNCHANGED).",
+      "Step 4: Relaxation: New ATP binds myosin breaking the cross-bridge; when stimulation stops, Ca²⁺ pumps back into SR, masking actin sites again."
+    ]
+  },
+  {
+    "id": "rep_11b_046",
+    "chapterName": "Locomotion and Movement",
+    "questionText": "Classify the three types of Joints in the human skeletal system (Fibrous, Cartilaginous, Synovial) with examples. Name four types of Synovial joints with one location each.",
+    "mathExpression": "Ball & Socket | Hinge | Pivot | Gliding | Saddle",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Fibrous (immovable — skull sutures), Cartilaginous (limited movement — vertebrae), Synovial (free movement: Ball & socket = shoulder/hip, Hinge = knee/elbow, Pivot = atlas-axis, Saddle = thumb carpal-metacarpal).",
+    "explanationSteps": [
+      "Step 1: Fibrous Joints: Allow NO movement (flat skull bones fused via sutures). Cartilaginous Joints: Allow limited movement (adjacent vertebrae in vertebral column).",
+      "Step 2: Synovial Joints: Possess fluid-filled synovial cavity allowing wide mobility.",
+      "Step 3: Synovial Subtypes: Ball & Socket (humerus–pectoral girdle), Hinge (knee/elbow), Pivot (atlas–axis), Gliding (carpals), Saddle (carpal & metacarpal of thumb)."
+    ]
+  },
+  {
+    "id": "rep_11b_047",
+    "chapterName": "Neural Control and Coordination",
+    "questionText": "Explain the generation and conduction of a Nerve Impulse along an axon (Polarised resting state, Depolarisation / Action Potential, and Repolarisation).",
+    "mathExpression": "Resting: -70 mV (Na⁺/K⁺ pump: 3 Na⁺ out, 2 K⁺ in) → Depol: Na⁺ influx → Repol: K⁺ efflux",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Resting membrane is polarised (+ outside, - inside via 3Na⁺/2K⁺ pump); stimulus opens Na⁺ channels (depolarisation → action potential); then K⁺ efflux restores resting potential (repolarisation).",
+    "explanationSteps": [
+      "Step 1: Polarised (Resting) State: Axonal membrane is more permeable to K⁺ and nearly impermeable to Na⁺; active Na⁺-K⁺ pump transports 3 Na⁺ out for 2 K⁺ in, making outer surface positive (+) and inner axoplasm negative (-).",
+      "Step 2: Depolarisation (Action Potential): Upon threshold stimulus, voltage-gated Na⁺ channels open rapidly causing rapid Na⁺ influx—reversing polarity (- outside, + inside) to generate a nerve impulse.",
+      "Step 3: Propagation: Local currents flow to adjacent resting segments, triggering sequential depolarisation along the axon.",
+      "Step 4: Repolarisation: Na⁺ influx stops quickly and K⁺ diffuses rapidly outward, restoring original resting polarity."
+    ]
+  },
+  {
+    "id": "rep_11b_048",
+    "chapterName": "Neural Control and Coordination",
+    "questionText": "Differentiate between Electrical Synapse and Chemical Synapse. Explain how an impulse transmits across a Chemical Synapse.",
+    "mathExpression": "Pre-synaptic vesicles → Neurotransmitter (ACh) → Synaptic cleft → Post-synaptic receptors",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Electrical synapse has negligible cleft and ultra-fast direct current flow (rare); Chemical synapse has a fluid-filled synaptic cleft requiring neurotransmitters (slower, unidirectional, most common).",
+    "explanationSteps": [
+      "Step 1: Electrical vs Chemical Synapse: Electrical synapses have membranes in near-direct contact with fast direct ion current flow (rare in humans); Chemical synapses have a distinct fluid-filled synaptic cleft bridged by chemical neurotransmitters.",
+      "Step 2: Chemical Transmission: Arrival of action potential at axon terminal causes synaptic vesicles to fuse with pre-synaptic membrane and release neurotransmitters (e.g., acetylcholine) into the synaptic cleft.",
+      "Step 3: Neurotransmitters bind specific receptors on post-synaptic membrane, opening ion channels to generate a new excitatory or inhibitory potential."
+    ]
+  },
+  {
+    "id": "rep_11b_049",
+    "chapterName": "Chemical Coordination and Integration",
+    "questionText": "Explain the mechanism of hormone action for (i) Protein/Peptide hormones (membrane-bound receptors & second messengers like cAMP) vs (ii) Steroid hormones (intracellular receptors).",
+    "mathExpression": "Peptide (FSH) → Membrane receptor → Second messenger (cAMP/IP₃/Ca²⁺) | Steroid (Estrogen) → Nuclear DNA",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Water-soluble peptide hormones bind cell-surface receptors and generate second messengers (cAMP, IP₃, Ca²⁺); lipid-soluble steroid/iodothyronine hormones cross membranes to regulate gene expression directly.",
+    "explanationSteps": [
+      "Step 1: Protein/Peptide Hormones (e.g., FSH, Insulin, Epinephrine): Cannot cross lipid membrane; bind membrane-bound receptors forming hormone-receptor complex.",
+      "Step 2: This triggers intracellular Second Messengers (cAMP, IP₃, or Ca²⁺) which cascade biochemical responses altering cellular metabolism.",
+      "Step 3: Steroid & Thyroid Hormones (e.g., Estrogen, Testosterone, Cortisol, Thyroxine): Diffuse directly across cell membrane, bind intracellular/nuclear receptors, and interact directly with genomic DNA to regulate mRNA and protein synthesis."
+    ]
+  },
+  {
+    "id": "rep_11b_050",
+    "chapterName": "Chemical Coordination and Integration",
+    "questionText": "Name the source gland and state one key function & deficiency/excess disorder of: (i) Growth Hormone (GH), (ii) Thyroxine (T₄), (iii) Insulin, and (iv) Adrenaline (Epinephrine).",
+    "mathExpression": "Hypo-Insulin → Diabetes mellitus | Hypo-ADH → Diabetes insipidus",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "GH (Anterior pituitary: Gigantism/Dwarfism/Acromegaly); Thyroxine (Thyroid: BMR, Goitre/Cretinism); Insulin (Pancreas β-cells: lowers blood glucose, Diabetes mellitus); Adrenaline (Adrenal medulla: Fight-or-Flight).",
+    "explanationSteps": [
+      "Step 1: Growth Hormone (Anterior Pituitary): Stimulates body growth; deficiency in childhood → Pituitary dwarfism, excess → Gigantism (children) / Acromegaly (adults).",
+      "Step 2: Thyroxine (Thyroid gland): Regulates Basal Metabolic Rate (BMR) & RBC formation; iodine deficiency → Simple Goitre / Cretinism; excess → Exophthalmic Goitre (Graves' disease).",
+      "Step 3: Insulin (Islets of Langerhans β-cells, Pancreas): Lowers blood glucose (glycogenesis); deficiency → Diabetes mellitus (hyperglycaemia + glycosuria).",
+      "Step 4: Adrenaline/Noradrenaline (Adrenal Medulla): Emergency 'Fight or Flight' hormones increasing alertness, heart rate, pupil dilation, and glycogen breakdown."
+    ]
+  }
+]

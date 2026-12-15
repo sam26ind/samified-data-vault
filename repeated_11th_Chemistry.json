@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "rep_11c_001",
+    "chapterName": "Some Basic Concepts of Chemistry",
+    "questionText": "A compound contains 4.07% hydrogen, 24.27% carbon, and 71.65% chlorine. Its molar mass is 98.96 g/mol. Determine its empirical and molecular formulae.",
+    "mathExpression": "Molecular Formula = n × (Empirical Formula)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Empirical Formula = CH₂Cl; Molecular Formula = C₂H₄Cl₂.",
+    "explanationSteps": [
+      "Step 1: Divide % by atomic mass to get moles: C = 24.27/12.01 = 2.021; H = 4.07/1.008 = 4.038; Cl = 71.65/35.45 = 2.021.",
+      "Step 2: Divide by smallest mole value (2.021): C : H : Cl = 1 : 2 : 1 ⇒ Empirical Formula = CH₂Cl.",
+      "Step 3: Empirical formula mass = 12.01 + 2(1.008) + 35.45 = 49.48 g/mol.",
+      "Step 4: n = Molar Mass / EF Mass = 98.96 / 49.48 = 2 ⇒ Molecular Formula = (CH₂Cl)₂ = C₂H₄Cl₂."
+    ]
+  },
+  {
+    "id": "rep_11c_002",
+    "chapterName": "Some Basic Concepts of Chemistry",
+    "questionText": "Define Limiting Reagent. 50.0 kg of N₂(g) and 10.0 kg of H₂(g) are mixed to produce NH₃(g) [N₂ + 3H₂ → 2NH₃]. Identify the limiting reagent and calculate the mass of NH₃ formed.",
+    "mathExpression": "N₂(g) + 3H₂(g) → 2NH₃(g)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Limiting reagent = H₂ (dihydrogen); Mass of NH₃ formed = 56.1 kg (or 56.67 kg using M_H₂ = 2).",
+    "explanationSteps": [
+      "Step 1: Limiting reagent is the reactant completely consumed first in a reaction, limiting the amount of product formed.",
+      "Step 2: Moles of N₂ = 50,000 / 28 = 1,785.7 mol; Moles of H₂ = 10,000 / 2.016 = 4,960.3 mol (or 5,000 mol using 2).",
+      "Step 3: 1,785.7 mol N₂ requires 3 × 1,785.7 = 5,357 mol H₂, but only ~4,960 mol H₂ is available ⇒ H₂ is the Limiting Reagent.",
+      "Step 4: 3 mol H₂ produces 2 mol NH₃ ⇒ moles of NH₃ = (2/3) × 4,960.3 = 3,306.9 mol ⇒ Mass = 3,306.9 × 17 g ≈ 56.2 kg (56.1 kg NCERT)."
+    ]
+  },
+  {
+    "id": "rep_11c_003",
+    "chapterName": "Some Basic Concepts of Chemistry",
+    "questionText": "Differentiate between Molarity (M) and Molality (m). Why is Molality preferred over Molarity in expressing concentration across varying temperatures?",
+    "mathExpression": "M = n / V(L) | m = n / W_solvent(kg)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Molarity = moles solute per litre solution (temperature-dependent); Molality = moles solute per kg solvent (temperature-independent because mass does not change with T).",
+    "explanationSteps": [
+      "Step 1: Molarity (M) = Moles of solute / Volume of solution in litres (mol L⁻¹).",
+      "Step 2: Molality (m) = Moles of solute / Mass of solvent in kilograms (mol kg⁻¹).",
+      "Step 3: Volume expands/contracts with temperature, altering Molarity; mass is completely independent of temperature, making Molality invariant and preferred."
+    ]
+  },
+  {
+    "id": "rep_11c_004",
+    "chapterName": "Some Basic Concepts of Chemistry",
+    "questionText": "State the Law of Multiple Proportions and Avogadro's Law with one example each. Calculate the molarity of a solution prepared by dissolving 4 g of NaOH in 250 mL of water.",
+    "mathExpression": "M = (w × 1000) / (M_solute × V_mL)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Molarity = 0.4 M (NaOH M = 40 g/mol).",
+    "explanationSteps": [
+      "Step 1: Law of Multiple Proportions (Dalton): When two elements form >1 compound, masses of one combining with fixed mass of the other bear a simple whole-number ratio (e.g., O in H₂O vs H₂O₂ is 16:32 = 1:2).",
+      "Step 2: Avogadro's Law: Equal volumes of all gases under the same T and P contain equal numbers of molecules.",
+      "Step 3: Molarity of NaOH (M = 40): n = 4 / 40 = 0.1 mol; V = 250 mL = 0.25 L ⇒ M = 0.1 / 0.25 = 0.4 M."
+    ]
+  },
+  {
+    "id": "rep_11c_005",
+    "chapterName": "Some Basic Concepts of Chemistry",
+    "questionText": "Calculate the number of atoms in each of the following: (i) 52 moles of Ar, (ii) 52 u of He, and (iii) 52 g of He.",
+    "mathExpression": "N_A = 6.022 × 10²³",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) 3.13 × 10²⁵ atoms, (ii) 13 atoms, (iii) 7.83 × 10²⁴ atoms.",
+    "explanationSteps": [
+      "Step 1: (i) 52 moles of Ar = 52 × 6.022 × 10²³ = 3.131 × 10²⁵ atoms.",
+      "Step 2: (ii) Atomic mass of 1 He atom = 4 u ⇒ 52 u of He = 52 / 4 = 13 atoms.",
+      "Step 3: (iii) Molar mass of He = 4 g/mol ⇒ moles = 52 / 4 = 13 mol ⇒ 13 × 6.022 × 10²³ = 7.829 × 10²⁴ atoms."
+    ]
+  },
+  {
+    "id": "rep_11c_006",
+    "chapterName": "Structure of Atom",
+    "questionText": "Explain the four Quantum Numbers (n, l, m_l, m_s) and their physical significance. Why is the 2d orbital not possible?",
+    "mathExpression": "l = 0 to (n-1) | m_l = -l to +l | m_s = +½, -½",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "n (shell/size/energy), l (subshell/shape), m_l (orbital orientation), m_s (electron spin); for n = 2, max l = 1 (s and p only), whereas d needs l = 2, so 2d cannot exist.",
+    "explanationSteps": [
+      "Step 1: Principal Quantum Number (n = 1, 2, 3...): Determines main energy shell, size, and energy of orbital.",
+      "Step 2: Azimuthal Quantum Number (l = 0 to n - 1): Determines subshell (s=0, p=1, d=2, f=3), 3D shape, and orbital angular momentum √[l(l+1)](h/2π).",
+      "Step 3: Magnetic (m_l = -l to +l) gives spatial orientation of orbitals (2l+1 values); Spin (m_s = ±½) gives intrinsic electron spin.",
+      "Step 4: Why 2d doesn't exist: For n = 2, permitted values of l are only 0 (2s) and 1 (2p); l = 2 (d-subshell) requires n ≥ 3."
+    ]
+  },
+  {
+    "id": "rep_11c_007",
+    "chapterName": "Structure of Atom",
+    "questionText": "State (i) Aufbau Principle (with (n + l) rule), (ii) Pauli's Exclusion Principle, and (iii) Hund's Rule of Maximum Multiplicity. Write the anomalous electronic configurations of Cr (Z = 24) and Cu (Z = 29) with reason.",
+    "mathExpression": "Cr(24): [Ar] 3d⁵ 4s¹ | Cu(29): [Ar] 3d¹⁰ 4s¹",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cr: [Ar]3d⁵4s¹, Cu: [Ar]3d¹⁰4s¹ due to extra stability of exactly half-filled (d⁵) and fully-filled (d¹⁰) subshells (symmetrical distribution + high exchange energy).",
+    "explanationSteps": [
+      "Step 1: Aufbau Principle: Orbitals fill in increasing order of energy governed by the (n + l) rule (lower n + l fills first; if equal, lower n fills first).",
+      "Step 2: Pauli's Exclusion Principle: No two electrons in an atom can have the exact same set of all four quantum numbers (an orbital holds max 2 electrons with opposite spins).",
+      "Step 3: Hund's Rule: Pairing of electrons in degenerate orbitals (p, d, f) does not occur until every orbital of that subshell is singly occupied with parallel spins.",
+      "Step 4: Cr ([Ar]3d⁵4s¹) and Cu ([Ar]3d¹⁰4s¹) gain extra stability from symmetrical electron distribution and maximum exchange energy of half-filled d⁵ and fully-filled d¹⁰ subshells."
+    ]
+  },
+  {
+    "id": "rep_11c_008",
+    "chapterName": "Structure of Atom",
+    "questionText": "State Heisenberg's Uncertainty Principle and write its mathematical form. Explain why it has no significance in the macroscopic world, and calculate the uncertainty in velocity of an electron if uncertainty in its position is 10⁻¹⁰ m (1 Å).",
+    "mathExpression": "Δx · Δp ≥ h / (4π) ⇒ Δv ≥ h / (4πmΔx)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Δx·Δp ≥ h/(4π); negligible for heavy macroscopic objects because m is huge; for electron with Δx = 10⁻¹⁰ m, Δv ≈ 5.79 × 10⁵ m/s.",
+    "explanationSteps": [
+      "Step 1: Statement: It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a microscopic particle: Δx · (mΔv) ≥ h/(4π).",
+      "Step 2: Macroscopic world: Since h ≈ 6.626 × 10⁻³⁴ J·s is tiny and macroscopic mass m is large, h/(4πm) is infinitesimally small (~10⁻³⁴), making uncertainty undetectable.",
+      "Step 3: Numerical for electron (m = 9.11 × 10⁻³¹ kg, Δx = 10⁻¹⁰ m): Δv = (6.626 × 10⁻³⁴) / (4 × 3.1416 × 9.11 × 10⁻³¹ × 10⁻¹⁰) ≈ 5.79 × 10⁵ m/s."
+    ]
+  },
+  {
+    "id": "rep_11c_009",
+    "chapterName": "Structure of Atom",
+    "questionText": "State the de Broglie equation for dual behaviour of matter. Calculate the wavelength of a ball of mass 0.1 kg moving with a velocity of 10 m/s, and state why its wave nature is not observed.",
+    "mathExpression": "λ = h / (mv)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "λ = 6.626 × 10⁻³⁴ m (far too small to be measured/observed).",
+    "explanationSteps": [
+      "Step 1: de Broglie equation: λ = h / p = h / (mv).",
+      "Step 2: Substitute m = 0.1 kg, v = 10 m/s, h = 6.626 × 10⁻³⁴ J·s: λ = (6.626 × 10⁻³⁴) / (0.1 × 10) = 6.626 × 10⁻³⁴ m.",
+      "Step 3: This wavelength is trillions of times smaller than an atomic nucleus, so wave behaviour is completely unobservable for macroscopic bodies."
+    ]
+  },
+  {
+    "id": "rep_11c_010",
+    "chapterName": "Structure of Atom",
+    "questionText": "What are the limitations of Bohr's Model of the Hydrogen Atom? Calculate the wavenumber and wavelength of the photon emitted when an electron jumps from n = 4 to n = 2 in hydrogen (R = 109,677 cm⁻¹).",
+    "mathExpression": "ν̄ = 1/λ = R(1/n₁² - 1/n₂²)",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Fails for multi-electron atoms, Zeeman/Stark effects, fine spectrum & Heisenberg principle; ν̄ = 20,564 cm⁻¹, λ = 486.3 nm (Blue-green visible line).",
+    "explanationSteps": [
+      "Step 1: Limitations: Fails to explain spectra of multi-electron atoms, doublet fine structure, splitting of lines in magnetic (Zeeman) and electric (Stark) fields, chemical bond geometry, and violates Heisenberg's Uncertainty Principle.",
+      "Step 2: Wavenumber ν̄ = 109,677 × (1/2² - 1/4²) = 109,677 × (3/16) = 20,564.4 cm⁻¹.",
+      "Step 3: Wavelength λ = 1 / ν̄ = 4.863 × 10⁻⁵ cm = 486.3 nm (Balmer series, visible region)."
+    ]
+  },
+  {
+    "id": "rep_11c_011",
+    "chapterName": "Structure of Atom",
+    "questionText": "Differentiate between an Orbit and an Orbital. Calculate the number of radial nodes and angular nodes in (i) 3p orbital and (ii) 4d orbital.",
+    "mathExpression": "Radial nodes = n - l - 1 | Angular nodes = l | Total = n - 1",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Orbit = 2D fixed circular path (Bohr); Orbital = 3D max-probability region (quantum); 3p: 1 radial, 1 angular; 4d: 1 radial, 2 angular.",
+    "explanationSteps": [
+      "Step 1: Orbit vs Orbital: An orbit is a flat 2D circular path (max 2n² e⁻, violates uncertainty principle); an orbital is a 3D space around nucleus where probability of finding an electron is >90% (max 2 e⁻).",
+      "Step 2: For 3p (n = 3, l = 1): Radial nodes = 3 - 1 - 1 = 1; Angular nodes = l = 1; Total = 2.",
+      "Step 3: For 4d (n = 4, l = 2): Radial nodes = 4 - 2 - 1 = 1; Angular nodes = l = 2; Total = 3."
+    ]
+  },
+  {
+    "id": "rep_11c_012",
+    "chapterName": "Classification of Elements and Periodicity in Properties",
+    "questionText": "Explain why: (i) First ionisation enthalpy of Nitrogen is higher than that of Oxygen, (ii) First ionisation enthalpy of Beryllium is higher than Boron, and (iii) Electron gain enthalpy of Chlorine is more negative than Fluorine.",
+    "mathExpression": "IE₁: N > O & Be > B | Δ_eg H: Cl (-349) more negative than F (-328 kJ/mol)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "N has stable half-filled 2p³; Be removes from penetrating 2s² vs 2p¹ in B; F's tiny compact 2p subshell causes strong inter-electronic repulsion reducing its electron gain enthalpy vs Cl's 3p.",
+    "explanationSteps": [
+      "Step 1: N > O: Nitrogen (1s²2s²2p³) has an extra-stable exactly half-filled 2p³ subshell, whereas Oxygen (2p⁴) easily loses one paired electron to attain stable 2p³.",
+      "Step 2: Be > B: In Be (1s²2s²), the electron is removed from more penetrating, tightly held full 2s orbital, whereas in B (2s²2p¹), the outer 2p electron is better shielded by 2s².",
+      "Step 3: Cl > F (Electron Gain Enthalpy): In Fluorine, the incoming electron enters the very small, compact 2p subshell experiencing strong inter-electronic repulsion compared to Chlorine's larger 3p subshell."
+    ]
+  },
+  {
+    "id": "rep_11c_013",
+    "chapterName": "Classification of Elements and Periodicity in Properties",
+    "questionText": "What are Isoelectronic species? Arrange the isoelectronic ions N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺, and Al³⁺ in increasing order of their ionic radii with reason.",
+    "mathExpression": "Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Species with identical electron count (all have 10 e⁻); Increasing radii: Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻.",
+    "explanationSteps": [
+      "Step 1: Isoelectronic species are atoms or ions containing the exact same number of electrons (all six ions here have 10 electrons).",
+      "Step 2: As nuclear charge (Z) increases from N (7) to Al (13) for the same 10 electrons, the nucleus pulls the electron cloud progressively tighter, shrinking ionic radius.",
+      "Step 3: Increasing order of ionic radii: Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻."
+    ]
+  },
+  {
+    "id": "rep_11c_014",
+    "chapterName": "Classification of Elements and Periodicity in Properties",
+    "questionText": "Why is a cation always smaller than its parent atom while an anion is always larger than its parent atom? Explain Diagonal Relationship with one example.",
+    "mathExpression": "r(cation) < r(atom) < r(anion) | Li ↔ Mg, Be ↔ Al",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cation has higher Z_eff (fewer e⁻ / lost outer shell); Anion has lower Z_eff & more e⁻-e⁻ repulsion; Diagonal relationship occurs between 2nd & 3rd period elements due to similar charge/radius ratio (Li-Mg, Be-Al).",
+    "explanationSteps": [
+      "Step 1: Cation < Parent Atom: Loss of electron(s) increases effective nuclear charge per electron (and often removes the outermost shell), pulling remaining electrons closer.",
+      "Step 2: Anion > Parent Atom: Addition of electron(s) increases inter-electronic repulsion and lowers effective nuclear charge per electron, expanding the electron cloud.",
+      "Step 3: Diagonal Relationship: First elements of Period 2 resemble diagonally adjacent Period 3 elements (Li–Mg, Be–Al, B–Si) because of comparable atomic size and polarising power (charge/radius ratio)."
+    ]
+  },
+  {
+    "id": "rep_11c_015",
+    "chapterName": "Classification of Elements and Periodicity in Properties",
+    "questionText": "Explain the trends of Atomic Radius, Ionisation Enthalpy, and Electronegativity (i) across a period (left to right) and (ii) down a group in the Modern Periodic Table.",
+    "mathExpression": "Across Period: Size ↓, IE ↑, EN ↑ | Down Group: Size ↑, IE ↓, EN ↓",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Across a period: atomic radius decreases while IE and EN increase (higher Z_eff, same shell); Down a group: radius increases while IE and EN decrease (new shells & shielding).",
+    "explanationSteps": [
+      "Step 1: Across a Period (Left → Right): Electrons enter the same valence shell while nuclear charge rises, so Z_eff increases → Atomic radius DECREASES, while Ionisation Enthalpy and Electronegativity INCREASE.",
+      "Step 2: Down a Group (Top → Bottom): New principal shells are added and inner-shell shielding outweighs nuclear charge → Atomic radius INCREASES, while Ionisation Enthalpy and Electronegativity DECREASE.",
+      "Step 3: Note: Modern Periodic Law states that properties of elements are periodic functions of their Atomic Numbers (Moseley)."
+    ]
+  },
+  {
+    "id": "rep_11c_016",
+    "chapterName": "Classification of Elements and Periodicity in Properties",
+    "questionText": "Write the IUPAC official systematic name and symbol for elements with atomic numbers Z = 104, 114, and 118. Predict the period, block, and group of the element with Z = 117.",
+    "mathExpression": "1=un, 0=nil, 4=quad, 8=oct",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "104: Unnilquadium (Unq); 114: Ununquadium (Uuq); 118: Ununoctium (Uuo); Z = 117 belongs to Period 7, p-block, Group 17 (Halogens).",
+    "explanationSteps": [
+      "Step 1: IUPAC roots: 0 = nil, 1 = un, 4 = quad, 8 = oct, ending in '-ium'.",
+      "Step 2: Z = 104 → Unnilquadium (Unq); Z = 114 → Ununquadium (Uuq); Z = 118 → Ununoctium (Uuo).",
+      "Step 3: Z = 117 has configuration [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵ → Period 7, p-block, Group 17 (Tennessine)."
+    ]
+  },
+  {
+    "id": "rep_11c_017",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Using Molecular Orbital Theory (MOT), write the MO electronic configurations, bond orders, and magnetic nature of O₂, O₂⁺, O₂⁻, and O₂²⁻, and arrange them in increasing order of bond stability.",
+    "mathExpression": "Bond Order = ½(N_b - N_a) | Stability: O₂²⁻ (1) < O₂⁻ (1.5) < O₂ (2) < O₂⁺ (2.5)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Bond orders: O₂²⁻ (1.0, diamagnetic) < O₂⁻ (1.5, para) < O₂ (2.0, para, 2 unpaired e⁻) < O₂⁺ (2.5, para); Stability increases with bond order.",
+    "explanationSteps": [
+      "Step 1: O₂ (16 e⁻): (σ1s)²(σ*1s)²(σ2s)²(σ*2s)²(σ2p_z)²(π2p_x² = π2p_y²)(π*2p_x¹ = π*2p_y¹) → BO = ½(10 - 6) = 2.0 (Paramagnetic, 2 unpaired e⁻).",
+      "Step 2: O₂⁺ (15 e⁻, removes 1 e⁻ from π*): BO = ½(10 - 5) = 2.5 (Paramagnetic, 1 unpaired e⁻).",
+      "Step 3: O₂⁻ (17 e⁻, adds 1 e⁻ to π*): BO = ½(10 - 7) = 1.5 (Paramagnetic, 1 unpaired e⁻); O₂²⁻ (18 e⁻): BO = ½(10 - 8) = 1.0 (Diamagnetic).",
+      "Step 4: Increasing bond stability (= increasing BO): O₂²⁻ < O₂⁻ < O₂ < O₂⁺."
+    ]
+  },
+  {
+    "id": "rep_11c_018",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Using VSEPR Theory, predict the hybridisation, shape, and bond angle of: (i) NH₃, (ii) H₂O, (iii) SF₄, (iv) ClF₃, and (v) XeF₄. Explain why the bond angle of H₂O (104.5°) is smaller than NH₃ (107°).",
+    "mathExpression": "Repulsion Order: lp–lp > lp–bp > bp–bp",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "NH₃ (sp³, trigonal pyramidal, 107°), H₂O (sp³, bent/V-shape, 104.5°), SF₄ (sp³d, see-saw), ClF₃ (sp³d, T-shaped), XeF₄ (sp³d², square planar).",
+    "explanationSteps": [
+      "Step 1: VSEPR Repulsion hierarchy: Lone pair–Lone pair (lp-lp) > Lone pair–Bond pair (lp-bp) > Bond pair–Bond pair (bp-bp).",
+      "Step 2: Both NH₃ (3 bp + 1 lp) and H₂O (2 bp + 2 lp) are sp³-hybridised; H₂O has TWO lone pairs causing stronger lp-lp repulsion that squeezes its angle to 104.5° vs 107° in NH₃ (1 lp).",
+      "Step 3: SF₄ (4 bp + 1 lp, sp³d) → See-saw; ClF₃ (3 bp + 2 lp, sp³d) → Bent T-shaped (lone pairs occupy equatorial positions).",
+      "Step 4: XeF₄ (4 bp + 2 lp, sp³d²) → Square planar (lone pairs sit opposite in axial positions)."
+    ]
+  },
+  {
+    "id": "rep_11c_019",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Explain why the dipole moment of NH₃ (1.47 D) is much higher than that of NF₃ (0.23 D), even though Fluorine is more electronegative than Nitrogen.",
+    "mathExpression": "μ(NH₃) = 4.90 × 10⁻³⁰ C·m > μ(NF₃) = 0.80 × 10⁻³⁰ C·m",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "In NH₃, N–H bond dipoles point in the SAME direction as the lone-pair orbital dipole (additive); in NF₃, N–F bond dipoles point OPPOSITE to the lone-pair dipole (partially cancelling).",
+    "explanationSteps": [
+      "Step 1: Both NH₃ and NF₃ have pyramidal geometry with one lone pair on Nitrogen whose orbital dipole points upward away from the base.",
+      "Step 2: In NH₃, N is more electronegative than H, so all three N–H bond dipoles point toward N—in the SAME direction as the lone-pair dipole, adding up to a large μ.",
+      "Step 3: In NF₃, F is more electronegative than N, so all three N–F bond dipoles point downward toward F—OPPOSITE to the upward lone-pair dipole, largely cancelling each other."
+    ]
+  },
+  {
+    "id": "rep_11c_020",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Explain the hybridisation and geometry of PCl₅ (sp³d) and SF₆ (sp³d²). Why are the axial bonds in PCl₅ longer and weaker than its equatorial bonds?",
+    "mathExpression": "PCl₅: 3 Equatorial (120°) + 2 Axial (90°, longer)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "PCl₅ is trigonal bipyramidal (sp³d) and SF₆ is regular octahedral (sp³d²); axial P–Cl bonds suffer greater 90° bond-pair repulsions from 3 equatorial bonds, making them longer and weaker.",
+    "explanationSteps": [
+      "Step 1: PCl₅ (sp³d, Trigonal Bipyramidal): Three equatorial P–Cl bonds lie in one plane at 120°, while two axial P–Cl bonds stand at 90° above and below the plane.",
+      "Step 2: Each axial bond pair experiences strong repulsion from THREE equatorial bond pairs at 90°, whereas equatorial bond pairs face only two 90° repulsions—making axial bonds longer (219 pm vs 204 pm) and more reactive.",
+      "Step 3: SF₆ (sp³d², Octahedral): All six S–F bonds are symmetrically equivalent at 90°."
+    ]
+  },
+  {
+    "id": "rep_11c_021",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Differentiate between Sigma (σ) bond and Pi (π) bond. Why is a σ-bond stronger than a π-bond? State Fajans' Rules for covalent character in ionic bonds.",
+    "mathExpression": "Small cation + Large anion + High charge ⇒ High covalent character",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "σ-bond forms via head-on axial overlap (larger overlap → stronger, free rotation); π-bond forms via sideways overlap (weaker, restricts rotation); Fajans: small high-charge cation + large anion increases covalent character.",
+    "explanationSteps": [
+      "Step 1: Sigma (σ) Bond: Formed by end-to-end (axial) overlap of s-s, s-p, or p-p orbitals; extent of overlap is large ⇒ stronger bond and allows free rotation.",
+      "Step 2: Pi (π) Bond: Formed by lateral (sideways) overlap of parallel p-orbitals only after a σ-bond exists; smaller overlap ⇒ weaker bond and prevents free rotation.",
+      "Step 3: Fajans' Rules: Covalent character in an ionic bond increases with (i) smaller cation size, (ii) larger anion size, (iii) greater charge on cation/anion, and (iv) pseudo-noble-gas configuration of cation (e.g., Cu⁺)."
+    ]
+  },
+  {
+    "id": "rep_11c_022",
+    "chapterName": "Chemical Bonding and Molecular Structure",
+    "questionText": "Using MOT, explain why He₂ molecule does not exist while H₂⁺ ion exists. Also explain why ice floats on liquid water using hydrogen bonding.",
+    "mathExpression": "BO(He₂) = ½(2 - 2) = 0 | BO(H₂⁺) = ½(1 - 0) = 0.5",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "He₂ has zero bond order (unstable, doesn't exist); H₂⁺ has BO = 0.5 (exists); Ice forms an open cage-like H-bonded lattice with lower density than liquid water.",
+    "explanationSteps": [
+      "Step 1: He₂ (4 e⁻): (σ1s)²(σ*1s)² ⇒ Bond Order = ½(2 - 2) = 0 ⇒ unstable, hence He₂ cannot exist.",
+      "Step 2: H₂⁺ (1 e⁻): (σ1s)¹ ⇒ Bond Order = ½(1 - 0) = 0.5 (> 0), so H₂⁺ exists (paramagnetic).",
+      "Step 3: Ice Structure: Each H₂O forms 4 tetrahedral intermolecular H-bonds creating an open cage-like structure with empty voids, giving ice lower density than liquid water so it floats."
+    ]
+  },
+  {
+    "id": "rep_11c_023",
+    "chapterName": "Thermodynamics",
+    "questionText": "State Hess's Law of Constant Heat Summation with an example. Derive the relation between ΔH and ΔU for a gaseous chemical reaction (ΔH = ΔU + Δn_g RT).",
+    "mathExpression": "ΔH = ΔU + Δn_g RT",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hess's Law: Total enthalpy change is identical whether a reaction occurs in 1 step or multiple steps (state function); ΔH = ΔU + Δn_g RT.",
+    "explanationSteps": [
+      "Step 1: Hess's Law: If a reaction takes place in several steps, its standard reaction enthalpy equals the sum of standard enthalpies of the intermediate reactions (e.g., C → CO₂ directly = C → CO + CO → CO₂).",
+      "Step 2: Derivation: By definition H = U + PV ⇒ at constant P, ΔH = ΔU + PΔV.",
+      "Step 3: For ideal gases, PV_1 = n_1 RT and PV_2 = n_2 RT ⇒ PΔV = (n_p - n_r)RT = Δn_g RT.",
+      "Step 4: Therefore, ΔH = ΔU + Δn_g RT (where Δn_g = moles of gaseous products - gaseous reactants)."
+    ]
+  },
+  {
+    "id": "rep_11c_024",
+    "chapterName": "Thermodynamics",
+    "questionText": "Write the Gibbs-Helmholtz equation (ΔG = ΔH - TΔS). Discuss the four possible cases of signs of ΔH and ΔS to predict the spontaneity of a reaction at low and high temperatures.",
+    "mathExpression": "ΔG = ΔH - TΔS (< 0 for spontaneous process)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ΔH(-), ΔS(+): always spontaneous; ΔH(+), ΔS(-): never spontaneous; ΔH(-), ΔS(-): spontaneous at LOW T; ΔH(+), ΔS(+): spontaneous at HIGH T.",
+    "explanationSteps": [
+      "Step 1: Condition for Spontaneity: ΔG = ΔH - TΔS < 0 (at constant T and P).",
+      "Step 2: Case 1 (ΔH < 0, ΔS > 0): ΔG is ALWAYS negative → spontaneous at all temperatures. Case 2 (ΔH > 0, ΔS < 0): ΔG is ALWAYS positive → non-spontaneous at all temperatures.",
+      "Step 3: Case 3 (ΔH < 0, ΔS < 0): Spontaneous only at LOW T (when |ΔH| > |TΔS|).",
+      "Step 4: Case 4 (ΔH > 0, ΔS > 0): Spontaneous only at HIGH T (when TΔS > ΔH)."
+    ]
+  },
+  {
+    "id": "rep_11c_025",
+    "chapterName": "Thermodynamics",
+    "questionText": "For the reaction 2A(g) + B(g) → 2D(g), ΔU° = -10.5 kJ and ΔS° = -44.1 J K⁻¹ at 298 K. Calculate ΔH° and ΔG° and predict whether the reaction is spontaneous.",
+    "mathExpression": "ΔH° = ΔU° + Δn_g RT | ΔG° = ΔH° - TΔS°",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "ΔH° = -12.98 kJ; ΔG° = +0.16 kJ (> 0 ⇒ Non-spontaneous at 298 K).",
+    "explanationSteps": [
+      "Step 1: Δn_g = 2 - (2 + 1) = -1 mol; R = 8.314 × 10⁻³ kJ K⁻¹ mol⁻¹; T = 298 K.",
+      "Step 2: ΔH° = -10.5 + (-1)(8.314 × 10⁻³)(298) = -10.5 - 2.478 = -12.978 kJ ≈ -12.98 kJ.",
+      "Step 3: ΔG° = ΔH° - TΔS° = -12.978 - (298)(-44.1 × 10⁻³) = -12.978 + 13.142 = +0.164 kJ.",
+      "Step 4: Since ΔG° is positive (+0.164 kJ), the reaction is NON-SPONTANEOUS at 298 K."
+    ]
+  },
+  {
+    "id": "rep_11c_026",
+    "chapterName": "Thermodynamics",
+    "questionText": "Differentiate between Extensive Properties and Intensive Properties, and between State Functions and Path Functions, giving two examples of each.",
+    "mathExpression": "Extensive: Mass, Volume, H, U, G, S | Intensive: T, P, Density, Molarity",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Extensive depends on quantity of matter (V, H, U, S); Intensive is quantity-independent (T, P, density); State function depends only on initial/final states (U, H, G), Path function depends on route (q, w).",
+    "explanationSteps": [
+      "Step 1: Extensive Properties depend on the amount of substance present (e.g., Mass, Volume, Internal Energy U, Enthalpy H, Entropy S, Gibbs Energy G).",
+      "Step 2: Intensive Properties are independent of quantity of matter (e.g., Temperature, Pressure, Density, Refractive index, Specific heat).",
+      "Step 3: State Functions depend solely on initial and final states (P, V, T, U, H, S, G); Path Functions depend on the path followed (Heat q and Work w)."
+    ]
+  },
+  {
+    "id": "rep_11c_027",
+    "chapterName": "Thermodynamics",
+    "questionText": "Calculate the standard enthalpy of formation of CH₃OH(l) from the following data: (i) CH₃OH(l) + (3/2)O₂(g) → CO₂(g) + 2H₂O(l) [Δ_r H° = -726 kJ/mol]; (ii) C(s) + O₂(g) → CO₂(g) [-393 kJ/mol]; (iii) H₂(g) + ½O₂(g) → H₂O(l) [-286 kJ/mol].",
+    "mathExpression": "Target: C(s) + 2H₂(g) + ½O₂(g) → CH₃OH(l)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Δ_f H°(CH₃OH) = -239 kJ mol⁻¹.",
+    "explanationSteps": [
+      "Step 1: Target equation: C(s) + 2H₂(g) + ½O₂(g) → CH₃OH(l).",
+      "Step 2: By Hess's Law, combine Eq(ii) + 2 × Eq(iii) - Eq(i).",
+      "Step 3: Δ_f H° = (-393) + 2(-286) - (-726) = -393 - 572 + 726 = -965 + 726 = -239 kJ/mol."
+    ]
+  },
+  {
+    "id": "rep_11c_028",
+    "chapterName": "Thermodynamics",
+    "questionText": "State the relation between Standard Gibbs Energy Change (Δ_r G°) and Equilibrium Constant (K). Calculate Δ_r G° for a reaction with K = 10 at 300 K (R = 8.314 J K⁻¹ mol⁻¹).",
+    "mathExpression": "Δ_r G° = -2.303 RT log K",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Δ_r G° = -5.744 kJ mol⁻¹.",
+    "explanationSteps": [
+      "Step 1: Relation: Δ_r G° = -RT ln K = -2.303 RT log₁₀ K.",
+      "Step 2: Substitute R = 8.314 J K⁻¹ mol⁻¹, T = 300 K, log₁₀(10) = 1.",
+      "Step 3: Δ_r G° = -2.303 × 8.314 × 300 × 1 = -5,744.1 J/mol = -5.744 kJ/mol."
+    ]
+  },
+  {
+    "id": "rep_11c_029",
+    "chapterName": "Equilibrium",
+    "questionText": "State Le Chatelier's Principle. Using it, predict the effect of (i) increasing pressure, (ii) increasing temperature, (iii) adding N₂, and (iv) adding a catalyst on the Haber Process: N₂(g) + 3H₂(g) ⇌ 2NH₃(g) [ΔH = -92.38 kJ/mol].",
+    "mathExpression": "Δn_g = 2 - 4 = -2 | Exothermic (ΔH < 0)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) High P → Forward (fewer gas moles), (ii) High T → Backward (exothermic), (iii) Adding N₂ → Forward, (iv) Catalyst → No shift in equilibrium position (only speeds attainment).",
+    "explanationSteps": [
+      "Step 1: Le Chatelier's Principle: A system at equilibrium subjected to a change in T, P, or concentration shifts in the direction that tends to counteract/undo that change.",
+      "Step 2: Increasing Pressure shifts toward fewer gas moles (4 → 2): Forward (more NH₃). Increasing Temperature favours endothermic direction: Backward (less NH₃).",
+      "Step 3: Adding reactant N₂ shifts Forward to consume excess N₂.",
+      "Step 4: Catalyst speeds up both forward and reverse rates equally—NO shift in equilibrium position or K."
+    ]
+  },
+  {
+    "id": "rep_11c_030",
+    "chapterName": "Equilibrium",
+    "questionText": "Derive the relationship between K_p and K_c (K_p = K_c (RT)^Δn). When is K_p = K_c? Give one example.",
+    "mathExpression": "K_p = K_c (RT)^(Δn)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "K_p = K_c (RT)^(Δn); K_p = K_c when Δn = 0 (e.g., H₂(g) + I₂(g) ⇌ 2HI(g)).",
+    "explanationSteps": [
+      "Step 1: For aA(g) + bB(g) ⇌ cC(g) + dD(g), K_p = (p_C^c · p_D^d) / (p_A^a · p_B^b).",
+      "Step 2: From ideal gas law, partial pressure p_i = (n_i/V)RT = [i]RT.",
+      "Step 3: Substitute into K_p: K_p = {([C]^c[D]^d)/([A]^a[B]^b)} · (RT)^[(c+d)-(a+b)] = K_c (RT)^(Δn).",
+      "Step 4: When Δn = 0 (e.g., H₂ + I₂ ⇌ 2HI or N₂ + O₂ ⇌ 2NO), (RT)⁰ = 1 ⇒ K_p = K_c."
+    ]
+  },
+  {
+    "id": "rep_11c_031",
+    "chapterName": "Equilibrium",
+    "questionText": "Explain the Bronsted-Lowry concept and Lewis concept of Acids and Bases. Write the conjugate acid and conjugate base of H₂O, NH₃, and HSO₄⁻.",
+    "mathExpression": "Conjugate Acid = Species + H⁺ | Conjugate Base = Species - H⁺",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "H₂O (H₃O⁺, OH⁻); NH₃ (NH₄⁺, NH₂⁻); HSO₄⁻ (H₂SO₄, SO₄²⁻).",
+    "explanationSteps": [
+      "Step 1: Bronsted-Lowry: Acid = proton (H⁺) donor; Base = proton acceptor. Lewis: Acid = electron-pair acceptor (BF₃, AlCl₃); Base = electron-pair donor (NH₃, OH⁻).",
+      "Step 2: Conjugate Acids (+H⁺): H₂O → H₃O⁺; NH₃ → NH₄⁺; HSO₄⁻ → H₂SO₄.",
+      "Step 3: Conjugate Bases (-H⁺): H₂O → OH⁻; NH₃ → NH₂⁻; HSO₄⁻ → SO₄²⁻."
+    ]
+  },
+  {
+    "id": "rep_11c_032",
+    "chapterName": "Equilibrium",
+    "questionText": "What is Common Ion Effect? Explain its role in (i) qualitative analysis of Group II/III cations (or salting out of soap) and (ii) Buffer Solutions (acidic and basic buffers with examples).",
+    "mathExpression": "Acidic Buffer: CH₃COOH + CH₃COONa | Basic Buffer: NH₄OH + NH₄Cl",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Suppression of dissociation of a weak electrolyte by adding a strong electrolyte having a common ion; Buffers resist pH change on adding small acid/base.",
+    "explanationSteps": [
+      "Step 1: Common Ion Effect: Adding a strong electrolyte with a common ion shifts a weak electrolyte's equilibrium backward, suppressing its ionisation (e.g., HCl suppresses H₂S ionisation in Group II cation analysis so only low-K_sp sulphides precipitate).",
+      "Step 2: Buffer Solution: A solution that resists change in pH on dilution or addition of small amounts of acid or alkali.",
+      "Step 3: Types: Acidic buffer = weak acid + its salt with strong base (CH₃COOH + CH₃COONa, pH < 7); Basic buffer = weak base + its salt with strong acid (NH₄OH + NH₄Cl, pH > 7)."
+    ]
+  },
+  {
+    "id": "rep_11c_033",
+    "chapterName": "Equilibrium",
+    "questionText": "Define Solubility Product (K_sp). Write the relation between K_sp and molar solubility (S) for AB, AB₂, and A₂B₃ salts. Calculate the molar solubility of Ni(OH)₂ if K_sp = 2.0 × 10⁻¹⁵.",
+    "mathExpression": "AB: K_sp = S² | AB₂: K_sp = 4S³ | A₂B₃: K_sp = 108S⁵",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "K_sp = 4S³ for Ni(OH)₂ ⇒ S = 7.94 × 10⁻⁶ M (≈ 8 × 10⁻⁶ mol/L).",
+    "explanationSteps": [
+      "Step 1: K_sp is the product of molar concentrations of ions in a saturated solution of a sparingly soluble salt raised to their stoichiometric powers.",
+      "Step 2: For Ni(OH)₂(s) ⇌ Ni²⁺(aq) + 2OH⁻(aq): [Ni²⁺] = S, [OH⁻] = 2S ⇒ K_sp = (S)(2S)² = 4S³.",
+      "Step 3: Solve for S: 4S³ = 2.0 × 10⁻¹⁵ ⇒ S³ = 0.5 × 10⁻¹⁵ = 500 × 10⁻¹⁸ ⇒ S = (500)^(1/3) × 10⁻⁶ ≈ 7.94 × 10⁻⁶ M."
+    ]
+  },
+  {
+    "id": "rep_11c_034",
+    "chapterName": "Equilibrium",
+    "questionText": "Calculate the pH of a 0.001 M HCl solution and a 0.001 M NaOH solution at 298 K. Why is an aqueous solution of NH₄Cl acidic while that of CH₃COONa is basic?",
+    "mathExpression": "pH = -log[H⁺] | pH + pOH = 14",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "0.001 M HCl: pH = 3; 0.001 M NaOH: pH = 11; NH₄Cl is salt of strong acid + weak base (cationic hydrolysis → H⁺), CH₃COONa is weak acid + strong base (anionic hydrolysis → OH⁻).",
+    "explanationSteps": [
+      "Step 1: 0.001 M HCl (strong acid): [H⁺] = 10⁻³ M ⇒ pH = -log(10⁻³) = 3.",
+      "Step 2: 0.001 M NaOH (strong base): [OH⁻] = 10⁻³ M ⇒ pOH = 3 ⇒ pH = 14 - 3 = 11.",
+      "Step 3: Salt Hydrolysis: NH₄⁺ hydrolyses in water (NH₄⁺ + H₂O ⇌ NH₄OH + H⁺) making solution acidic; CH₃COO⁻ hydrolyses (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻) making solution basic."
+    ]
+  },
+  {
+    "id": "rep_11c_035",
+    "chapterName": "Redox Reactions",
+    "questionText": "Balance the following redox reaction by the Ion-Electron (Half-Reaction) method in acidic medium: Cr₂O₇²⁻(aq) + SO₂(g) → Cr³⁺(aq) + SO₄²⁻(aq).",
+    "mathExpression": "Cr₂O₇²⁻ + 3SO₂ + 2H⁺ → 2Cr³⁺ + 3SO₄²⁻ + H₂O",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cr₂O₇²⁻ + 3SO₂ + 2H⁺ → 2Cr³⁺ + 3SO₄²⁻ + H₂O",
+    "explanationSteps": [
+      "Step 1: Reduction half: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O.",
+      "Step 2: Oxidation half: SO₂ + 2H₂O → SO₄²⁻ + 4H⁺ + 2e⁻.",
+      "Step 3: Multiply oxidation half by 3 to equalize electrons (6e⁻): 3SO₂ + 6H₂O → 3SO₄²⁻ + 12H⁺ + 6e⁻.",
+      "Step 4: Add both halves and cancel 6e⁻, 12H⁺, and 6H₂O: Cr₂O₇²⁻ + 3SO₂ + 2H⁺ → 2Cr³⁺ + 3SO₄²⁻ + H₂O."
+    ]
+  },
+  {
+    "id": "rep_11c_036",
+    "chapterName": "Redox Reactions",
+    "questionText": "Balance the following redox equation in basic medium by ion-electron method: MnO₄⁻(aq) + I⁻(aq) → MnO₂(s) + I₂(s).",
+    "mathExpression": "2MnO₄⁻ + 6I⁻ + 4H₂O → 2MnO₂ + 3I₂ + 8OH⁻",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "2MnO₄⁻ + 6I⁻ + 4H₂O → 2MnO₂ + 3I₂ + 8OH⁻",
+    "explanationSteps": [
+      "Step 1: Oxidation half: 2I⁻ → I₂ + 2e⁻.",
+      "Step 2: Reduction half (basic medium): MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻.",
+      "Step 3: Equalize electrons (LCM = 6): multiply oxidation by 3 and reduction by 2.",
+      "Step 4: Add both halves: 2MnO₄⁻ + 6I⁻ + 4H₂O → 2MnO₂ + 3I₂ + 8OH⁻."
+    ]
+  },
+  {
+    "id": "rep_11c_037",
+    "chapterName": "Redox Reactions",
+    "questionText": "What is a Disproportionation Reaction? Give one balanced example, and explain why Fluorine (F₂) never shows disproportionation.",
+    "mathExpression": "P₄ + 3OH⁻ + 3H₂O → PH₃ + 3H₂PO₂⁻ | 2H₂O₂ → 2H₂O + O₂",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Same element simultaneously undergoes oxidation and reduction (e.g., Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O); F₂ is most electronegative so it cannot take positive oxidation states.",
+    "explanationSteps": [
+      "Step 1: Disproportionation: A special redox reaction in which an element in one intermediate oxidation state is simultaneously oxidised and reduced (e.g., 2H₂O₂(-1) → 2H₂O(-2) + O₂(0)).",
+      "Step 2: Requirement: The reacting element must exist in at least three oxidation states.",
+      "Step 3: Why not Fluorine: Being the most electronegative element, F exhibits ONLY 0 and -1 oxidation states (never positive), so it can only reduce, never disproportionate."
+    ]
+  },
+  {
+    "id": "rep_11c_038",
+    "chapterName": "Redox Reactions",
+    "questionText": "Find the oxidation number of the underlined/bold central atom using structures where needed: (i) Cr in CrO₅, (ii) S in H₂SO₅ (Caro's acid), (iii) Mn in KMnO₄, and (iv) Fe in Fe₃O₄.",
+    "mathExpression": "CrO₅ (butterfly peroxide) → +6 | H₂SO₅ (1 peroxo bond) → +6",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Cr = +6 (2 peroxo linkages), (ii) S = +6 (1 peroxo linkage), (iii) Mn = +7, (iv) Fe average = +8/3 (mixed FeO·Fe₂O₃: one +2, two +3).",
+    "explanationSteps": [
+      "Step 1: CrO₅ has a butterfly structure with two peroxide (–O–O–) bonds (4 O at -1) and one oxo (=O at -2): x + 4(-1) + (-2) = 0 ⇒ Cr = +6.",
+      "Step 2: H₂SO₅ has one peroxide linkage (2 O at -1, 3 O at -2): 2(+1) + x + 3(-2) + 2(-1) = 0 ⇒ S = +6.",
+      "Step 3: KMnO₄: +1 + x + 4(-2) = 0 ⇒ Mn = +7. Fe₃O₄: 3x - 8 = 0 ⇒ average +8/3 (actually Fe²⁺ and two Fe³⁺)."
+    ]
+  },
+  {
+    "id": "rep_11c_039",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Define Inductive Effect, Resonance (Mesomeric) Effect, Electromeric Effect, and Hyperconjugation. Arrange 1°, 2°, 3°, and CH₃⁺ carbocations in increasing order of stability with reason.",
+    "mathExpression": "Carbocation Stability: CH₃⁺ < 1° < 2° < 3° (Hyperconjugation + +I effect)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "CH₃⁺ < 1° < 2° < 3° because more alkyl groups donate electron density via +I effect and provide more α-H atoms for hyperconjugation (no-bond resonance).",
+    "explanationSteps": [
+      "Step 1: Inductive Effect: Permanent polarisation of σ-electrons along a chain due to electronegativity difference. Resonance: Permanent delocalisation of π-electrons across conjugated systems.",
+      "Step 2: Electromeric Effect: Temporary complete transfer of π-electron pair to one atom ONLY in the presence of an attacking reagent.",
+      "Step 3: Hyperconjugation ('No-bond resonance'): Permanent delocalisation of α C–H σ-electrons into an adjacent empty p-orbital (carbocation) or π-orbital (alkene).",
+      "Step 4: Stability Order: (CH₃)₃C⁺ (9 α-H) > (CH₃)₂CH⁺ (6 α-H) > CH₃CH₂⁺ (3 α-H) > CH₃⁺ (0 α-H)."
+    ]
+  },
+  {
+    "id": "rep_11c_040",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Differentiate between Electrophiles and Nucleophiles with three examples each, and between Homolytic and Heterolytic bond fission.",
+    "mathExpression": "Electrophile (e⁻ loving): NO₂⁺, BF₃, AlCl₃ | Nucleophile (nucleus loving): OH⁻, CN⁻, NH₃",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Electrophiles are electron-deficient Lewis acids (NO₂⁺, Cl⁺, BF₃); Nucleophiles are electron-rich Lewis bases (OH⁻, CN⁻, H₂O); Homolytic gives free radicals, Heterolytic gives ions.",
+    "explanationSteps": [
+      "Step 1: Electrophiles (electron-seeking): Electron-deficient cations or neutral Lewis acids (e.g., NO₂⁺, CH₃⁺, BF₃, AlCl₃).",
+      "Step 2: Nucleophiles (nucleus-seeking): Electron-rich anions or lone-pair molecules (e.g., OH⁻, CN⁻, Cl⁻, NH₃, H₂O).",
+      "Step 3: Homolytic Cleavage splits a covalent bond symmetrically (1 e⁻ to each atom) producing Free Radicals; Heterolytic Cleavage splits it unsymmetrically (both e⁻ to one atom) producing Carbocations and Carbanions."
+    ]
+  },
+  {
+    "id": "rep_11c_041",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Write the IUPAC names of the following organic compounds: (i) CH₃–CH(CH₃)–CH₂–CHO, (ii) CH₃–CO–CH₂–CH₂–COOH, (iii) CH₂=CH–CH₂–OH, (iv) C₆H₅–CH₂–CH₂–OH.",
+    "mathExpression": "Priority: –COOH > –CHO > –CO– > –OH > C=C",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 3-Methylbutanal, (ii) 4-Oxopentanoic acid, (iii) Prop-2-en-1-ol, (iv) 2-Phenylethanol.",
+    "explanationSteps": [
+      "Step 1: (i) 4-carbon chain numbered from –CHO (C1); methyl at C3 → 3-Methylbutanal.",
+      "Step 2: (ii) –COOH gets priority over –CO– (prefix 'oxo' at C4) → 4-Oxopentanoic acid.",
+      "Step 3: (iii) –OH gets lower locant (C1) over double bond (C2) → Prop-2-en-1-ol.",
+      "Step 4: (iv) 2-carbon ethanol chain with phenyl substituent at C2 → 2-Phenylethanol."
+    ]
+  },
+  {
+    "id": "rep_11c_042",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Explain the principle of Lassaigne's Test (Sodium Fusion Extract) for detecting Nitrogen and Halogens in an organic compound. Why is sodium fusion necessary?",
+    "mathExpression": "Na + C + N → NaCN | Prussian Blue: Fe₄[Fe(CN)₆]₃",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Fusion converts covalent N, S, X into water-soluble ionic NaCN, Na₂S, NaX; N gives Prussian Blue (Fe₄[Fe(CN)₆]₃); Halogens give AgX ppt with AgNO₃ after boiling with conc. HNO₃.",
+    "explanationSteps": [
+      "Step 1: Necessity: Organic compounds are covalent and do not give ionic precipitates directly; fusing with metallic Na converts N, S, and halogens into ionic NaCN, Na₂S, and NaX.",
+      "Step 2: Test for Nitrogen: Boil sodium fusion extract with FeSO₄ and acidify with conc. H₂SO₄ → Prussian blue colouration of Ferric ferrocyanide Fe₄[Fe(CN)₆]₃ confirms N.",
+      "Step 3: Test for Halogens: Boil extract with conc. HNO₃ (to expel HCN/H₂S if present) and add AgNO₃ → White ppt (AgCl, soluble in NH₄OH), Pale yellow (AgBr), Yellow (AgI, insoluble in NH₄OH)."
+    ]
+  },
+  {
+    "id": "rep_11c_043",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Explain the different types of Structural Isomerism (Chain, Position, Functional Group, and Metamerism) with one clear pair of examples for each.",
+    "mathExpression": "Metamers: CH₃OC₃H₇ & C₂H₅OC₂H₅",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Chain (butane/2-methylpropane), Position (propan-1-ol/propan-2-ol), Functional (ethanol/methoxymethane), Metamerism (ethoxyethane/methoxypropane).",
+    "explanationSteps": [
+      "Step 1: Chain Isomerism: Different carbon skeleton (e.g., n-butane and 2-methylpropane, C₄H₁₀).",
+      "Step 2: Position Isomerism: Same skeleton and functional group at different positions (e.g., Propan-1-ol and Propan-2-ol).",
+      "Step 3: Functional Group Isomerism: Different functional groups (e.g., Ethanol CH₃CH₂OH and Methoxymethane CH₃OCH₃, C₂H₆O).",
+      "Step 4: Metamerism: Unequal alkyl chains on either side of a polyvalent functional group like –O– or –CO– (e.g., Ethoxyethane C₂H₅OC₂H₅ and Methoxypropane CH₃OC₃H₇)."
+    ]
+  },
+  {
+    "id": "rep_11c_044",
+    "chapterName": "Organic Chemistry: Some Basic Principles and Techniques",
+    "questionText": "Explain the principles of (i) Steam Distillation, (ii) Distillation under Reduced Pressure, and (iii) Chromatography (Adsorption vs Partition) for purifying organic compounds.",
+    "mathExpression": "R_f = Distance moved by substance / Distance moved by solvent front",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Steam distillation separates steam-volatile water-immiscible liquids (aniline); Reduced pressure purifies liquids decomposing near BP (glycerol); Chromatography separates via differential adsorption/partition.",
+    "explanationSteps": [
+      "Step 1: Steam Distillation: Purifies steam-volatile, water-immiscible substances (e.g., aniline–water); mixture boils below 100°C when p₁ + p₂ = P_atm.",
+      "Step 2: Distillation under Reduced Pressure: Lowers boiling point by reducing external pressure so high-boiling liquids don't decompose (e.g., glycerol from spent-lye).",
+      "Step 3: Chromatography: Separates components based on differential distribution between a stationary phase and mobile phase (Adsorption: Column/TLC; Partition: Paper chromatography with R_f value)."
+    ]
+  },
+  {
+    "id": "rep_11c_045",
+    "chapterName": "Hydrocarbons",
+    "questionText": "State Markovnikov's Rule and Anti-Markovnikov's Rule (Peroxide / Kharasch Effect) with the reaction of Propene with HBr. Explain why the Peroxide Effect operates only with HBr and not with HCl or HI.",
+    "mathExpression": "CH₃–CH=CH₂ + HBr → 2-Bromopropane | + HBr (Peroxide) → 1-Bromopropane",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Markovnikov (ionic via 2° carbocation): 2-bromopropane; Peroxide effect (free radical via 2° radical): 1-bromopropane; H–Cl is too strong to cleave and I• radicals combine to I₂ instead of adding.",
+    "explanationSteps": [
+      "Step 1: Markovnikov's Rule: Negative part of unsymmetrical addendum (Br⁻) adds to the doubly bonded carbon having FEWER hydrogen atoms (via more stable 2° carbocation) → Propene + HBr → 2-Bromopropane.",
+      "Step 2: Anti-Markovnikov (Peroxide Effect): In presence of organic peroxide (benzoyl peroxide), free-radical mechanism operates via more stable 2° free radical → Propene + HBr → 1-Bromopropane.",
+      "Step 3: Why only HBr: H–Cl bond is too strong (430.5 kJ/mol) to be cleaved homolytically by free radicals, while H–I is weak so iodine radicals readily dimerise to I₂ rather than adding to the double bond."
+    ]
+  },
+  {
+    "id": "rep_11c_046",
+    "chapterName": "Hydrocarbons",
+    "questionText": "Write the mechanism of Electrophilic Aromatic Substitution in Benzene using Nitration (conc. HNO₃ + conc. H₂SO₄) or Friedel-Crafts Alkylation.",
+    "mathExpression": "HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "3 steps: (1) Generation of electrophile NO₂⁺, (2) Formation of resonance-stabilised arenium (σ-complex) carbocation, (3) Loss of H⁺ to restore aromaticity.",
+    "explanationSteps": [
+      "Step 1: Generation of Electrophile (Nitronium ion, NO₂⁺): H₂SO₄ protonates HNO₃, which loses H₂O to form NO₂⁺: HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻.",
+      "Step 2: Formation of Carbocation Intermediate (Slow, RDS): π-electrons of benzene attack NO₂⁺ to form a resonance-stabilised cyclohexadienyl cation (arenium ion / σ-complex).",
+      "Step 3: Removal of Proton (Fast): HSO₄⁻ abstracts H⁺ from the sp³ ring carbon, restoring the stable aromatic sextet to yield Nitrobenzene (C₆H₅NO₂)."
+    ]
+  },
+  {
+    "id": "rep_11c_047",
+    "chapterName": "Hydrocarbons",
+    "questionText": "State Hückel's Rule of Aromaticity with all three conditions. Using it, classify Benzene, Cyclopentadienyl anion, and Cyclobutadiene as aromatic or non-aromatic.",
+    "mathExpression": "Aromaticity = Planar + Cyclic Conjugated + (4n + 2) π electrons",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Conditions: cyclic planar, complete π-delocalisation, (4n + 2) π e⁻ (2, 6, 10, 14...); Benzene (6π) & Cyclopentadienyl anion (6π) = Aromatic; Cyclobutadiene (4π) = Anti-aromatic/Non-aromatic.",
+    "explanationSteps": [
+      "Step 1: Hückel's Three Conditions: (i) Planarity, (ii) Complete delocalisation of π-electrons in the ring, (iii) Presence of (4n + 2) π-electrons (n = 0, 1, 2... ⇒ 2, 6, 10, 14 π e⁻).",
+      "Step 2: Benzene (6 π e⁻, n = 1) and Cyclopentadienyl anion (6 π e⁻, n = 1) satisfy all three rules ⇒ Aromatic.",
+      "Step 3: Cyclobutadiene has 4 π e⁻ (4n rule, not 4n + 2) ⇒ NOT aromatic (anti-aromatic)."
+    ]
+  },
+  {
+    "id": "rep_11c_048",
+    "chapterName": "Hydrocarbons",
+    "questionText": "Explain Ozonolysis of Alkenes with an example. An alkene 'A' on ozonolysis gives a mixture of Ethanal (CH₃CHO) and Pentan-3-one ((C₂H₅)₂CO). Write the structure and IUPAC name of 'A'.",
+    "mathExpression": "CH₃–CH=C(C₂H₅)₂ → CH₃CHO + O=C(C₂H₅)₂",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Structure: CH₃–CH=C(CH₂CH₃)₂; IUPAC Name: 3-Ethylpent-2-ene.",
+    "explanationSteps": [
+      "Step 1: Ozonolysis (i. O₃, ii. Zn/H₂O) cleaves the C=C double bond completely to form carbonyl compounds (aldehydes/ketones), locating the exact position of the double bond.",
+      "Step 2: To reconstruct alkene 'A', remove the two '=O' atoms from CH₃–CH=O and O=C(C₂H₅)₂ and join those two carbons with a double bond: CH₃–CH=C(C₂H₅)₂.",
+      "Step 3: Longest chain containing the double bond has 5 carbons with an ethyl group at C3 ⇒ 3-Ethylpent-2-ene."
+    ]
+  },
+  {
+    "id": "rep_11c_049",
+    "chapterName": "Hydrocarbons",
+    "questionText": "Write chemical equations for: (i) Wurtz Reaction, (ii) Kolbe's Electrolytic Method, (iii) Decarboxylation using Soda-lime, and (iv) Cyclic polymerisation of Ethyne to Benzene.",
+    "mathExpression": "3 CH≡CH —(Red hot Fe tube, 873 K)→ C₆H₆ (Benzene)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Wurtz (symmetrical alkanes), Kolbe (2CH₃COONa → C₂H₆ at anode), Soda-lime (steps down 1 C), Red-hot Fe tube (3 ethyne → benzene).",
+    "explanationSteps": [
+      "Step 1: Wurtz Reaction: 2CH₃Br + 2Na —(Dry ether)→ CH₃–CH₃ + 2NaBr (makes symmetrical even-carbon alkanes).",
+      "Step 2: Kolbe's Electrolysis: 2CH₃COONa + 2H₂O —(Electrolysis)→ C₂H₆ + 2CO₂ (anode) + H₂ + 2NaOH (cathode).",
+      "Step 3: Soda-lime Decarboxylation: CH₃COONa + NaOH —(CaO, Δ)→ CH₄ + Na₂CO₃ (reduces chain by 1 carbon).",
+      "Step 4: Cyclic Polymerisation: 3 HC≡CH —(Red hot iron tube, 873 K)→ C₆H₆ (Benzene)."
+    ]
+  },
+  {
+    "id": "rep_11c_050",
+    "chapterName": "Hydrocarbons",
+    "questionText": "Draw/describe the Sawhorse and Newman projections of Eclipsed and Staggered conformations of Ethane. Why is the Staggered conformation more stable? Why is Ethyne more acidic than Ethene and Ethane?",
+    "mathExpression": "Acidity: HC≡CH (50% s) > CH₂=CH₂ (33.3% s) > CH₃–CH₃ (25% s)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Staggered ethane has maximum C–H separation and minimum torsional strain (12.5 kJ/mol more stable); Ethyne's sp carbon has 50% s-character (highest electronegativity) releasing H⁺ easily.",
+    "explanationSteps": [
+      "Step 1: Ethane Conformations: In Eclipsed conformation (dihedral angle 0°), front and back C–H bonds align directly causing maximum electron-cloud repulsion (torsional strain).",
+      "Step 2: In Staggered conformation (dihedral angle 60°), C–H bonds are farthest apart with minimum torsional strain, making it ~12.5 kJ/mol more stable.",
+      "Step 3: Acidity of Alkynes: sp-hybridised carbon in ethyne has 50% s-character (vs 33.3% in sp² ethene, 25% in sp³ ethane); higher electronegativity pulls C–H electrons tightly, liberating H⁺ easily (reacts with Na/NaNH₂)."
+    ]
+  }
+]
