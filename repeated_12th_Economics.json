@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "rep_12eco_001",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "Explain the Problem of Double Counting in estimating National Income by the Value Added Method. How can it be avoided?",
+    "mathExpression": "GVA_MP = Value of Output - Intermediate Consumption",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Counting the value of a commodity more than once (as intermediate + final good) overstates National Income; avoided by Final Output Method or Value Added Method.",
+    "explanationSteps": [
+      "Step 1: Double counting occurs when the value of an intermediate good (e.g., wheat/flour) is counted again along with the final good (bread), inflating National Income.",
+      "Step 2: Avoidance Method 1 (Final Output Method): Count only the market value of final goods and services, excluding all intermediate goods.",
+      "Step 3: Avoidance Method 2 (Value Added Method): Sum only the Gross Value Added (Value of Output - Intermediate Consumption) at each stage of production."
+    ]
+  },
+  {
+    "id": "rep_12eco_002",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "Differentiate between Real GDP and Nominal GDP. Which one is a better index of economic welfare, and why? Give four limitations of using GDP as an index of welfare.",
+    "mathExpression": "GDP Deflator = (Nominal GDP / Real GDP) × 100",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Real GDP uses base-year constant prices (better indicator as it reflects actual output rise); Limitations: ignores income distribution, non-monetary exchanges, externalities, and composition of GDP.",
+    "explanationSteps": [
+      "Step 1: Nominal GDP is valued at current-year prices (can rise purely due to inflation); Real GDP is valued at base-year constant prices (rises only when physical output increases) ⇒ Real GDP is better.",
+      "Step 2: Limitation 1 (Distribution of GDP): Rising GDP may concentrate wealth in a few hands while the poor stay worse off.",
+      "Step 3: Limitation 2 (Non-Monetary Exchanges): Homemakers' services and barter activities add to welfare yet are excluded from GDP.",
+      "Step 4: Limitation 3 & 4 (Externalities & Composition): Industrial pollution (negative externality) reduces welfare without reducing GDP, and higher production of weapons/tobacco raises GDP without boosting welfare."
+    ]
+  },
+  {
+    "id": "rep_12eco_003",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "Calculate National Income (NNP_FC) by BOTH Income Method and Expenditure Method: Compensation of Employees ₹800 Cr; Rent ₹200 Cr; Interest ₹150 Cr; Profit ₹350 Cr; Mixed Income ₹250 Cr; PFCE ₹1,200 Cr; GFCE ₹400 Cr; Net Domestic Capital Formation ₹250 Cr; Net Exports ₹(-)50 Cr; Net Indirect Taxes ₹50 Cr; NFIA ₹(-)20 Cr.",
+    "mathExpression": "NNP_FC = NDP_FC + NFIA | NDP_FC = GDP_MP - Dep - NIT",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "NDP_FC = ₹1,750 Cr; National Income (NNP_FC) = ₹1,730 Crore (identical by both methods).",
+    "explanationSteps": [
+      "Step 1: Income Method: NDP_FC = COE (800) + Rent (200) + Interest (150) + Profit (350) + Mixed Income (250) = ₹1,750 Cr.",
+      "Step 2: NNP_FC = NDP_FC + NFIA = 1,750 + (-20) = ₹1,730 Crore.",
+      "Step 3: Expenditure Method: Since Net Domestic Capital Formation (already net of depreciation) is given, NDP_MP = PFCE (1,200) + GFCE (400) + NDCF (250) + Net Exports (-50) = ₹1,800 Cr.",
+      "Step 4: NNP_FC = NDP_MP - NIT + NFIA = 1,800 - 50 + (-20) = ₹1,730 Crore."
+    ]
+  },
+  {
+    "id": "rep_12eco_004",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "State with valid reasons whether the following are included in India's National Income: (i) Old-age pension, (ii) Brokerage paid on sale of second-hand car, (iii) Rent received by an Indian from a building in London, (iv) Purchase of new shares in stock market.",
+    "mathExpression": "Included = Factor Income (Production) | Excluded = Transfer / Paper Claims",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Not included (transfer income), (ii) Included (productive service rendered), (iii) Included (NFIA earned by normal resident), (iv) Not included (mere financial paper claim).",
+    "explanationSteps": [
+      "Step 1: (i) Old-age pension: NOT included because it is a unilateral transfer payment with no corresponding production of goods/services (note: retirement pension is included as deferred wage).",
+      "Step 2: (ii) Brokerage on second-hand car: INCLUDED because the broker renders a productive service in the current year (even though the second-hand car's value itself is excluded).",
+      "Step 3: (iii) Rent from London: INCLUDED in National Income as factor income from abroad (NFIA) earned by a normal resident of India (not in Domestic Income).",
+      "Step 4: (iv) Purchase of shares: NOT included because shares are merely financial paper claims transferring ownership without producing new goods/services."
+    ]
+  },
+  {
+    "id": "rep_12eco_005",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "Differentiate between: (i) Stock and Flow variables, (ii) Final Goods and Intermediate Goods, and (iii) Factor Income and Transfer Income with one example each.",
+    "mathExpression": "Stock = Point of time (Wealth) | Flow = Period of time (Income)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Stock measured at a point of time (capital/wealth), Flow over a period (GDP/income); Final goods cross production boundary, Intermediate are resold/used up; Factor is earned, Transfer is unilateral.",
+    "explanationSteps": [
+      "Step 1: Stock vs Flow: Stock is measured at a specific point of time (e.g., Capital, Bank balance, Population); Flow is measured over a period of time (e.g., National Income, Investment, Depreciation).",
+      "Step 2: Final vs Intermediate Goods: Final goods are ready for consumption/investment (e.g., milk bought by household); Intermediate goods are used as raw material or for resale within the same year (e.g., milk bought by a sweet shop).",
+      "Step 3: Factor vs Transfer Income: Factor income is earned for rendering productive services (wages, rent, profit); Transfer income is received unilaterally without rendering service (scholarship, gifts)."
+    ]
+  },
+  {
+    "id": "rep_12eco_006",
+    "chapterName": "National Income and Related Aggregates",
+    "questionText": "Explain the Circular Flow of Income in a two-sector economy (Households and Firms), distinguishing between Real Flow and Money Flow.",
+    "mathExpression": "Real Flow (Goods & Factor Services) ↔ Money Flow (Factor Payments & Consumption Exp.)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Households supply factor services and spend factor income on goods produced by firms; Real flow moves physical services/goods, Money flow moves payments in opposite direction.",
+    "explanationSteps": [
+      "Step 1: In a two-sector economy (Households & Firms), households own factors of production (land, labour, capital, enterprise) and supply them to firms.",
+      "Step 2: Real Flow: Physical flow of factor services from households to firms and finished goods/services from firms back to households.",
+      "Step 3: Money Flow: Flow of factor payments (rent, wages, interest, profit) from firms to households and consumption expenditure from households back to firms—making Total Production = Total Income = Total Expenditure."
+    ]
+  },
+  {
+    "id": "rep_12eco_007",
+    "chapterName": "Money and Banking",
+    "questionText": "Explain the process of Credit Creation (Money Creation) by Commercial Banks with a numerical example assuming an initial deposit of ₹1,000 and Legal Reserve Ratio (LRR) of 20%.",
+    "mathExpression": "Money Multiplier = 1 / LRR | Total Deposits = Initial Deposit × (1 / LRR)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Money Multiplier = 1/0.20 = 5; Total Deposits created = ₹1,000 × 5 = ₹5,000 (Total Loans = ₹4,000, Total Reserves = ₹1,000).",
+    "explanationSteps": [
+      "Step 1: Assumptions: Entire banking system acts as one unit, all transactions route through banks, and LRR = 20%.",
+      "Step 2: Round 1: Bank receives initial deposit of ₹1,000, keeps 20% (₹200) as legal reserve, and lends ₹800. Borrowers spend ₹800, which returns as Round 2 deposit.",
+      "Step 3: Round 2: Bank keeps 20% of ₹800 (₹160) as reserve and lends ₹640. Process continues until total reserves equal initial deposit (₹1,000).",
+      "Step 4: Money Multiplier = 1 / LRR = 1 / 0.20 = 5 ⇒ Total Deposits = ₹1,000 × 5 = ₹5,000 (Loans = ₹4,000, Reserves = ₹1,000)."
+    ]
+  },
+  {
+    "id": "rep_12eco_008",
+    "chapterName": "Money and Banking",
+    "questionText": "Explain the four major functions of the Central Bank (RBI): (i) Currency Authority, (ii) Banker to the Government, (iii) Banker's Bank & Supervisor, and (iv) Lender of Last Resort.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Sole note issuer (except ₹1 note/coins), Govt's banker/agent/advisor, custodian of CRR & clearing house for banks, and emergency financial rescuer ('Lender of Last Resort').",
+    "explanationSteps": [
+      "Step 1: Currency Authority: RBI has the sole monopoly to issue currency notes in India (except ₹1 notes and coins issued by Ministry of Finance), ensuring uniformity and public faith.",
+      "Step 2: Banker to the Government: Maintains government accounts, manages public debt, buys/sells government securities, and advises on economic policy.",
+      "Step 3: Banker's Bank & Supervisor: Holds commercial banks' CRR reserves, operates clearing house facilities, and supervises banks through licensing and inspections.",
+      "Step 4: Lender of Last Resort: When a solvent commercial bank faces a temporary liquidity crisis and fails to get funds elsewhere, RBI lends against approved securities to save the banking system."
+    ]
+  },
+  {
+    "id": "rep_12eco_009",
+    "chapterName": "Money and Banking",
+    "questionText": "Explain how the RBI uses Quantitative and Qualitative credit control instruments (Repo Rate, Reverse Repo Rate, Open Market Operations, CRR/SLR, Margin Requirements) to control inflation (excess demand).",
+    "mathExpression": "Inflation Control: Raise Repo / CRR / SLR / Margin & SELL Govt Securities",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "To curb inflation, RBI INCREASES Repo Rate, Reverse Repo Rate, CRR, SLR, and Margin Requirements, and SELLS government securities (OMO) to soak up liquidity.",
+    "explanationSteps": [
+      "Step 1: Repo Rate & Bank Rate: RBI raises Repo Rate (rate at which banks borrow short-term from RBI), making commercial loans costlier and reducing credit demand.",
+      "Step 2: Open Market Operations (OMO): RBI SELLS government securities in the open market, pulling cash out of the economy and reducing banks' lending capacity.",
+      "Step 3: CRR & SLR: Raising Cash Reserve Ratio (kept with RBI) and Statutory Liquidity Ratio (kept with bank itself) shrinks banks' excess reserves and money multiplier.",
+      "Step 4: Margin Requirement (Qualitative): Raising the difference between collateral value and loan sanctioned discourages speculative borrowing."
+    ]
+  },
+  {
+    "id": "rep_12eco_010",
+    "chapterName": "Money and Banking",
+    "questionText": "Define Money Supply and state the components of the M₁ measure of money supply in India. Why is money supply a stock concept?",
+    "mathExpression": "M₁ = C + DD + OD",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Total money held by the public at a point of time (stock concept); M₁ = Currency & coins with public (C) + Net Demand Deposits with banks (DD) + Other Deposits with RBI (OD).",
+    "explanationSteps": [
+      "Step 1: Money Supply is the total stock of money held by the public (excluding government and banking system) at a particular point of time—hence it is a stock variable.",
+      "Step 2: M₁ = C + DD + OD (most liquid / narrow measure of money).",
+      "Step 3: C = Currency notes & coins held by public; DD = Net demand deposits (chequable) with commercial banks; OD = Other deposits held with RBI (by foreign banks/IMF)."
+    ]
+  },
+  {
+    "id": "rep_12eco_011",
+    "chapterName": "Money and Banking",
+    "questionText": "Differentiate between Repo Rate and Reverse Repo Rate, and between CRR and SLR.",
+    "mathExpression": "Repo: RBI lends to Banks | Reverse Repo: RBI borrows from Banks",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Repo = RBI lends short-term to banks; Reverse Repo = banks park surplus funds with RBI; CRR = % of NDTL kept as cash with RBI; SLR = % kept as liquid assets by bank itself.",
+    "explanationSteps": [
+      "Step 1: Repo Rate is the interest rate at which the Central Bank lends short-term funds to commercial banks against government securities.",
+      "Step 2: Reverse Repo Rate is the rate at which commercial banks park their surplus funds with the Central Bank (raising it incentivises banks to park funds with RBI instead of lending).",
+      "Step 3: CRR (Cash Reserve Ratio) is the mandatory fraction of deposits commercial banks keep in cash with RBI; SLR (Statutory Liquidity Ratio) is the fraction kept in liquid assets (cash/gold/approved securities) with themselves."
+    ]
+  },
+  {
+    "id": "rep_12eco_012",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "Explain the determination of Equilibrium Level of Income and Output using the (i) AD = AS approach and (ii) S = I approach. What happens if AD > AS or S > I?",
+    "mathExpression": "AD = C + I = Y (AS) | S = I (Ex-ante)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Equilibrium at ex-ante AD = AS (or S = I). If AD > AS (or I > S), unplanned inventory falls so firms raise output; if AD < AS (or S > I), unsold stocks pile up so firms cut output.",
+    "explanationSteps": [
+      "Step 1: Equilibrium occurs where planned Aggregate Demand (AD = C + I) equals planned Aggregate Supply (AS = Y), equivalently where planned Savings (S) = planned Investment (I).",
+      "Step 2: When AD > AS (equivalently I > S): Buyers plan to buy more than firms produce, causing unplanned inventory depletion; firms expand production and employment until AD = AS.",
+      "Step 3: When AD < AS (equivalently S > I): Planned spending falls short of output, causing unintended pile-up of unsold inventory; firms cut output and employment until AD = AS."
+    ]
+  },
+  {
+    "id": "rep_12eco_013",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "Explain the working of the Investment Multiplier (k) with a numerical example assuming ΔI = ₹1,000 Crore and MPC = 0.8. State the relationship between k, MPC, and MPS.",
+    "mathExpression": "k = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "k = 1/(1 - 0.8) = 5; ΔY = ₹5,000 Cr (direct relation with MPC, inverse relation with MPS).",
+    "explanationSteps": [
+      "Step 1: Investment Multiplier (k = ΔY / ΔI) measures how many times national income rises due to a given increase in autonomous investment, based on the principle that 'one person's expenditure is another's income'.",
+      "Step 2: With ΔI = ₹1,000 Cr and MPC = 0.8: Round 1 raises income by ₹1,000 Cr → ₹800 Cr spent (₹200 Cr saved) → Round 2 income rises ₹800 Cr → ₹640 Cr spent → Round 3 ₹640 Cr, continuing till ΔC → 0.",
+      "Step 3: Multiplier k = 1 / (1 - MPC) = 1 / 0.2 = 5 ⇒ Total ΔY = k × ΔI = 5 × ₹1,000 Cr = ₹5,000 Cr (Total ΔC = ₹4,000 Cr, Total ΔS = ₹1,000 Cr).",
+      "Step 4: Relationship: k is directly related to MPC (higher MPC → higher k) and inversely related to MPS (1 ≤ k ≤ ∞)."
+    ]
+  },
+  {
+    "id": "rep_12eco_014",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "In an economy, Consumption Function is C = 100 + 0.75Y and Autonomous Investment I = ₹200 Crore. Find: (i) Equilibrium level of Income, (ii) Consumption & Saving at equilibrium, and (iii) Break-even income.",
+    "mathExpression": "Y = C + I | Break-even: C = Y (S = 0)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Y = ₹1,200 Cr; (ii) C = ₹1,000 Cr, S = ₹200 Cr; (iii) Break-even Y = ₹400 Cr.",
+    "explanationSteps": [
+      "Step 1: At equilibrium Y = C + I ⇒ Y = 100 + 0.75Y + 200 ⇒ 0.25Y = 300 ⇒ Y = ₹1,200 Crore.",
+      "Step 2: Consumption at equilibrium C = 100 + 0.75(1,200) = 100 + 900 = ₹1,000 Crore.",
+      "Step 3: Saving at equilibrium S = Y - C = 1,200 - 1,000 = ₹200 Crore (verifies S = I).",
+      "Step 4: Break-even point (C = Y, S = 0): 100 + 0.75Y = Y ⇒ 0.25Y = 100 ⇒ Y = ₹400 Crore."
+    ]
+  },
+  {
+    "id": "rep_12eco_015",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "Explain the concepts of Excess Demand (Inflationary Gap) and Deficient Demand (Deflationary Gap) with their impact on output, employment, and price level. State two Fiscal Policy measures to correct each.",
+    "mathExpression": "Excess Demand: AD > AD_f (Inflationary Gap) | Deficient Demand: AD < AD_f (Deflationary Gap)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Excess demand raises only prices (output already at full employment); Deficient demand causes involuntary unemployment & falling prices; Fiscal tools: Govt spending (G) & Taxes (T).",
+    "explanationSteps": [
+      "Step 1: Excess Demand (Inflationary Gap): Planned AD exceeds AD required for full employment. Output & employment CANNOT rise further (resources fully employed), so general price level rises (inflation).",
+      "Step 2: Deficient Demand (Deflationary Gap): Planned AD falls short of full-employment AD, leading to unsold stock, involuntary unemployment, falling output, and deflation.",
+      "Step 3: Fiscal Measures for Excess Demand: DECREASE Government Expenditure (G) and INCREASE Taxes (T) to shrink disposable income.",
+      "Step 4: Fiscal Measures for Deficient Demand: INCREASE Government Expenditure (G) and DECREASE Taxes (T) to stimulate aggregate demand."
+    ]
+  },
+  {
+    "id": "rep_12eco_016",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "Derive the Saving Curve (S = -C̄ + (1 - b)Y) diagrammatically and algebraically from the Consumption Curve (C = C̄ + bY). Show that APC + APS = 1 and MPC + MPS = 1.",
+    "mathExpression": "APC + APS = 1 | MPC + MPS = 1 | S = -C̄ + (1 - b)Y",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "At Y = 0, S = -C̄; at break-even (C = Y), S = 0; Slope of S-curve = MPS = 1 - MPC; Proof: C + S = Y ⇒ divide by Y gives APC + APS = 1.",
+    "explanationSteps": [
+      "Step 1: Algebraic Derivation: S = Y - C = Y - (C̄ + bY) = -C̄ + (1 - b)Y (where -C̄ is autonomous dissaving and 1 - b = MPS).",
+      "Step 2: Graphical Steps: Mark -C̄ on negative Y-axis equal to C̄ on positive Y-axis; drop a perpendicular from break-even point (where C-line cuts 45° Y-line) to X-axis (where S = 0); join both points and extend.",
+      "Step 3: Identities: Since Y = C + S, dividing by Y yields C/Y + S/Y = 1 ⇒ APC + APS = 1. Similarly ΔY = ΔC + ΔS ⇒ ΔC/ΔY + ΔS/ΔY = 1 ⇒ MPC + MPS = 1."
+    ]
+  },
+  {
+    "id": "rep_12eco_017",
+    "chapterName": "Determination of Income and Employment",
+    "questionText": "Distinguish between: (i) Ex-ante and Ex-post Saving/Investment, (ii) Voluntary and Involuntary Unemployment, and (iii) Autonomous and Induced Investment.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Ex-ante = planned, Ex-post = actual realised; Involuntary = willing & able at prevailing wage yet no work; Autonomous investment is income-independent (horizontal line), Induced rises with income.",
+    "explanationSteps": [
+      "Step 1: Ex-ante vs Ex-post: Ex-ante refers to planned/intended values (equal only at equilibrium); Ex-post refers to actual realised values (always equal accounting identity).",
+      "Step 2: Voluntary vs Involuntary Unemployment: Voluntary means choosing not to work at existing wages; Involuntary means willing and able to work at prevailing wage yet unable to find work.",
+      "Step 3: Autonomous vs Induced Investment: Autonomous investment is independent of income/profit (mainly government welfare projects); Induced investment varies positively with income and profit expectations."
+    ]
+  },
+  {
+    "id": "rep_12eco_018",
+    "chapterName": "Government Budget and the Economy",
+    "questionText": "Explain the four major objectives of a Government Budget: (i) Reallocation of Resources, (ii) Reducing Inequalities in Income and Wealth, (iii) Economic Stability, and (iv) Management of Public Enterprises.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Reallocates via taxes/subsidies & public goods; redistributes income via progressive taxes & welfare; stabilises inflation/deflation; manages PSUs for public welfare.",
+    "explanationSteps": [
+      "Step 1: Reallocation of Resources: Uses heavy taxes to discourage harmful goods (liquor/tobacco), tax concessions/subsidies to encourage socially useful goods, and directly provides public goods (defence, roads).",
+      "Step 2: Reducing Income Inequalities: Taxes the rich progressively and spends revenue on subsidies, free education, and healthcare for the poor.",
+      "Step 3: Economic Stability: Uses surplus budget during inflation (curbs demand) and deficit budget during recession (boosts demand) to avoid business-cycle swings.",
+      "Step 4: Management of Public Enterprises: Runs natural monopolies (railways, power) for social welfare rather than pure profit."
+    ]
+  },
+  {
+    "id": "rep_12eco_019",
+    "chapterName": "Government Budget and the Economy",
+    "questionText": "Differentiate between Revenue Receipts & Capital Receipts, and Revenue Expenditure & Capital Expenditure with two examples each.",
+    "mathExpression": "Capital = Changes Asset/Liability | Revenue = Does NOT change Asset/Liability",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Revenue Receipts (tax/fees) neither create liability nor reduce assets; Capital Receipts (borrowings, disinvestment, loan recovery) do; Revenue Exp (salaries, interest, subsidies) vs Capital Exp (highways, loan repayment).",
+    "explanationSteps": [
+      "Step 1: Revenue Receipts neither create any liability nor reduce any asset (e.g., Income Tax, GST, PSU dividends, fines).",
+      "Step 2: Capital Receipts either create a liability (Borrowings) or reduce an asset (Disinvestment of PSUs, Recovery of loans).",
+      "Step 3: Revenue Expenditure neither creates an asset nor reduces any liability (e.g., Salaries, Pensions, Interest payments, Subsidies, Grants to states).",
+      "Step 4: Capital Expenditure either creates an asset (construction of metro/school, purchase of shares) or reduces a liability (repayment of loans)."
+    ]
+  },
+  {
+    "id": "rep_12eco_020",
+    "chapterName": "Government Budget and the Economy",
+    "questionText": "Define Revenue Deficit, Fiscal Deficit, and Primary Deficit with their formulas and implications. Calculate all three if: Revenue Exp ₹1,000 Cr, Revenue Receipts ₹800 Cr, Capital Exp ₹500 Cr, Non-debt Capital Receipts ₹200 Cr, Interest Payments ₹120 Cr.",
+    "mathExpression": "RD = RE - RR | FD = Total Exp - Total Receipts (excl. borrowings) | PD = FD - Interest",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Revenue Deficit = ₹200 Cr; Fiscal Deficit = ₹500 Cr (total borrowing need); Primary Deficit = ₹380 Cr.",
+    "explanationSteps": [
+      "Step 1: Revenue Deficit = Revenue Exp - Revenue Receipts = ₹1,000 - ₹800 = ₹200 Crore (indicates govt is dissaving / borrowing for routine consumption).",
+      "Step 2: Fiscal Deficit = (Revenue Exp + Capital Exp) - (Revenue Receipts + Non-debt Capital Receipts) = (1,000 + 500) - (800 + 200) = 1,500 - 1,000 = ₹500 Crore (indicates total borrowing requirement of govt).",
+      "Step 3: Primary Deficit = Fiscal Deficit - Interest Payments = ₹500 - ₹120 = ₹380 Crore (shows current-year borrowing excluding past interest burden)."
+    ]
+  },
+  {
+    "id": "rep_12eco_021",
+    "chapterName": "Government Budget and the Economy",
+    "questionText": "Differentiate between Direct Tax and Indirect Tax with two examples each.",
+    "mathExpression": "Direct: Burden CANNOT be shifted | Indirect: Burden CAN be shifted",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Direct tax impact & incidence fall on the same person (Income tax, Corporate tax — progressive); Indirect tax burden shifts to final buyer (GST, Customs duty — regressive).",
+    "explanationSteps": [
+      "Step 1: Incidence & Shifting: In Direct Taxes, liability to pay (impact) and actual burden (incidence) fall on the SAME person and cannot be shifted; in Indirect Taxes, burden is shifted onto final consumers.",
+      "Step 2: Nature: Direct taxes are generally progressive (rate rises with income); Indirect taxes are generally proportional/regressive.",
+      "Step 3: Examples: Direct → Income Tax, Corporate Tax, Capital Gains Tax; Indirect → Goods and Services Tax (GST), Customs Duty."
+    ]
+  },
+  {
+    "id": "rep_12eco_022",
+    "chapterName": "Balance of Payments and Foreign Exchange Rate",
+    "questionText": "Distinguish between Balance of Trade (BOT) and Balance of Payments (BOP), and between Current Account and Capital Account of BOP.",
+    "mathExpression": "BOT = Visible Exports - Visible Imports | BOP = Current A/c + Capital A/c",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "BOT covers only visible goods (narrow); BOP covers all economic transactions (goods, services, transfers, capital); Current A/c doesn't alter assets/liabilities, Capital A/c does (FDI, FII, borrowings).",
+    "explanationSteps": [
+      "Step 1: BOT vs BOP: BOT is the difference between exports and imports of visible goods only (narrow concept; can be surplus/deficit); BOP records ALL economic transactions between residents and the rest of the world (always balances in accounting sense).",
+      "Step 2: Current Account: Records transactions that do NOT affect asset/liability status — Export/Import of goods (visibles), services (invisibles like IT/shipping), factor income, and unilateral transfers (remittances).",
+      "Step 3: Capital Account: Records transactions that CHANGE assets or liabilities of residents/government — Foreign Investments (FDI & FII), External Borrowings/Lending, and Official Reserve changes."
+    ]
+  },
+  {
+    "id": "rep_12eco_023",
+    "chapterName": "Balance of Payments and Foreign Exchange Rate",
+    "questionText": "Differentiate between Autonomous Items ('above the line') and Accommodating Items ('below the line') in the Balance of Payments.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Autonomous items are profit-motivated and cause BOP surplus/deficit (both Current & Capital A/c); Accommodating items are undertaken by RBI/Govt strictly to restore BOP balance (Capital A/c only).",
+    "explanationSteps": [
+      "Step 1: Motive: Autonomous transactions are undertaken for economic/profit motives independent of BOP status; Accommodating transactions are undertaken strictly to cover a BOP deficit or absorb a surplus.",
+      "Step 2: Account & Label: Autonomous items appear in BOTH Current and Capital accounts ('above the line items'); Accommodating items occur ONLY in the Capital Account ('below the line items', e.g., IMF loans, forex reserve drawdown).",
+      "Step 3: Impact: Autonomous items determine whether BOP is in surplus or deficit; Accommodating items bring accounting BOP back to zero."
+    ]
+  },
+  {
+    "id": "rep_12eco_024",
+    "chapterName": "Balance of Payments and Foreign Exchange Rate",
+    "questionText": "Differentiate between Depreciation and Devaluation of domestic currency. Explain the impact of Rupee Depreciation on India's Exports and Imports.",
+    "mathExpression": "$1 = ₹80 → $1 = ₹85 (Rupee Depreciation) ⇒ Exports ↑, Imports ↓",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Depreciation is market-driven (flexible rate); Devaluation is govt/RBI-decreed (fixed rate); Rupee depreciation makes Indian exports cheaper (Exports rise) and foreign imports costlier (Imports fall).",
+    "explanationSteps": [
+      "Step 1: Depreciation: Fall in domestic currency value caused by market forces of demand and supply under a Flexible Exchange Rate system (e.g., $1 rises from ₹80 to ₹85).",
+      "Step 2: Devaluation: Deliberate reduction in domestic currency value by the Government/Central Bank under a Fixed Exchange Rate system.",
+      "Step 3: Impact on Exports: Foreigners can now buy more Indian goods per dollar, making Indian exports cheaper and boosting Exports.",
+      "Step 4: Impact on Imports: Indians must pay more rupees per dollar, making foreign goods costlier and reducing Imports."
+    ]
+  },
+  {
+    "id": "rep_12eco_025",
+    "chapterName": "Balance of Payments and Foreign Exchange Rate",
+    "questionText": "What is Managed Floating Exchange Rate ('Dirty Floating')? State three sources of Demand for Foreign Exchange and three sources of Supply of Foreign Exchange.",
+    "mathExpression": "Managed Floating = Flexible Market Rate + RBI Intervention to curb volatility",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Hybrid system where market determines rate but RBI buys/sells forex to prevent extreme swings; Demand: imports, tourism abroad, FDI abroad; Supply: exports, foreign tourists, FDI/remittances into India.",
+    "explanationSteps": [
+      "Step 1: Managed Floating: Exchange rate is determined mainly by market demand and supply, but the Central Bank (RBI) intervenes by buying/selling foreign currency whenever exchange rate volatility exceeds desired limits.",
+      "Step 2: Sources of Demand for Forex: Imports of goods/services, Indian tourists/students travelling abroad, gifts/grants sent abroad, and direct investments abroad.",
+      "Step 3: Sources of Supply of Forex: Exports of goods/services, foreign tourists visiting India, inward FDI/FII, and remittances from NRIs."
+    ]
+  },
+  {
+    "id": "rep_12eco_026",
+    "chapterName": "Indian Economy on the Eve of Independence",
+    "questionText": "Explain the main causes of agricultural stagnation in India during British colonial rule (Zamindari system, commercialisation, low technology).",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Exploitative Zamindari land tenure, forced commercialisation (indigo/cotton over food crops), lack of irrigation/fertilisers, and partition impact.",
+    "explanationSteps": [
+      "Step 1: Exploitative Land Settlement (Zamindari System): Zamindars collected fixed lagaan regardless of farmer distress and invested zero money in improving land productivity.",
+      "Step 2: Commercialisation of Agriculture: Farmers were forced to shift from food crops to cash crops (indigo, cotton, jute) needed by British textile mills, triggering frequent famines.",
+      "Step 3: Low Level of Productivity & Lack of Investment: Dismal irrigation facilities, negligible use of fertilisers, and outdated tools kept yields stagnant despite ~72% workforce dependence on agriculture."
+    ]
+  },
+  {
+    "id": "rep_12eco_027",
+    "chapterName": "Indian Economy on the Eve of Independence",
+    "questionText": "What was the two-fold motive behind the systematic de-industrialisation of India by the British colonial government? State the demographic profile of India in 1947.",
+    "mathExpression": "1921 = Year of Great Divide | Literacy < 16% | IMR ≈ 218/1000 | Life Expectancy ≈ 32–44 yrs",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Two-fold motive: turn India into a cheap exporter of raw materials for Britain AND a sprawling captive market for British manufactured goods; high IMR (~218), low literacy (<16%), low life expectancy.",
+    "explanationSteps": [
+      "Step 1: Motive 1: Reduce India to a mere exporter of cheap raw materials (cotton, jute, indigo) to feed booming modern British industries.",
+      "Step 2: Motive 2: Turn India into a vast captive market for British finished machine-made goods via discriminatory tariff policy (duty-free British imports, heavy duties on Indian handicrafts).",
+      "Step 3: Demographic Profile (Eve of Independence): Year of Great Divide = 1921; overall literacy < 16% (female ~7%); Infant Mortality Rate ~218 per 1,000; Life Expectancy just ~32–44 years."
+    ]
+  },
+  {
+    "id": "rep_12eco_028",
+    "chapterName": "Indian Economy on the Eve of Independence",
+    "questionText": "'Drain of Indian Wealth' and British Infrastructure: Explain what is meant by 'Drain of Wealth' during colonial rule and the real British motive behind introducing Railways in 1850.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Export surplus financed British war/administrative costs instead of gold inflows into India; Railways were built mainly for British troop movement and transporting raw materials to ports.",
+    "explanationSteps": [
+      "Step 1: Drain of Wealth: India generated a large export surplus under British rule, yet instead of bringing gold/silver into India, it was used to pay British administrative offices in Britain, colonial wars, and invisible imports.",
+      "Step 2: Real Motive for Railways (introduced 1850): Built primarily to mobilize British army troops quickly and carry raw materials from interiors to ports for export to Britain.",
+      "Step 3: Unintended Positive Impact: Railways broke geographical/cultural barriers and fostered commercialisation, though benefits accrued mostly to Britain."
+    ]
+  },
+  {
+    "id": "rep_12eco_029",
+    "chapterName": "Indian Economy (1950-1990)",
+    "questionText": "Explain the four long-term goals of India's Five-Year Plans: Growth, Modernisation, Self-Reliance, and Equity.",
+    "mathExpression": "GEMS: Growth | Equity | Modernisation | Self-Reliance",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Growth (higher GDP), Modernisation (new tech + social outlook like gender equality), Self-Reliance (avoiding import dependence on essentials), Equity (ensuring benefits reach the poor).",
+    "explanationSteps": [
+      "Step 1: Growth: Steady increase in the country's capacity to produce goods and services (GDP growth).",
+      "Step 2: Modernisation: Adoption of new production technology AND progressive change in social outlook (e.g., recognising equal rights and workplace participation for women).",
+      "Step 3: Self-Reliance: Avoiding imports of goods (especially food) that could be produced domestically to protect national sovereignty from foreign political interference.",
+      "Step 4: Equity: Ensuring economic prosperity reaches the poorest sections—food, housing, education, and healthcare for all—reducing wealth concentration."
+    ]
+  },
+  {
+    "id": "rep_12eco_030",
+    "chapterName": "Indian Economy (1950-1990)",
+    "questionText": "Evaluate the achievements and limitations of the Green Revolution in India. Explain the debate over agricultural subsidies.",
+    "mathExpression": "HYV Seeds + Assured Irrigation + Chemical Fertilisers (Mid-1960s)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Achieved food self-sufficiency, marketed surplus & buffer stocks; Limited initially to wheat/rice in Punjab/Haryana/AP/TN & widened rich-poor gap; Subsidies support poor farmers but strain fiscal budgets.",
+    "explanationSteps": [
+      "Step 1: Achievements: Massive surge in wheat & rice output ended food-import dependence (PL-480), created large marketed surplus lowering foodgrain prices for the poor, and enabled government buffer stocks.",
+      "Step 2: Limitations: Initially confined to prosperous states (Punjab, Andhra Pradesh, Tamil Nadu) and wheat/rice crops, increasing regional and income inequalities and pest vulnerability.",
+      "Step 3: Subsidy Debate — For: Farming is risky and most Indian farmers are poor, so subsidies encourage adoption of modern technology. Against: Huge fiscal burden and benefits often disproportionately accrue to rich farmers and fertiliser firms."
+    ]
+  },
+  {
+    "id": "rep_12eco_031",
+    "chapterName": "Indian Economy (1950-1990)",
+    "questionText": "Explain the key features of the Industrial Policy Resolution (IPR) 1956 and the role of Small-Scale Industries (SSI — Karve Committee 1955).",
+    "mathExpression": "IPR 1956: Schedule A (17 PSU) | Schedule B (12 Mixed) | Schedule C (Private w/ Licence)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "IPR 1956 classified industries into 3 schedules giving commanding heights to Public Sector & introducing industrial licensing; SSIs are labour-intensive and promote rural employment.",
+    "explanationSteps": [
+      "Step 1: Three-Fold Classification (IPR 1956): Schedule A (17 exclusively state-owned industries), Schedule B (12 progressively state-owned where private sector supplements), Schedule C (remaining private sector controlled via licensing).",
+      "Step 2: Industrial Licensing: Required to set up or expand private units, used to encourage units in backward regions via tax concessions and cheaper power.",
+      "Step 3: Small-Scale Industries (Karve Committee, 1955): More labour-intensive than large industries, generating mass employment; protected by product reservation and lower excise duties/bank interest."
+    ]
+  },
+  {
+    "id": "rep_12eco_032",
+    "chapterName": "Indian Economy (1950-1990)",
+    "questionText": "What is Import Substitution (Inward-Looking Trade Strategy)? Explain how Tariffs and Quotas were used to protect domestic industries during 1950–1990.",
+    "mathExpression": "Tariffs = Tax on imports | Quotas = Physical limit on import quantity",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Replacing imports with domestic production using Tariffs (making imports expensive) and Quotas (capping import quantities) to shield infant Indian industries.",
+    "explanationSteps": [
+      "Step 1: Import Substitution aimed at replacing foreign imports with domestically manufactured goods to conserve forex and nurture infant Indian industries.",
+      "Step 2: Tariffs: Heavy taxes imposed on imported goods, making them more expensive and discouraging their consumption.",
+      "Step 3: Quotas: Quantitative ceilings specifying the maximum volume of a commodity permitted to be imported; however, prolonged protection reduced quality incentives."
+    ]
+  },
+  {
+    "id": "rep_12eco_033",
+    "chapterName": "Economic Reforms Since 1991",
+    "questionText": "Why were Economic Reforms (LPG Policy) introduced in India in 1991? Explain the main Liberalisation reforms in the Industrial and Financial sectors.",
+    "mathExpression": "1991 Crisis: Forex < 2 weeks' imports | High Fiscal Deficit & Inflation (~17%)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Triggered by BoP/forex crisis (< 2 weeks' reserves), mounting fiscal deficit, high inflation & IMF/World Bank loan conditions; Liberalisation abolished licensing (except 5 industries) and shifted RBI from regulator to facilitator.",
+    "explanationSteps": [
+      "Step 1: Causes of 1991 Crisis: Severe BoP crisis with forex reserves barely enough for 2 weeks of imports, mounting fiscal deficit, inefficient PSUs, high inflation, and Gulf War oil shock → India approached World Bank & IMF for a $7 billion loan.",
+      "Step 2: Industrial Liberalisation: Abolished industrial licensing for almost all products (except alcohol, cigarettes, hazardous chemicals, industrial explosives, electronics/aerospace/drugs), contracted public-sector monopoly, and de-reserved many SSI goods.",
+      "Step 3: Financial Sector Liberalisation: Shifted RBI's role from 'regulator' to 'facilitator', allowed private and foreign banks, raised FII investment limits, and freed banks to set up branches and determine interest rates."
+    ]
+  },
+  {
+    "id": "rep_12eco_034",
+    "chapterName": "Economic Reforms Since 1991",
+    "questionText": "Explain Privatisation (including Disinvestment and Navratna/Maharatna policy) and why India has emerged as a favoured destination for Global Outsourcing.",
+    "mathExpression": "Disinvestment = Selling part of PSU equity to public/private sector",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Privatisation transfers PSU ownership/management via disinvestment or outright sale; India leads outsourcing due to low wage rates and abundant skilled, English-speaking IT/professional manpower.",
+    "explanationSteps": [
+      "Step 1: Privatisation: Shedding government ownership or management of public enterprises either by outright sale or Disinvestment (selling part of PSU equity to improve financial discipline and modernisation).",
+      "Step 2: Navratna / Maharatna Status: Profitable PSUs (like IOCL, BHEL, ONGC, NTPC) were granted greater managerial and operational autonomy to compete globally.",
+      "Step 3: Outsourcing (BPO, KPO, IT, medical transcription): MNCs outsource services to India because of low wage rates combined with a vast pool of skilled, educated, English-speaking professionals and strong telecom infrastructure."
+    ]
+  },
+  {
+    "id": "rep_12eco_035",
+    "chapterName": "Economic Reforms Since 1991",
+    "questionText": "Critically evaluate the impact of LPG Reforms (1991) on Indian Agriculture and Industrial Growth.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "GDP and forex reserves surged (service-led), but agriculture slowed due to falling public investment/subsidy cuts & export-crop shift; industry faced cheap imports and inadequate infrastructure.",
+    "explanationSteps": [
+      "Step 1: Positive Gains: Rapid GDP growth (driven mainly by services), massive rise in FDI and foreign exchange reserves, and control of inflation.",
+      "Step 2: Adverse Impact on Agriculture: Sharp fall in public investment in rural infrastructure (irrigation, power, roads), removal of fertiliser subsidies raising production costs, and export-oriented cash-crop shift driving up domestic food prices.",
+      "Step 3: Mixed Industrial Impact: Domestic industries struggled against cheaper imports, insufficient power/transport infrastructure, and non-tariff barriers in developed markets."
+    ]
+  },
+  {
+    "id": "rep_12eco_036",
+    "chapterName": "Economic Reforms Since 1991",
+    "questionText": "What is GST (Goods and Services Tax, 2017)? State three key benefits of GST and distinguish between Bilateral and Multilateral trade under WTO.",
+    "mathExpression": "GST = 'One Nation, One Tax, One Market' (Destination-based indirect tax)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "GST subsumed multiple indirect taxes to eliminate cascading ('tax on tax'), create a unified national market, and boost tax compliance; Bilateral = 2 nations, Multilateral = >2 nations (WTO).",
+    "explanationSteps": [
+      "Step 1: GST (implemented July 2017): A single comprehensive destination-based indirect tax subsuming VAT, excise duty, and service tax.",
+      "Step 2: Benefits: Eliminates cascading effect ('tax on tax') via Input Tax Credit, creates a unified common national market, reduces logistics delays, and expands tax compliance.",
+      "Step 3: WTO (founded 1995 replacing GATT): Promotes rule-based Multilateral trade (among many nations) alongside Bilateral trade (between two nations) by lowering tariff and non-tariff barriers."
+    ]
+  },
+  {
+    "id": "rep_12eco_037",
+    "chapterName": "Human Capital Formation in India",
+    "questionText": "Explain the five main sources of Human Capital Formation and differentiate between Human Capital and Human Development.",
+    "mathExpression": "Sources: Education | Health | On-the-Job Training | Migration | Information",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Sources: Education, Health, On-the-job training, Migration, and Information; Human Capital treats education/health as a MEANS to boost productivity, Human Development treats them as an END in themselves.",
+    "explanationSteps": [
+      "Step 1: Five Sources: (i) Expenditure on Education (skills & earning capacity), (ii) Expenditure on Health (preventive, curative, social medicine), (iii) On-the-job Training, (iv) Migration (higher-paying jobs), and (v) Information (job/education market awareness).",
+      "Step 2: Human Capital: Narrow concept viewing education and health purely as a MEANS to increase labour productivity and national income.",
+      "Step 3: Human Development: Broader concept viewing education and health as integral to human well-being (an END in themselves), valuable even if they do not raise measurable productivity."
+    ]
+  },
+  {
+    "id": "rep_12eco_038",
+    "chapterName": "Human Capital Formation in India",
+    "questionText": "Differentiate between Physical Capital and Human Capital (four points). State three major problems facing Human Capital Formation in India.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Physical capital is tangible, separable from owner, and depreciates only by wear/tear; Human capital is intangible, inseparable from owner, and generates social benefits; Problems: rising population, brain drain, low academic standards.",
+    "explanationSteps": [
+      "Step 1: Physical Capital (machinery/buildings): Tangible, easily sold in market, separable from its owner, creates mainly private benefits.",
+      "Step 2: Human Capital (skills/knowledge): Intangible, inseparable from its owner, cannot be sold (only its services are hired), and creates both private and positive social benefits.",
+      "Step 3: Problems in India: Rapid population growth diluting per-head quality, Brain Drain (emigration of skilled professionals), insufficient on-the-job training in agriculture, and regional/gender disparities in education."
+    ]
+  },
+  {
+    "id": "rep_12eco_039",
+    "chapterName": "Human Capital Formation in India",
+    "questionText": "Why is government intervention essential in the education and health sectors in India? Mention the regulatory bodies in India for education and health.",
+    "mathExpression": "NCERT | UGC | AICTE | ICMR",
+    "years": [
+      2019,
+      2021,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Huge irreversible expenditure, lack of consumer information (risk of private monopoly exploitation), and inability of the poor to pay justify govt provision; Bodies: NCERT, UGC, AICTE, ICMR.",
+    "explanationSteps": [
+      "Step 1: Education and health have long-term, largely irreversible impacts, and individual consumers lack complete technical information about service quality.",
+      "Step 2: Without regulation, private providers can acquire monopoly power and exploit citizens with exorbitant fees.",
+      "Step 3: A large section of India lives below the poverty line and needs free/subsidised public schools and hospitals. Key bodies: NCERT (school), UGC (universities), AICTE (technical), ICMR (health)."
+    ]
+  },
+  {
+    "id": "rep_12eco_040",
+    "chapterName": "Rural Development",
+    "questionText": "Explain the four measures initiated by the Government of India to improve Agricultural Marketing. Also explain the role of NABARD and Self-Help Groups (Micro-credit) in rural credit.",
+    "mathExpression": "Regulated Markets | Physical Infrastructure | Cooperative Marketing | Policy Instruments (MSP/Buffer/PDS)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "4 measures: Regulated markets, Physical infrastructure (roads/cold storage), Cooperative marketing (e.g., Amul), and MSP/Buffer stock/PDS; NABARD (1982) is apex rural credit body.",
+    "explanationSteps": [
+      "Step 1: Agricultural Marketing Measures: (i) Regulated markets for transparent, orderly trading, (ii) Physical infrastructure (roads, railways, warehouses, cold storages), (iii) Cooperative marketing for fair prices (e.g., Gujarat milk cooperatives), and (iv) Policy instruments (MSP, FCI buffer stocks, PDS).",
+      "Step 2: Alternate emerging channels: Farmers' markets like Apni Mandi (Punjab/Haryana), Rythu Bazars (AP/Telangana), Uzhavar Sandies (Tamil Nadu), and contract farming.",
+      "Step 3: Rural Credit: NABARD (set up 1982) coordinates all institutional rural credit agencies; SHGs fill gaps in formal banking by providing collateral-free micro-credit at reasonable rates, empowering rural women."
+    ]
+  },
+  {
+    "id": "rep_12eco_041",
+    "chapterName": "Rural Development",
+    "questionText": "Why is Agricultural Diversification essential for sustainable livelihoods in rural India? Explain the role of Animal Husbandry (Operation Flood), Fisheries, and Horticulture.",
+    "mathExpression": "Operation Flood (1970) → White Revolution | Horticulture → Golden Revolution (1991–2003)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Reduces risk of monsoon-dependent single-crop farming and creates non-farm income during Rabi off-season via dairying (Operation Flood), fisheries, and horticulture (Golden Revolution).",
+    "explanationSteps": [
+      "Step 1: Diversification has two aspects: change in cropping pattern AND shift of workforce from crop farming to allied non-farm activities to reduce monsoon risk and provide year-round employment.",
+      "Step 2: Animal Husbandry & Operation Flood: Provides alternate livelihood to >70 million small farmers; Operation Flood (Gujarat milk cooperative model) multiplied India's milk production tenfold.",
+      "Step 3: Horticulture (Golden Revolution, 1991–2003) made India a world leader in fruits, vegetables, and spices; Fisheries contributes ~0.9% of GDP supporting coastal/inland communities."
+    ]
+  },
+  {
+    "id": "rep_12eco_042",
+    "chapterName": "Rural Development",
+    "questionText": "What is Organic Farming? State three benefits and three limitations of adopting organic farming in India.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Eco-friendly farming restoring ecological balance without synthetic chemicals; Benefits: cheaper local inputs, export income, pesticide-free nutritious food, labour-intensive; Limitations: lower initial yields, shorter shelf life, marketing gaps.",
+    "explanationSteps": [
+      "Step 1: Organic farming is a whole system of farming that restores, maintains, and enhances ecological balance by replacing costly chemical fertilisers/pesticides with locally produced organic inputs.",
+      "Step 2: Benefits: Generates export income due to high global demand, yields healthier pesticide-free food, uses eco-friendly sustainable practices, and requires more labour (suited to India).",
+      "Step 3: Limitations: Lower yields in initial transition years compared to modern farming, shorter shelf life of organic produce, limited off-season crop choice, and inadequate awareness/marketing infrastructure."
+    ]
+  },
+  {
+    "id": "rep_12eco_043",
+    "chapterName": "Employment: Growth, Informalisation and Other Issues",
+    "questionText": "What is 'Jobless Growth' and 'Casualisation / Informalisation of Workforce' in India? Why are fewer women found in regular salaried employment?",
+    "mathExpression": "Worker-Population Ratio = (Total Workers / Total Population) × 100",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Jobless growth = GDP rises without matching employment growth; Informalisation = rising share of workers in unorganised/informal sector (>90% of Indian workforce) lacking social security.",
+    "explanationSteps": [
+      "Step 1: Jobless Growth: A phenomenon where the economy produces more goods and services (GDP grows rapidly) primarily through capital-intensive technology without generating proportionate employment opportunities.",
+      "Step 2: Casualisation & Informalisation: Rising proportion of casually hired workers and informal sector workers (enterprises with <10 hired workers) who lack regular income, trade unions, and social security benefits.",
+      "Step 3: Lower female share in regular salaried jobs: Regular salaried jobs require higher skills/literacy and mobility, where women still face educational barriers, domestic responsibilities, and safety constraints."
+    ]
+  },
+  {
+    "id": "rep_12eco_044",
+    "chapterName": "Employment: Growth, Informalisation and Other Issues",
+    "questionText": "Why is the Worker-Population Ratio (WPR) higher in rural areas than in urban areas in India, despite higher incomes in cities?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Rural people have limited resources/education so they cannot stay idle and take up low-paying farm jobs early, whereas urban families spend longer in education and look for specific suitable jobs.",
+    "explanationSteps": [
+      "Step 1: Limited Education Access: Rural youth often drop out earlier and join the labour market at a younger age, whereas urban youth stay longer in colleges/skill institutes.",
+      "Step 2: Economic Compulsion: Due to lower income levels in villages, people cannot afford to remain unemployed and accept whatever farm/casual work is available.",
+      "Step 3: Female Participation: Rural women actively participate in family farming and allied activities, whereas higher urban family incomes discourage women from taking low-paid jobs."
+    ]
+  },
+  {
+    "id": "rep_12eco_045",
+    "chapterName": "Employment: Growth, Informalisation and Other Issues",
+    "questionText": "Differentiate between Disguised Unemployment, Seasonal Unemployment, and Open Unemployment in India with examples.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Disguised: marginal productivity of extra workers is zero (agriculture); Seasonal: jobless during off-season months; Open: able and willing to work at prevailing wages yet visibly without work.",
+    "explanationSteps": [
+      "Step 1: Disguised Unemployment: More people are engaged on a farm than needed (e.g., 6 family members working a plot needing only 3); removing extra workers does not reduce output.",
+      "Step 2: Seasonal Unemployment: Workers find work only during sowing/harvesting seasons or tourist seasons and remain idle during off-season months.",
+      "Step 3: Open Unemployment: Workers are willing and able to work at prevailing wage rates, actively seek employment, yet fail to find any job."
+    ]
+  },
+  {
+    "id": "rep_12eco_046",
+    "chapterName": "Environment and Sustainable Development",
+    "questionText": "Explain the four functions of the Environment. What is meant by 'Carrying Capacity' and 'Absorptive Capacity', and how does reversing supply-demand relationship cause an environmental crisis?",
+    "mathExpression": "Crisis when: Extraction > Regeneration OR Waste > Absorptive Capacity",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Functions: supplies resources, assimilates waste, sustains life, provides aesthetic services; Crisis arises when extraction exceeds regeneration (Carrying Capacity) and waste exceeds Absorptive Capacity.",
+    "explanationSteps": [
+      "Step 1: Four Functions: (i) Supplies renewable & non-renewable resources, (ii) Assimilates waste, (iii) Sustains life via biodiversity, (iv) Provides aesthetic services (scenery).",
+      "Step 2: Carrying Capacity means resource extraction stays below regeneration rate AND waste stays within environment's Absorptive Capacity (ability to absorb degradation).",
+      "Step 3: Supply-Demand Reversal: Earlier, demand for environmental resources was far less than supply; today, population explosion and industrial consumption have pushed demand far beyond regenerative supply, triggering an environmental crisis."
+    ]
+  },
+  {
+    "id": "rep_12eco_047",
+    "chapterName": "Environment and Sustainable Development",
+    "questionText": "Define Sustainable Development (Brundtland Commission) and explain any five strategies for achieving sustainable development in India.",
+    "mathExpression": "CNG | Solar/Wind | LPG/Gobar Gas | Mini-Hydel | Traditional Knowledge | Biocomposting",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Development meeting present needs without compromising future generations' needs; Strategies: Non-conventional energy (wind/solar), LPG/Gobar gas, CNG in cities, mini-hydel plants, traditional practices (AYUSH), biocomposting.",
+    "explanationSteps": [
+      "Step 1: Definition: Development that meets the needs of the present generation without compromising the ability of future generations to meet their own needs.",
+      "Step 2: Clean Energy & Fuels: Shift from thermal coal to Wind Power and Solar Power (photovoltaic cells), use CNG in urban public transport, and promote LPG/Gobar gas in rural homes.",
+      "Step 3: Mini-Hydel Plants: Environment-friendly small turbines on mountain streams generate local electricity without huge dams or displacement.",
+      "Step 4: Traditional Knowledge & Biocomposting: Revive eco-friendly traditional healthcare (AYUSH), organic biocomposting, and neem-based biopest control."
+    ]
+  },
+  {
+    "id": "rep_12eco_048",
+    "chapterName": "Environment and Sustainable Development",
+    "questionText": "Explain how India faces a 'dichotomy of environmental threat' (poverty-induced degradation vs affluence-induced pollution) and state four causes of land degradation in India.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Poverty causes deforestation/fuelwood cutting; Affluence causes industrial/vehicular pollution; Land degradation causes: deforestation, shifting cultivation, overgrazing, excess agro-chemicals, over-extraction of groundwater.",
+    "explanationSteps": [
+      "Step 1: Poverty-Induced Threat: Poor rural households depend on cutting trees for fuelwood and overgrazing pastures for survival, accelerating deforestation and soil erosion.",
+      "Step 2: Affluence-Induced Threat: Rapid industrialisation, rising luxury consumption, and expanding vehicular transport in affluent urban centres emit toxic air/water pollutants.",
+      "Step 3: Causes of Land Degradation: Loss of vegetation due to deforestation, unsustainable fuelwood/fodder extraction, shifting cultivation, improper crop rotation, and indiscriminate use of chemical fertilisers/pesticides."
+    ]
+  },
+  {
+    "id": "rep_12eco_049",
+    "chapterName": "Comparative Development Experiences of India and its Neighbours",
+    "questionText": "Explain China's Great Leap Forward (GLF, 1958), Commune System, One-Child Norm (late 1970s), and 1978 Dual Pricing Reforms. Why did China achieve much faster growth than India and Pakistan?",
+    "mathExpression": "China Reforms: 1978 | Pakistan: 1988 | India: 1991",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "GLF pushed massive industrialisation (backyard steel furnaces) & collective farming (Communes); One-Child norm slowed population growth; 1978 reforms (Dual Pricing + SEZs) + pre-reform land/health/education base drove China's lead.",
+    "explanationSteps": [
+      "Step 1: Great Leap Forward (1958): Aimed to industrialise China massively (backyard steel furnaces) while rural Communes practiced collective farming.",
+      "Step 2: One-Child Norm (late 1970s): Sharply reduced China's population growth rate (though later creating an ageing population, prompting reversal in 2016).",
+      "Step 3: 1978 Reforms & Dual Pricing: Introduced market reforms in phases—farmers/firms sold fixed quantities at govt-fixed prices and the rest at market prices; Special Economic Zones (SEZs) attracted huge FDI.",
+      "Step 4: Why China Led: Strong pre-reform foundation in rural land reforms, basic healthcare, universal literacy, and decentralisation allowed 1978 reforms to spark rapid manufacturing-led growth."
+    ]
+  },
+  {
+    "id": "rep_12eco_050",
+    "chapterName": "Comparative Development Experiences of India and its Neighbours",
+    "questionText": "Compare the sectoral contribution to GDP & employment and Human Development Indicators (HDI) of India, China, and Pakistan. Why did Pakistan's economy slow down after the late 1980s?",
+    "mathExpression": "HDI Rank Order: China (Best) > India > Pakistan",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "China moved from agriculture to manufacturing then services; India & Pakistan jumped straight to services; China leads on HDI (life expectancy, literacy, IMR); Pakistan slowed due to political instability, debt, and remittance/weather reliance.",
+    "explanationSteps": [
+      "Step 1: Structural Transformation: China followed the classic path (Agriculture → Manufacturing → Services), whereas India and Pakistan shifted directly from Agriculture to the Service sector as the top GDP driver.",
+      "Step 2: Human Development Indicators: China outperforms both India and Pakistan in HDI rank, life expectancy, adult literacy, lower infant/maternal mortality, and poverty reduction; India outperforms Pakistan on most health, education, and sanitation metrics (except lower poverty line share historically).",
+      "Step 3: Causes of Pakistan's Slowdown: Agricultural growth depended on good harvests rather than institutional reform, over-reliance on foreign loans and volatile remittances, and persistent political instability."
+    ]
+  }
+]

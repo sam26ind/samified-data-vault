@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "rep_12m_001",
+    "chapterName": "Relations and Functions",
+    "questionText": "Show that the relation R in the set A = {x ∈ Z : 0 ≤ x ≤ 12}, given by R = {(a, b) : |a - b| is a multiple of 4}, is an equivalence relation. Find the set of all elements related to 1.",
+    "mathExpression": "|a - b| = 4k",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Equivalence relation (Proved); Equivalence class [1] = {1, 5, 9}.",
+    "explanationSteps": [
+      "Step 1: Reflexive: For every a ∈ A, |a - a| = 0, which is a multiple of 4 ⇒ (a, a) ∈ R.",
+      "Step 2: Symmetric: If (a, b) ∈ R, |a - b| is a multiple of 4 ⇒ |b - a| = |a - b| is also a multiple of 4 ⇒ (b, a) ∈ R.",
+      "Step 3: Transitive: If |a - b| = 4m and |b - c| = 4n, then a - c = (a - b) + (b - c) = 4(±m ± n), a multiple of 4 ⇒ (a, c) ∈ R. Hence R is an equivalence relation.",
+      "Step 4: Elements related to 1 satisfy |x - 1| = 4k in [0, 12] ⇒ x ∈ {1, 5, 9}."
+    ]
+  },
+  {
+    "id": "rep_12m_002",
+    "chapterName": "Relations and Functions",
+    "questionText": "Let R be a relation on N × N defined by (a, b) R (c, d) ⇔ a + d = b + c. Prove that R is an equivalence relation.",
+    "mathExpression": "(a, b) R (c, d) ⇔ a + d = b + c",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "R is reflexive, symmetric, and transitive, hence an equivalence relation.",
+    "explanationSteps": [
+      "Step 1: Reflexive: For all (a, b) ∈ N × N, a + b = b + a ⇒ (a, b) R (a, b).",
+      "Step 2: Symmetric: If (a, b) R (c, d), then a + d = b + c ⇒ c + b = d + a ⇒ (c, d) R (a, b).",
+      "Step 3: Transitive: If (a, b) R (c, d) and (c, d) R (e, f), then a + d = b + c and c + f = d + e.",
+      "Step 4: Adding both equations: a + d + c + f = b + c + d + e ⇒ a + f = b + e ⇒ (a, b) R (e, f). Hence R is an equivalence relation."
+    ]
+  },
+  {
+    "id": "rep_12m_003",
+    "chapterName": "Relations and Functions",
+    "questionText": "Let A = R - {3} and B = R - {1}. Consider the function f : A → B defined by f(x) = (x - 2) / (x - 3). Show that f is one-one and onto (bijective).",
+    "mathExpression": "f(x) = (x - 2) / (x - 3)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "f is bijective (one-one and onto).",
+    "explanationSteps": [
+      "Step 1: One-one (Injective): Let f(x₁) = f(x₂) ⇒ (x₁ - 2)/(x₁ - 3) = (x₂ - 2)/(x₂ - 3).",
+      "Step 2: Cross-multiplying: x₁x₂ - 3x₁ - 2x₂ + 6 = x₁x₂ - 2x₁ - 3x₂ + 6 ⇒ -x₁ = -x₂ ⇒ x₁ = x₂. Hence f is one-one.",
+      "Step 3: Onto (Surjective): Let y = (x - 2)/(x - 3) for y ∈ R - {1}. Solving for x gives xy - 3y = x - 2 ⇒ x(y - 1) = 3y - 2 ⇒ x = (3y - 2)/(y - 1).",
+      "Step 4: For every y ≠ 1, x exists in R - {3} (since (3y-2)/(y-1) = 3 gives -2 = -3, impossible) and f(x) = y. Hence f is onto."
+    ]
+  },
+  {
+    "id": "rep_12m_004",
+    "chapterName": "Relations and Functions",
+    "questionText": "Show that the function f : N → N defined by f(n) = (n + 1)/2 if n is odd, and f(n) = n/2 if n is even, is many-one and onto.",
+    "mathExpression": "f(1) = f(2) = 1",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Not one-one (f(1) = f(2) = 1), but onto N.",
+    "explanationSteps": [
+      "Step 1: Check One-one: f(1) = (1 + 1)/2 = 1 and f(2) = 2/2 = 1. Since f(1) = f(2) with 1 ≠ 2, f is many-one (not injective).",
+      "Step 2: Check Onto: For any y ∈ N, choose x = 2y (an even natural number).",
+      "Step 3: Then f(2y) = (2y)/2 = y. Thus every y ∈ N has a pre-image in N, so f is onto."
+    ]
+  },
+  {
+    "id": "rep_12m_005",
+    "chapterName": "Inverse Trigonometric Functions",
+    "questionText": "Find the principal value of: tan⁻¹(√3) - sec⁻¹(-2) + cosec⁻¹(-√2).",
+    "mathExpression": "tan⁻¹(√3) - sec⁻¹(-2) + cosec⁻¹(-√2)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "-7π/12",
+    "explanationSteps": [
+      "Step 1: tan⁻¹(√3) = π/3 (since π/3 ∈ (-π/2, π/2)).",
+      "Step 2: sec⁻¹(-2) = π - sec⁻¹(2) = π - π/3 = 2π/3 (since 2π/3 ∈ [0, π]).",
+      "Step 3: cosec⁻¹(-√2) = -cosec⁻¹(√2) = -π/4 (since -π/4 ∈ [-π/2, π/2]).",
+      "Step 4: Combine: π/3 - 2π/3 - π/4 = -π/3 - π/4 = -7π/12."
+    ]
+  },
+  {
+    "id": "rep_12m_006",
+    "chapterName": "Inverse Trigonometric Functions",
+    "questionText": "Express tan⁻¹[(cos x - sin x) / (cos x + sin x)], where -π/4 < x < 3π/4, in the simplest form.",
+    "mathExpression": "tan⁻¹[(1 - tan x) / (1 + tan x)]",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "π/4 - x",
+    "explanationSteps": [
+      "Step 1: Divide numerator and denominator inside the bracket by cos x: (1 - tan x) / (1 + tan x).",
+      "Step 2: Use the trigonometric identity tan(π/4 - x) = (1 - tan x) / (1 + tan x).",
+      "Step 3: Expression becomes tan⁻¹[tan(π/4 - x)] = π/4 - x (since -π/2 < π/4 - x < π/2)."
+    ]
+  },
+  {
+    "id": "rep_12m_007",
+    "chapterName": "Inverse Trigonometric Functions",
+    "questionText": "Prove that tan⁻¹[(√(1 + x) - √(1 - x)) / (√(1 + x) + √(1 - x))] = π/4 - ½ cos⁻¹x, for -1/√2 ≤ x ≤ 1.",
+    "mathExpression": "Put x = cos 2θ",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "π/4 - ½ cos⁻¹x (Proved).",
+    "explanationSteps": [
+      "Step 1: Substitute x = cos 2θ ⇒ θ = ½ cos⁻¹x.",
+      "Step 2: Use 1 + cos 2θ = 2cos²θ and 1 - cos 2θ = 2sin²θ ⇒ LHS = tan⁻¹[(√2 cosθ - √2 sinθ) / (√2 cosθ + √2 sinθ)].",
+      "Step 3: Divide numerator and denominator by √2 cosθ: tan⁻¹[(1 - tanθ)/(1 + tanθ)] = tan⁻¹[tan(π/4 - θ)].",
+      "Step 4: Simplify to π/4 - θ = π/4 - ½ cos⁻¹x = RHS."
+    ]
+  },
+  {
+    "id": "rep_12m_008",
+    "chapterName": "Determinants",
+    "questionText": "Using matrix method, solve the system of linear equations: 2x + 3y + 3z = 5, x - 2y + z = -4, 3x - y - 2z = 3.",
+    "mathExpression": "AX = B ⇒ X = A⁻¹B = (1/|A|) adj(A) · B",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = 1, y = 2, z = -1.",
+    "explanationSteps": [
+      "Step 1: Write in matrix form AX = B with A = [[2,3,3],[1,-2,1],[3,-1,-2]], X = [x,y,z]ᵀ, B = [5,-4,3]ᵀ.",
+      "Step 2: Determinant |A| = 2(4+1) - 3(-2-3) + 3(-1+6) = 10 + 15 + 15 = 40 ≠ 0, so A⁻¹ exists.",
+      "Step 3: Find cofactor matrix and transpose to get adj(A) = [[5,3,9],[5,-13,1],[5,11,-7]].",
+      "Step 4: X = (1/40) adj(A)·B = (1/40)[25-12+27, 25+52+3, 25-44-21]ᵀ = (1/40)[40, 80, -40]ᵀ ⇒ x = 1, y = 2, z = -1."
+    ]
+  },
+  {
+    "id": "rep_12m_009",
+    "chapterName": "Determinants",
+    "questionText": "If A = [[2, -3, 5], [3, 2, -4], [1, 1, -2]], find A⁻¹. Using A⁻¹, solve: 2x - 3y + 5z = 11, 3x + 2y - 4z = -5, x + y - 2z = -3.",
+    "mathExpression": "|A| = -1 | X = A⁻¹B",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = 1, y = 2, z = 3.",
+    "explanationSteps": [
+      "Step 1: Compute |A| = 2(-4+4) + 3(-6+4) + 5(3-2) = 0 - 6 + 5 = -1 ≠ 0.",
+      "Step 2: Compute adj(A) = [[0,-1,2],[2,-9,23],[1,-5,13]].",
+      "Step 3: A⁻¹ = (1/-1)adj(A) = [[0,1,-2],[-2,9,-23],[-1,5,-13]].",
+      "Step 4: X = A⁻¹[11,-5,-3]ᵀ = [0-5+6, -22-45+69, -11-25+39]ᵀ = [1, 2, 3]ᵀ ⇒ x = 1, y = 2, z = 3."
+    ]
+  },
+  {
+    "id": "rep_12m_010",
+    "chapterName": "Matrices",
+    "questionText": "Express the matrix A = [[3, 3, -1], [-2, -2, 1], [-4, -5, 2]] as the sum of a symmetric and a skew-symmetric matrix.",
+    "mathExpression": "A = ½(A + Aᵀ) + ½(A - Aᵀ)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "P = [[3, 1/2, -5/2], [1/2, -2, -2], [-5/2, -2, 2]]; Q = [[0, 5/2, 3/2], [-5/2, 0, 3], [-3/2, -3, 0]].",
+    "explanationSteps": [
+      "Step 1: Find transpose Aᵀ = [[3, -2, -4], [3, -2, -5], [-1, 1, 2]].",
+      "Step 2: Symmetric part P = ½(A + Aᵀ) = [[3, 1/2, -5/2], [1/2, -2, -2], [-5/2, -2, 2]] (verify Pᵀ = P).",
+      "Step 3: Skew-symmetric part Q = ½(A - Aᵀ) = [[0, 5/2, 3/2], [-5/2, 0, 3], [-3/2, -3, 0]] (verify Qᵀ = -Q).",
+      "Step 4: Check P + Q = A."
+    ]
+  },
+  {
+    "id": "rep_12m_011",
+    "chapterName": "Matrices",
+    "questionText": "If A = [[3, 1], [-1, 2]], show that A² - 5A + 7I = O. Hence find A⁻¹.",
+    "mathExpression": "A⁻¹ = (1/7)(5I - A)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "A⁻¹ = (1/7)[[2, -1], [1, 3]].",
+    "explanationSteps": [
+      "Step 1: Compute A² = [[3,1],[-1,2]]·[[3,1],[-1,2]] = [[8,5],[-5,3]].",
+      "Step 2: Evaluate A² - 5A + 7I = [[8,5],[-5,3]] - [[15,5],[-5,10]] + [[7,0],[0,7]] = [[0,0],[0,0]] = O.",
+      "Step 3: Post-multiply by A⁻¹: A - 5I + 7A⁻¹ = O ⇒ A⁻¹ = (1/7)(5I - A).",
+      "Step 4: A⁻¹ = (1/7)([[5,0],[0,5]] - [[3,1],[-1,2]]) = (1/7)[[2,-1],[1,3]]."
+    ]
+  },
+  {
+    "id": "rep_12m_012",
+    "chapterName": "Determinants",
+    "questionText": "If A is a 3 × 3 invertible matrix with |A| = 5, find the values of: (i) |adj A|, (ii) |2A|, (iii) |A·adj A|, and (iv) |A⁻¹|.",
+    "mathExpression": "|adj A| = |A|^(n-1) | |kA| = k^n |A|",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) 25, (ii) 40, (iii) 125, (iv) 1/5.",
+    "explanationSteps": [
+      "Step 1: Here order n = 3 and |A| = 5.",
+      "Step 2: (i) |adj A| = |A|^(3-1) = 5² = 25. (ii) |2A| = 2³|A| = 8 × 5 = 40.",
+      "Step 3: (iii) |A·adj A| = |A|³ = 5³ = 125. (iv) |A⁻¹| = 1/|A| = 1/5."
+    ]
+  },
+  {
+    "id": "rep_12m_013",
+    "chapterName": "Matrices",
+    "questionText": "Find the product AB where A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]] and B = [[-2, 0, 1], [9, 2, -3], [6, 1, -2]], and use it to solve x - y + 2z = 1, 2y - 3z = 1, 3x - 2y + 4z = 2.",
+    "mathExpression": "AB = I ⇒ A⁻¹ = B",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "AB = I; x = 0, y = 5, z = 3.",
+    "explanationSteps": [
+      "Step 1: Multiply AB: Row1·Cols = [-2-9+12, 0-2+2, 1+3-4] = [1, 0, 0]; similarly Row2 = [0,1,0], Row3 = [0,0,1] ⇒ AB = I.",
+      "Step 2: Since AB = I, A⁻¹ = B.",
+      "Step 3: System is AX = C with C = [1, 1, 2]ᵀ ⇒ X = B·C = [[-2,0,1],[9,2,-3],[6,1,-2]]·[1,1,2]ᵀ.",
+      "Step 4: Compute: x = -2 + 0 + 2 = 0, y = 9 + 2 - 6 = 5, z = 6 + 1 - 4 = 3."
+    ]
+  },
+  {
+    "id": "rep_12m_014",
+    "chapterName": "Continuity and Differentiability",
+    "questionText": "Find the value of k so that the function f(x) = (k cos x) / (π - 2x) for x ≠ π/2, and f(π/2) = 3, is continuous at x = π/2.",
+    "mathExpression": "lim(x→π/2) f(x) = f(π/2)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "k = 6.",
+    "explanationSteps": [
+      "Step 1: For continuity at x = π/2, lim(x→π/2) [(k cos x)/(π - 2x)] = f(π/2) = 3.",
+      "Step 2: Substitute x = π/2 - h (as x → π/2, h → 0): cos(π/2 - h) = sin h and π - 2(π/2 - h) = 2h.",
+      "Step 3: Limit becomes lim(h→0) (k sin h)/(2h) = (k/2) × 1 = k/2.",
+      "Step 4: Equate to 3: k/2 = 3 ⇒ k = 6."
+    ]
+  },
+  {
+    "id": "rep_12m_015",
+    "chapterName": "Continuity and Differentiability",
+    "questionText": "If y = (tan⁻¹x)², show that (x² + 1)² y₂ + 2x(x² + 1) y₁ = 2.",
+    "mathExpression": "(x² + 1)² y₂ + 2x(x² + 1) y₁ = 2",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(x² + 1)² y₂ + 2x(x² + 1) y₁ = 2 (Proved).",
+    "explanationSteps": [
+      "Step 1: Differentiate w.r.t. x: y₁ = 2(tan⁻¹x) · [1 / (1 + x²)].",
+      "Step 2: Cross-multiply: (1 + x²) y₁ = 2 tan⁻¹x.",
+      "Step 3: Differentiate both sides w.r.t. x using product rule: (1 + x²) y₂ + 2x y₁ = 2 / (1 + x²).",
+      "Step 4: Multiply through by (1 + x²): (x² + 1)² y₂ + 2x(x² + 1) y₁ = 2."
+    ]
+  },
+  {
+    "id": "rep_12m_016",
+    "chapterName": "Continuity and Differentiability",
+    "questionText": "If x = a(cos t + t sin t) and y = a(sin t - t cos t), find d²y/dx².",
+    "mathExpression": "d²y/dx² = d/dt(dy/dx) · (dt/dx)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "sec³t / (at)",
+    "explanationSteps": [
+      "Step 1: dx/dt = a(-sin t + sin t + t cos t) = at cos t.",
+      "Step 2: dy/dt = a(cos t - cos t + t sin t) = at sin t.",
+      "Step 3: dy/dx = (dy/dt)/(dx/dt) = (at sin t)/(at cos t) = tan t.",
+      "Step 4: d²y/dx² = d/dt(tan t) · (dt/dx) = sec²t · [1 / (at cos t)] = sec³t / (at)."
+    ]
+  },
+  {
+    "id": "rep_12m_017",
+    "chapterName": "Continuity and Differentiability",
+    "questionText": "Find dy/dx if x^y + y^x = a^b (or x^y + y^x = 1).",
+    "mathExpression": "u = x^y, v = y^x ⇒ du/dx + dv/dx = 0",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "dy/dx = -(y·x^(y-1) + y^x log y) / (x^y log x + x·y^(x-1))",
+    "explanationSteps": [
+      "Step 1: Let u = x^y and v = y^x, so u + v = a^b ⇒ du/dx + dv/dx = 0.",
+      "Step 2: Take log on u: log u = y log x ⇒ (1/u)du/dx = (y/x) + (log x)dy/dx ⇒ du/dx = x^y[(y/x) + (log x)dy/dx].",
+      "Step 3: Take log on v: log v = x log y ⇒ dv/dx = y^x[(x/y)dy/dx + log y].",
+      "Step 4: Add du/dx + dv/dx = 0 and group dy/dx terms to obtain dy/dx = -(y·x^(y-1) + y^x log y) / (x^y log x + x·y^(x-1))."
+    ]
+  },
+  {
+    "id": "rep_12m_018",
+    "chapterName": "Continuity and Differentiability",
+    "questionText": "If y = 3 cos(log x) + 4 sin(log x), show that x² y₂ + x y₁ + y = 0.",
+    "mathExpression": "x² y₂ + x y₁ + y = 0",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x² y₂ + x y₁ + y = 0 (Proved).",
+    "explanationSteps": [
+      "Step 1: Differentiate w.r.t. x: y₁ = [-3 sin(log x) + 4 cos(log x)] / x.",
+      "Step 2: Multiply by x: x y₁ = -3 sin(log x) + 4 cos(log x).",
+      "Step 3: Differentiate again: x y₂ + y₁ = [-3 cos(log x) - 4 sin(log x)] / x = -y / x.",
+      "Step 4: Multiply through by x: x² y₂ + x y₁ + y = 0."
+    ]
+  },
+  {
+    "id": "rep_12m_019",
+    "chapterName": "Application of Derivatives",
+    "questionText": "Show that the height of the cylinder of maximum volume that can be inscribed in a sphere of radius R is 2R/√3. Also find the maximum volume.",
+    "mathExpression": "V = πr²h = π(R² - h²/4)h",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "h = 2R/√3; V_max = 4πR³ / (3√3).",
+    "explanationSteps": [
+      "Step 1: Let cylinder radius be r and height be h. By Pythagoras theorem: r² + (h/2)² = R² ⇒ r² = R² - h²/4.",
+      "Step 2: Volume V(h) = πr²h = π(R²h - h³/4). Differentiate: dV/dh = π(R² - 3h²/4).",
+      "Step 3: Set dV/dh = 0 ⇒ 3h²/4 = R² ⇒ h = 2R/√3. Check d²V/dh² = -3πh/2 < 0 (Maximum).",
+      "Step 4: Maximum volume V_max = π(R² - R²/3)(2R/√3) = 4πR³ / (3√3)."
+    ]
+  },
+  {
+    "id": "rep_12m_020",
+    "chapterName": "Application of Derivatives",
+    "questionText": "Prove that the semi-vertical angle of a right circular cone of given surface area and maximum volume is sin⁻¹(1/3).",
+    "mathExpression": "S = πr² + πrl | V = (1/3)πr²h",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "α = sin⁻¹(1/3) (Proved).",
+    "explanationSteps": [
+      "Step 1: Total surface area S = πr² + πrl ⇒ l = (S - πr²)/(πr). Since h² = l² - r², V² = (π²/9)r⁴(l² - r²).",
+      "Step 2: Substitute l: Z = V² = (1/9)(S²r² - 2πSr⁴).",
+      "Step 3: Differentiate w.r.t. r: dZ/dr = (1/9)(2S²r - 8πSr³) = 0 ⇒ S = 4πr² (d²Z/dr² < 0, Maximum).",
+      "Step 4: Substitute S = 4πr² into S = πr² + πrl ⇒ 3πr² = πrl ⇒ r/l = 1/3 ⇒ sinα = 1/3 ⇒ α = sin⁻¹(1/3)."
+    ]
+  },
+  {
+    "id": "rep_12m_021",
+    "chapterName": "Application of Derivatives",
+    "questionText": "Find the intervals in which the function f(x) = 2x³ - 3x² - 36x + 7 is (a) strictly increasing and (b) strictly decreasing.",
+    "mathExpression": "f'(x) = 6(x - 3)(x + 2)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Strictly increasing: (-∞, -2) ∪ (3, ∞); Strictly decreasing: (-2, 3).",
+    "explanationSteps": [
+      "Step 1: Differentiate: f'(x) = 6x² - 6x - 36 = 6(x² - x - 6) = 6(x - 3)(x + 2).",
+      "Step 2: Critical points: f'(x) = 0 ⇒ x = -2 and x = 3, dividing R into (-∞, -2), (-2, 3), and (3, ∞).",
+      "Step 3: Test sign of f'(x): Positive on (-∞, -2) and (3, ∞) ⇒ strictly increasing; Negative on (-2, 3) ⇒ strictly decreasing."
+    ]
+  },
+  {
+    "id": "rep_12m_022",
+    "chapterName": "Application of Derivatives",
+    "questionText": "Show that the surface area of a closed cuboid with square base and given volume V is minimum when it is a cube.",
+    "mathExpression": "S(x) = 2x² + 4V / x",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Minimum surface area when x = y = V^(1/3) (a cube).",
+    "explanationSteps": [
+      "Step 1: Let square base side be x and height be y. Volume V = x²y ⇒ y = V/x².",
+      "Step 2: Surface area S(x) = 2x² + 4xy = 2x² + 4V/x.",
+      "Step 3: Differentiate: dS/dx = 4x - 4V/x² = 0 ⇒ x³ = V ⇒ x = V^(1/3).",
+      "Step 4: Since d²S/dx² = 4 + 8V/x³ > 0, S is minimum. Also y = V/x² = x³/x² = x, proving the cuboid is a cube."
+    ]
+  },
+  {
+    "id": "rep_12m_023",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate the definite integral: ∫₀^(π/2) log(sin x) dx.",
+    "mathExpression": "I = ∫₀^(π/2) log(sin x) dx",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "-(π/2) log 2",
+    "explanationSteps": [
+      "Step 1: Let I = ∫₀^(π/2) log(sin x) dx. By King's property ∫₀^a f(x)dx = ∫₀^a f(a-x)dx, I = ∫₀^(π/2) log(cos x) dx.",
+      "Step 2: Add both: 2I = ∫₀^(π/2) log(sin x cos x) dx = ∫₀^(π/2) [log(sin 2x) - log 2] dx = ∫₀^(π/2) log(sin 2x) dx - (π/2) log 2.",
+      "Step 3: Substitute 2x = t in the first integral: ½ ∫₀^π log(sin t) dt = ½ · 2 ∫₀^(π/2) log(sin t) dt = I.",
+      "Step 4: Thus 2I = I - (π/2) log 2 ⇒ I = -(π/2) log 2."
+    ]
+  },
+  {
+    "id": "rep_12m_024",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate: ∫₀^π [x tan x / (sec x + tan x)] dx.",
+    "mathExpression": "I = ∫₀^π [x tan x / (sec x + tan x)] dx",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "π(π/2 - 1)",
+    "explanationSteps": [
+      "Step 1: Apply property ∫₀^a f(x)dx = ∫₀^a f(a-x)dx: I = ∫₀^π [(π - x)(-tan x) / (-sec x - tan x)] dx = ∫₀^π [(π - x)tan x / (sec x + tan x)] dx.",
+      "Step 2: Add both forms: 2I = π ∫₀^π [tan x / (sec x + tan x)] dx.",
+      "Step 3: Multiply numerator and denominator by (sec x - tan x): 2I = π ∫₀^π (sec x tan x - tan²x) dx = π ∫₀^π (sec x tan x - sec²x + 1) dx.",
+      "Step 4: Integrate: 2I = π [sec x - tan x + x]₀^π = π [(-1 - 0 + π) - (1 - 0 + 0)] = π(π - 2) ⇒ I = π(π/2 - 1)."
+    ]
+  },
+  {
+    "id": "rep_12m_025",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate: ∫₀^(π/2) [√(sin x) / (√(sin x) + √(cos x))] dx.",
+    "mathExpression": "I = ∫₀^(π/2) [√(sin x) / (√(sin x) + √(cos x))] dx",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "π/4",
+    "explanationSteps": [
+      "Step 1: Let I = ∫₀^(π/2) [√(sin x) / (√(sin x) + √(cos x))] dx (Eq. 1).",
+      "Step 2: Apply ∫₀^a f(x)dx = ∫₀^a f(a-x)dx: I = ∫₀^(π/2) [√(cos x) / (√(cos x) + √(sin x))] dx (Eq. 2).",
+      "Step 3: Add Eq. 1 and Eq. 2: 2I = ∫₀^(π/2) 1 dx = [x]₀^(π/2) = π/2 ⇒ I = π/4."
+    ]
+  },
+  {
+    "id": "rep_12m_026",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate: ∫ [x / ((x - 1)(x - 2)(x - 3))] dx using partial fractions.",
+    "mathExpression": "A/(x-1) + B/(x-2) + C/(x-3)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(1/2)log|x - 1| - 2 log|x - 2| + (3/2)log|x - 3| + C",
+    "explanationSteps": [
+      "Step 1: Write x / [(x-1)(x-2)(x-3)] = A/(x-1) + B/(x-2) + C/(x-3).",
+      "Step 2: Multiply through: x = A(x-2)(x-3) + B(x-1)(x-3) + C(x-1)(x-2).",
+      "Step 3: Put x = 1 ⇒ 1 = 2A ⇒ A = 1/2; Put x = 2 ⇒ 2 = -B ⇒ B = -2; Put x = 3 ⇒ 3 = 2C ⇒ C = 3/2.",
+      "Step 4: Integrate term by term: (1/2)log|x-1| - 2 log|x-2| + (3/2)log|x-3| + C."
+    ]
+  },
+  {
+    "id": "rep_12m_027",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate: ∫ e^x [(1 + sin x) / (1 + cos x)] dx.",
+    "mathExpression": "∫ e^x [f(x) + f'(x)] dx = e^x f(x) + C",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "e^x tan(x/2) + C",
+    "explanationSteps": [
+      "Step 1: Use half-angle identities: 1 + cos x = 2cos²(x/2) and sin x = 2sin(x/2)cos(x/2).",
+      "Step 2: Rewrite integrand: e^x [1/(2cos²(x/2)) + 2sin(x/2)cos(x/2)/(2cos²(x/2))] = e^x [½sec²(x/2) + tan(x/2)].",
+      "Step 3: Recognize f(x) = tan(x/2) ⇒ f'(x) = ½sec²(x/2).",
+      "Step 4: Using ∫ e^x[f(x) + f'(x)] dx = e^x f(x) + C, the answer is e^x tan(x/2) + C."
+    ]
+  },
+  {
+    "id": "rep_12m_028",
+    "chapterName": "Integrals",
+    "questionText": "Evaluate: ∫ [(3x + 5) / √(x² + 2x + 3)] dx.",
+    "mathExpression": "3x + 5 = A(2x + 2) + B",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "3√(x² + 2x + 3) + 2 log|(x + 1) + √(x² + 2x + 3)| + C",
+    "explanationSteps": [
+      "Step 1: Express numerator as 3x + 5 = A·d/dx(x² + 2x + 3) + B = A(2x + 2) + B ⇒ A = 3/2, B = 2.",
+      "Step 2: Split integral: I = (3/2)∫ (2x+2)/√(x²+2x+3) dx + 2∫ dx / √((x+1)² + (√2)²).",
+      "Step 3: First integral (put t = x²+2x+3) = (3/2)·2√t = 3√(x² + 2x + 3).",
+      "Step 4: Second integral = 2 log|(x+1) + √(x²+2x+3)|. Combine with constant C."
+    ]
+  },
+  {
+    "id": "rep_12m_029",
+    "chapterName": "Application of Integrals",
+    "questionText": "Using integration, find the area of the region bounded by the ellipse x²/a² + y²/b² = 1 (or x²/16 + y²/9 = 1).",
+    "mathExpression": "Area = 4 ∫₀^a (b/a)√(a² - x²) dx = πab",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "πab sq. units (12π sq. units for a = 4, b = 3).",
+    "explanationSteps": [
+      "Step 1: By symmetry across both axes, total area A = 4 × Area in first quadrant = 4 ∫₀^a y dx.",
+      "Step 2: From x²/a² + y²/b² = 1, y = (b/a)√(a² - x²).",
+      "Step 3: Integrate: A = (4b/a) [(x/2)√(a² - x²) + (a²/2)sin⁻¹(x/a)]₀^a.",
+      "Step 4: Substitute limits: A = (4b/a) [(0 + (a²/2)(π/2)) - 0] = πab sq. units."
+    ]
+  },
+  {
+    "id": "rep_12m_030",
+    "chapterName": "Application of Integrals",
+    "questionText": "Find the area of the region enclosed by the circle x² + y² = 4, the line x = √3 y, and the x-axis in the first quadrant.",
+    "mathExpression": "A = ∫₀^(√3) (x/√3) dx + ∫_(√3)^2 √(4 - x²) dx",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "π/3 sq. units.",
+    "explanationSteps": [
+      "Step 1: Find intersection of x = √3 y and x² + y² = 4: 3y² + y² = 4 ⇒ y = 1 (1st quadrant), so x = √3.",
+      "Step 2: Split area at x = √3: A₁ = ∫₀^(√3) (x/√3) dx = [x²/(2√3)]₀^(√3) = √3/2.",
+      "Step 3: A₂ = ∫_(√3)^2 √(4 - x²) dx = [(x/2)√(4-x²) + 2 sin⁻¹(x/2)]_(√3)^2 = (0 + π) - (√3/2 + 2π/3) = π/3 - √3/2.",
+      "Step 4: Total area = A₁ + A₂ = √3/2 + π/3 - √3/2 = π/3 sq. units."
+    ]
+  },
+  {
+    "id": "rep_12m_031",
+    "chapterName": "Application of Integrals",
+    "questionText": "Using integration, find the area bounded by the curve y = |x + 3| and the x-axis between x = -6 and x = 0.",
+    "mathExpression": "A = ∫_(-6)^(-3) -(x + 3) dx + ∫_(-3)^0 (x + 3) dx",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "9 sq. units.",
+    "explanationSteps": [
+      "Step 1: Split modulus at x = -3: |x+3| = -(x+3) for x < -3, and (x+3) for x ≥ -3.",
+      "Step 2: A₁ = ∫_(-6)^(-3) (-x - 3) dx = [-x²/2 - 3x]_(-6)^(-3) = (9/2) - (0) = 9/2.",
+      "Step 3: A₂ = ∫_(-3)^0 (x + 3) dx = [x²/2 + 3x]_(-3)^0 = 0 - (-9/2) = 9/2.",
+      "Step 4: Total area = 9/2 + 9/2 = 9 sq. units."
+    ]
+  },
+  {
+    "id": "rep_12m_032",
+    "chapterName": "Differential Equations",
+    "questionText": "Solve the linear differential equation: dy/dx + y sec x = tan x (0 ≤ x < π/2).",
+    "mathExpression": "I.F. = e^(∫ P dx) = sec x + tan x",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "y(sec x + tan x) = sec x + tan x - x + C",
+    "explanationSteps": [
+      "Step 1: Compare with dy/dx + Py = Q: P = sec x, Q = tan x.",
+      "Step 2: Integrating Factor I.F. = e^(∫ sec x dx) = e^(log|sec x + tan x|) = sec x + tan x.",
+      "Step 3: General solution: y(sec x + tan x) = ∫ tan x(sec x + tan x) dx = ∫ (sec x tan x + sec²x - 1) dx.",
+      "Step 4: Integrate: y(sec x + tan x) = sec x + tan x - x + C."
+    ]
+  },
+  {
+    "id": "rep_12m_033",
+    "chapterName": "Differential Equations",
+    "questionText": "Find the particular solution of the homogeneous differential equation: x dy/dx - y + x sin(y/x) = 0, given that when x = 2, y = π.",
+    "mathExpression": "Put y = vx ⇒ dy/dx = v + x(dv/dx)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "tan(y / 2x) = 2 / x (or x tan(y/2x) = 2).",
+    "explanationSteps": [
+      "Step 1: Rewrite as dy/dx = (y/x) - sin(y/x). Put y = vx ⇒ v + x(dv/dx) = v - sin v.",
+      "Step 2: Separate variables: cosec v dv = -dx/x.",
+      "Step 3: Integrate: log|tan(v/2)| = -log|x| + log C ⇒ x tan(y/2x) = C.",
+      "Step 4: Substitute x = 2, y = π: 2 tan(π/4) = C ⇒ C = 2. Particular solution: x tan(y/2x) = 2."
+    ]
+  },
+  {
+    "id": "rep_12m_034",
+    "chapterName": "Differential Equations",
+    "questionText": "Solve the differential equation: (1 + x²) dy/dx + 2xy = 1 / (1 + x²), given y = 0 when x = 1.",
+    "mathExpression": "I.F. = 1 + x²",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "y(1 + x²) = tan⁻¹x - π/4",
+    "explanationSteps": [
+      "Step 1: Divide by (1 + x²): dy/dx + [2x/(1 + x²)]y = 1 / (1 + x²)².",
+      "Step 2: I.F. = e^(∫ 2x/(1+x²) dx) = e^(log(1+x²)) = 1 + x².",
+      "Step 3: Solution: y(1 + x²) = ∫ [1/(1 + x²)] dx = tan⁻¹x + C.",
+      "Step 4: Put x = 1, y = 0 ⇒ 0 = π/4 + C ⇒ C = -π/4. Hence y(1 + x²) = tan⁻¹x - π/4."
+    ]
+  },
+  {
+    "id": "rep_12m_035",
+    "chapterName": "Differential Equations",
+    "questionText": "Find the sum of the order and degree of the differential equation: [1 + (dy/dx)²]³ = (d²y/dx²)².",
+    "mathExpression": "Order = 2, Degree = 2",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 1,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Order = 2, Degree = 2; Sum = 4.",
+    "explanationSteps": [
+      "Step 1: Highest order derivative present is d²y/dx², so Order = 2.",
+      "Step 2: Equation is a polynomial in derivatives; highest power of d²y/dx² is 2, so Degree = 2.",
+      "Step 3: Sum of order and degree = 2 + 2 = 4."
+    ]
+  },
+  {
+    "id": "rep_12m_036",
+    "chapterName": "Vector Algebra",
+    "questionText": "If a⃗, b⃗, c⃗ are three vectors such that |a⃗| = 3, |b⃗| = 4, |c⃗| = 5 and each one of them is perpendicular to the sum of the other two, find |a⃗ + b⃗ + c⃗|.",
+    "mathExpression": "|a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 2(a⃗·b⃗ + b⃗·c⃗ + c⃗·a⃗)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5√2",
+    "explanationSteps": [
+      "Step 1: Given a⃗·(b⃗ + c⃗) = 0, b⃗·(c⃗ + a⃗) = 0, and c⃗·(a⃗ + b⃗) = 0.",
+      "Step 2: Adding all three equations gives 2(a⃗·b⃗ + b⃗·c⃗ + c⃗·a⃗) = 0.",
+      "Step 3: |a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 0 = 3² + 4² + 5² = 9 + 16 + 25 = 50.",
+      "Step 4: Taking square root: |a⃗ + b⃗ + c⃗| = √50 = 5√2."
+    ]
+  },
+  {
+    "id": "rep_12m_037",
+    "chapterName": "Vector Algebra",
+    "questionText": "If a⃗ = î + 4ĵ + 2k̂, b⃗ = 3î - 2ĵ + 7k̂, and c⃗ = 2î - ĵ + 4k̂, find a vector d⃗ which is perpendicular to both a⃗ and b⃗, and satisfies c⃗·d⃗ = 15.",
+    "mathExpression": "d⃗ = λ(a⃗ × b⃗)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "d⃗ = (1/3)(160î - 5ĵ - 70k̂)",
+    "explanationSteps": [
+      "Step 1: A vector perpendicular to both a⃗ and b⃗ is d⃗ = λ(a⃗ × b⃗).",
+      "Step 2: Compute a⃗ × b⃗ = |î, ĵ, k̂; 1, 4, 2; 3, -2, 7| = 32î - ĵ - 14k̂.",
+      "Step 3: Use c⃗·d⃗ = 15: λ[(2)(32) + (-1)(-1) + (4)(-14)] = 15 ⇒ λ(64 + 1 - 56) = 15 ⇒ 9λ = 15 ⇒ λ = 5/3.",
+      "Step 4: Hence d⃗ = (5/3)(32î - ĵ - 14k̂) = (160/3)î - (5/3)ĵ - (70/3)k̂."
+    ]
+  },
+  {
+    "id": "rep_12m_038",
+    "chapterName": "Vector Algebra",
+    "questionText": "Find a unit vector perpendicular to both (a⃗ + b⃗) and (a⃗ - b⃗), where a⃗ = 3î + 2ĵ + 2k̂ and b⃗ = î + 2ĵ - 2k̂.",
+    "mathExpression": "n̂ = ± (u⃗ × v⃗) / |u⃗ × v⃗|",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "±(2/3 î - 2/3 ĵ - 1/3 k̂)",
+    "explanationSteps": [
+      "Step 1: u⃗ = a⃗ + b⃗ = 4î + 4ĵ + 0k̂; v⃗ = a⃗ - b⃗ = 2î + 0ĵ + 4k̂.",
+      "Step 2: u⃗ × v⃗ = |î, ĵ, k̂; 4, 4, 0; 2, 0, 4| = 16î - 16ĵ - 8k̂.",
+      "Step 3: Magnitude |u⃗ × v⃗| = √(256 + 256 + 64) = √576 = 24.",
+      "Step 4: Required unit vector = ±(16î - 16ĵ - 8k̂)/24 = ±(2/3 î - 2/3 ĵ - 1/3 k̂)."
+    ]
+  },
+  {
+    "id": "rep_12m_039",
+    "chapterName": "Vector Algebra",
+    "questionText": "Find the area of the parallelogram whose diagonals are represented by d₁⃗ = 3î + ĵ - 2k̂ and d₂⃗ = î - 3ĵ + 4k̂.",
+    "mathExpression": "Area = ½ |d₁⃗ × d₂⃗|",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5√3 sq. units.",
+    "explanationSteps": [
+      "Step 1: Area of parallelogram with diagonals d₁⃗ and d₂⃗ is ½|d₁⃗ × d₂⃗|.",
+      "Step 2: d₁⃗ × d₂⃗ = |î, ĵ, k̂; 3, 1, -2; 1, -3, 4| = -2î - 14ĵ - 10k̂.",
+      "Step 3: Magnitude |d₁⃗ × d₂⃗| = √(4 + 196 + 100) = √300 = 10√3.",
+      "Step 4: Area = ½ × 10√3 = 5√3 sq. units."
+    ]
+  },
+  {
+    "id": "rep_12m_040",
+    "chapterName": "Three Dimensional Geometry",
+    "questionText": "Find the shortest distance between the two skew lines: r⃗ = (î + 2ĵ + k̂) + λ(î - ĵ + k̂) and r⃗ = (2î - ĵ - k̂) + μ(2î + ĵ + 2k̂).",
+    "mathExpression": "d = |(a₂⃗ - a₁⃗) · (b₁⃗ × b₂⃗)| / |b₁⃗ × b₂⃗|",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "3√2 / 2 units.",
+    "explanationSteps": [
+      "Step 1: a₂⃗ - a₁⃗ = (2-1)î + (-1-2)ĵ + (-1-1)k̂ = î - 3ĵ - 2k̂.",
+      "Step 2: b₁⃗ × b₂⃗ = |î, ĵ, k̂; 1, -1, 1; 2, 1, 2| = -3î + 0ĵ + 3k̂.",
+      "Step 3: |b₁⃗ × b₂⃗| = √(9 + 0 + 9) = 3√2; Dot product |(a₂⃗ - a₁⃗)·(b₁⃗ × b₂⃗)| = |-3 + 0 - 6| = 9.",
+      "Step 4: Shortest distance d = 9 / (3√2) = 3 / √2 = 3√2 / 2 units."
+    ]
+  },
+  {
+    "id": "rep_12m_041",
+    "chapterName": "Three Dimensional Geometry",
+    "questionText": "Find the foot of the perpendicular and the image of the point P(1, 6, 3) in the line x/1 = (y - 1)/2 = (z - 2)/3.",
+    "mathExpression": "PM⃗ · b⃗ = 0 | Image = 2M - P",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Foot M(1, 3, 5); Image P'(1, 0, 7).",
+    "explanationSteps": [
+      "Step 1: Any general point M on the line is (λ, 2λ + 1, 3λ + 2).",
+      "Step 2: Direction ratios of PM are (λ - 1, 2λ - 5, 3λ - 1). Since PM ⊥ line (DRs 1, 2, 3): 1(λ - 1) + 2(2λ - 5) + 3(3λ - 1) = 0.",
+      "Step 3: Solve: 14λ - 14 = 0 ⇒ λ = 1, giving Foot M = (1, 3, 5).",
+      "Step 4: Since M is midpoint of P(1, 6, 3) and image P'(x, y, z): P' = (2(1)-1, 2(3)-6, 2(5)-3) = (1, 0, 7)."
+    ]
+  },
+  {
+    "id": "rep_12m_042",
+    "chapterName": "Three Dimensional Geometry",
+    "questionText": "Find the value of p so that the lines (1 - x)/3 = (7y - 14)/(2p) = (z - 3)/2 and (7 - 7x)/(3p) = (y - 5)/1 = (6 - z)/5 are perpendicular to each other.",
+    "mathExpression": "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "p = 70 / 11.",
+    "explanationSteps": [
+      "Step 1: Rewrite line 1 in standard form: (x - 1)/(-3) = (y - 2)/(2p/7) = (z - 3)/2 ⇒ DRs: (-3, 2p/7, 2).",
+      "Step 2: Rewrite line 2 in standard form: (x - 1)/(-3p/7) = (y - 5)/1 = (z - 6)/(-5) ⇒ DRs: (-3p/7, 1, -5).",
+      "Step 3: Apply perpendicularity condition a₁a₂ + b₁b₂ + c₁c₂ = 0: (-3)(-3p/7) + (2p/7)(1) + 2(-5) = 0.",
+      "Step 4: Simplify: 9p/7 + 2p/7 = 10 ⇒ 11p/7 = 10 ⇒ p = 70/11."
+    ]
+  },
+  {
+    "id": "rep_12m_043",
+    "chapterName": "Three Dimensional Geometry",
+    "questionText": "Find the shortest distance between the two parallel lines: r⃗ = (î + 2ĵ - 4k̂) + λ(2î + 3ĵ + 6k̂) and r⃗ = (3î + 3ĵ - 5k̂) + μ(2î + 3ĵ + 6k̂).",
+    "mathExpression": "d = |b⃗ × (a₂⃗ - a₁⃗)| / |b⃗|",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "√293 / 7 units.",
+    "explanationSteps": [
+      "Step 1: Both lines share direction vector b⃗ = 2î + 3ĵ + 6k̂, with |b⃗| = √(4 + 9 + 36) = 7.",
+      "Step 2: a₂⃗ - a₁⃗ = (3-1)î + (3-2)ĵ + (-5+4)k̂ = 2î + ĵ - k̂.",
+      "Step 3: b⃗ × (a₂⃗ - a₁⃗) = |î, ĵ, k̂; 2, 3, 6; 2, 1, -1| = -9î + 14ĵ - 4k̂.",
+      "Step 4: d = √(81 + 196 + 16) / 7 = √293 / 7 units."
+    ]
+  },
+  {
+    "id": "rep_12m_044",
+    "chapterName": "Linear Programming",
+    "questionText": "Solve the following Linear Programming Problem graphically: Maximize Z = 4x + y subject to constraints x + y ≤ 50, 3x + y ≤ 90, x ≥ 0, y ≥ 0.",
+    "mathExpression": "Z = 4x + y",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Maximum Z = 120 at (30, 0).",
+    "explanationSteps": [
+      "Step 1: Plot boundary lines x + y = 50 (through (50,0), (0,50)) and 3x + y = 90 (through (30,0), (0,90)) in the first quadrant.",
+      "Step 2: Find intersection of lines: subtracting gives 2x = 40 ⇒ x = 20, y = 30.",
+      "Step 3: Corner points of bounded feasible region: O(0,0), A(30,0), B(20,30), C(0,50).",
+      "Step 4: Evaluate Z = 4x + y: at O → 0; at A → 120; at B → 110; at C → 50. Hence Max Z = 120 at (30, 0)."
+    ]
+  },
+  {
+    "id": "rep_12m_045",
+    "chapterName": "Linear Programming",
+    "questionText": "Minimize and Maximize Z = 5x + 10y graphically subject to constraints: x + 2y ≤ 120, x + y ≥ 60, x - 2y ≥ 0, x ≥ 0, y ≥ 0.",
+    "mathExpression": "Z = 5x + 10y",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Min Z = 300 at (60, 0); Max Z = 600 at all points on the segment joining (120, 0) and (60, 30).",
+    "explanationSteps": [
+      "Step 1: Plot lines x + 2y = 120, x + y = 60, and x = 2y in the first quadrant.",
+      "Step 2: Corner points of bounded feasible region: A(60, 0), B(120, 0), C(60, 30), D(40, 20).",
+      "Step 3: Evaluate Z = 5x + 10y: at A(60,0) → 300; at B(120,0) → 600; at C(60,30) → 600; at D(40,20) → 400.",
+      "Step 4: Minimum Z = 300 at (60, 0); Maximum Z = 600 occurs at both B and C, hence at every point on the line segment BC."
+    ]
+  },
+  {
+    "id": "rep_12m_046",
+    "chapterName": "Linear Programming",
+    "questionText": "Minimize Z = 200x + 500y graphically subject to the constraints: x + 2y ≥ 10, 3x + 4y ≤ 24, x ≥ 0, y ≥ 0.",
+    "mathExpression": "Z = 200x + 500y",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Min Z = 2300 at (4, 3).",
+    "explanationSteps": [
+      "Step 1: Plot lines x + 2y = 10 and 3x + 4y = 24 in the first quadrant.",
+      "Step 2: Intersection point: 2(x + 2y) = 20 subtracted from 3x + 4y = 24 gives x = 4, y = 3.",
+      "Step 3: Corner points of bounded feasible region: A(0, 5), B(4, 3), C(0, 6).",
+      "Step 4: Evaluate Z: at (0,5) → 2500; at (4,3) → 2300; at (0,6) → 3000. Minimum Z = 2300 at (4, 3)."
+    ]
+  },
+  {
+    "id": "rep_12m_047",
+    "chapterName": "Probability",
+    "questionText": "Bag I contains 3 red and 4 black balls while Bag II contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.",
+    "mathExpression": "P(E₂|A) = [P(E₂)P(A|E₂)] / [P(E₁)P(A|E₁) + P(E₂)P(A|E₂)]",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "35 / 68",
+    "explanationSteps": [
+      "Step 1: Let E₁ = Bag I chosen, E₂ = Bag II chosen (P(E₁) = P(E₂) = 1/2), and A = Red ball drawn.",
+      "Step 2: Conditional probabilities: P(A|E₁) = 3/7 and P(A|E₂) = 5/11.",
+      "Step 3: By Bayes' Theorem: P(E₂|A) = [(1/2)(5/11)] / [(1/2)(3/7) + (1/2)(5/11)] = (5/11) / [(33 + 35)/77].",
+      "Step 4: Simplify: (5/11) × (77/68) = 35 / 68."
+    ]
+  },
+  {
+    "id": "rep_12m_048",
+    "chapterName": "Probability",
+    "questionText": "An insurance company insured 2000 scooter drivers, 4000 car drivers, and 6000 truck drivers. The probabilities of accidents are 0.01, 0.03, and 0.15 respectively. One insured person meets with an accident. What is the probability that he is a scooter driver?",
+    "mathExpression": "Bayes' Theorem",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1 / 52",
+    "explanationSteps": [
+      "Step 1: Total drivers = 12,000. P(E₁) = 2/12 = 1/6, P(E₂) = 4/12 = 1/3, P(E₃) = 6/12 = 1/2.",
+      "Step 2: Accident probabilities: P(A|E₁) = 0.01, P(A|E₂) = 0.03, P(A|E₃) = 0.15.",
+      "Step 3: By Bayes' Theorem: P(E₁|A) = [(1/6)(0.01)] / [(1/6)(0.01) + (1/3)(0.03) + (1/2)(0.15)].",
+      "Step 4: Multiply numerator and denominator by 600: 1 / (1 + 6 + 45) = 1 / 52."
+    ]
+  },
+  {
+    "id": "rep_12m_049",
+    "chapterName": "Probability",
+    "questionText": "A man is known to speak truth 3 out of 4 times. He throws a die and reports that it is a six. Find the probability that it is actually a six.",
+    "mathExpression": "P(E₁|A) = [P(E₁)P(A|E₁)] / [P(E₁)P(A|E₁) + P(E₂)P(A|E₂)]",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "3 / 8",
+    "explanationSteps": [
+      "Step 1: Let E₁ = six occurs (P(E₁) = 1/6), E₂ = six does not occur (P(E₂) = 5/6), A = man reports a six.",
+      "Step 2: P(A|E₁) = P(speaks truth) = 3/4; P(A|E₂) = P(lies) = 1/4.",
+      "Step 3: By Bayes' Theorem: P(E₁|A) = [(1/6)(3/4)] / [(1/6)(3/4) + (5/6)(1/4)] = 3 / (3 + 5) = 3 / 8."
+    ]
+  },
+  {
+    "id": "rep_12m_050",
+    "chapterName": "Probability",
+    "questionText": "Probability of solving a specific problem independently by A and B are 1/2 and 1/3 respectively. If both try independently, find the probability that (i) the problem is solved, and (ii) exactly one of them solves it.",
+    "mathExpression": "P(A ∪ B) = 1 - P(A')P(B')",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 2/3, (ii) 1/2.",
+    "explanationSteps": [
+      "Step 1: Given P(A) = 1/2 ⇒ P(A') = 1/2; P(B) = 1/3 ⇒ P(B') = 2/3.",
+      "Step 2: (i) P(problem solved) = 1 - P(neither solves) = 1 - P(A')·P(B') = 1 - (1/2)(2/3) = 1 - 1/3 = 2/3.",
+      "Step 3: (ii) P(exactly one solves) = P(A)P(B') + P(A')P(B) = (1/2)(2/3) + (1/2)(1/3) = 1/3 + 1/6 = 1/2."
+    ]
+  }
+]

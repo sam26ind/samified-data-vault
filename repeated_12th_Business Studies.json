@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "rep_12bst_001",
+    "chapterName": "Nature and Significance of Management",
+    "questionText": "Differentiate between Effectiveness and Efficiency in management with an example. Explain why both are equally important for a manager.",
+    "mathExpression": "Effectiveness = Doing the right task on time | Efficiency = Minimum cost/waste",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Effectiveness focuses on achieving goals on time (end result); Efficiency focuses on doing tasks correctly at minimum cost; both are two sides of the same coin.",
+    "explanationSteps": [
+      "Step 1: Effectiveness means completing the assigned task and achieving the target on time, irrespective of cost.",
+      "Step 2: Efficiency means doing the task correctly using minimum resources (cost-benefit optimization) with zero wastage.",
+      "Step 3: Balance: Producing 5,000 units on time at double cost is effective but inefficient; cutting costs without meeting target is efficient but ineffective. Management needs both."
+    ]
+  },
+  {
+    "id": "rep_12bst_002",
+    "chapterName": "Nature and Significance of Management",
+    "questionText": "'Coordination is the essence of management.' Support this statement with four arguments and state any three features of coordination.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Coordination is not a separate function—it binds Planning, Organising, Staffing, Directing, and Controlling together to achieve unity of action across all departments.",
+    "explanationSteps": [
+      "Step 1: Needed in all functions: Coordination begins at planning, aligns structure in organising, fits people in staffing, guides teams in directing, and reconciles standards in controlling.",
+      "Step 2: Needed at all levels: Top, middle, and operational managers all coordinate to prevent overlapping and chaos.",
+      "Step 3: Features: Integrates group efforts, ensures unity of action, is a continuous and all-pervasive process, and is the deliberate responsibility of every manager."
+    ]
+  },
+  {
+    "id": "rep_12bst_003",
+    "chapterName": "Nature and Significance of Management",
+    "questionText": "Is Management a Science, an Art, or a Profession? Justify your answer briefly for each.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Management is a full-fledged Art, an inexact/social Science (principles aren't rigid like Physics), and an emerging Profession (not yet fully restricted by mandatory degree/statutory body).",
+    "explanationSteps": [
+      "Step 1: Management as an Art (100%): Possesses theoretical knowledge, personalised application, and perfection through practice and creativity.",
+      "Step 2: Management as an Inexact Science: Has systematised body of knowledge, but principles deal with unpredictable human behaviour so they lack universal rigidity.",
+      "Step 3: Management as an Emerging Profession: Has well-defined knowledge and service motive, but lacks restricted entry (no mandatory MBA law), statutory licensing body, or binding ethical code."
+    ]
+  },
+  {
+    "id": "rep_12bst_004",
+    "chapterName": "Nature and Significance of Management",
+    "questionText": "Explain the three levels of management (Top, Middle, Operational/Supervisory) and state two functions of each level.",
+    "mathExpression": "Top (CEO/MD) → Middle (Dept Heads) → Operational (Supervisors/Foremen)",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Top sets overall goals & policies; Middle interprets policies & coordinates departments; Operational directly oversees workers, quality, and safety.",
+    "explanationSteps": [
+      "Step 1: Top Level (CEO, MD, Chairman): Formulates overall organisational goals, long-term strategies, welfare, and survival of the enterprise.",
+      "Step 2: Middle Level (Production/Marketing/Finance Managers): Interprets top-level policies, assigns duties to departmental staff, and motivates personnel.",
+      "Step 3: Operational/Supervisory Level (Foremen, Supervisors): Directly interacts with actual workforce, maintains quality/safety standards, minimizes wastage, and conveys worker grievances upward."
+    ]
+  },
+  {
+    "id": "rep_12bst_005",
+    "chapterName": "Principles of Management",
+    "questionText": "Explain any five of Henri Fayol's 14 Principles of Management: Division of Work, Unity of Command, Unity of Direction, Scalar Chain (with Gang Plank), and Esprit de Corps.",
+    "mathExpression": "Gang Plank = Direct emergency communication across same level",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Division of work builds specialisation; Unity of Command = 1 boss per employee; Unity of Direction = 1 head 1 plan; Scalar Chain = formal authority line (Gang Plank for emergencies); Esprit de Corps = team spirit.",
+    "explanationSteps": [
+      "Step 1: Division of Work: Splitting work into specialised tasks improves efficiency and skill.",
+      "Step 2: Unity of Command vs Unity of Direction: Unity of Command ensures one employee receives orders from only ONE superior (prevents dual subordination); Unity of Direction means 'One Head, One Plan' for groups with the same objective.",
+      "Step 3: Scalar Chain & Gang Plank: Formal chain of authority from top to bottom; in emergencies, two managers at the same level may communicate directly via a 'Gang Plank' shortcut.",
+      "Step 4: Esprit de Corps: Promoting team spirit and harmony—replacing 'I' with 'We'."
+    ]
+  },
+  {
+    "id": "rep_12bst_006",
+    "chapterName": "Principles of Management",
+    "questionText": "Explain F.W. Taylor's four Principles of Scientific Management (Science not Rule of Thumb, Harmony not Discord, Cooperation not Individualism, Development of Each Person).",
+    "mathExpression": "Mental Revolution = Complete change in attitude of workers & management",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Replace trial-and-error with scientific study, foster Mental Revolution (harmony), welcome worker suggestions (cooperation), and scientifically select/train workers.",
+    "explanationSteps": [
+      "Step 1: Science, not Rule of Thumb: Replace personal intuition and hit-and-trial with scientifically analysed 'one best method' for every task.",
+      "Step 2: Harmony, not Discord: Eliminate class conflict between management and workers through 'Mental Revolution'—sharing gains and viewing each other as partners.",
+      "Step 3: Cooperation, not Individualism: Management should invite constructive worker suggestions and avoid unreasonable demands; workers should avoid strikes.",
+      "Step 4: Development of Each Person to Greatest Efficiency: Scientifically select employees and train them according to their capabilities."
+    ]
+  },
+  {
+    "id": "rep_12bst_007",
+    "chapterName": "Principles of Management",
+    "questionText": "Explain the following Scientific Management techniques of F.W. Taylor: (i) Functional Foremanship, (ii) Differential Piece Wage System, (iii) Fatigue Study, and (iv) Motion Study.",
+    "mathExpression": "Functional Foremanship = 8 Specialists (4 Planning + 4 Production)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Functional Foremanship separates planning & execution via 8 bosses (violates Unity of Command); Differential Piece Wage pays higher rate to efficient workers; Fatigue Study sets rest intervals; Motion Study eliminates wasteful movements.",
+    "explanationSteps": [
+      "Step 1: Functional Foremanship: Separates planning and execution under 8 specialist bosses (Planning: Instruction Card Clerk, Route Clerk, Time & Cost Clerk, Disciplinarian; Production: Speed Boss, Gang Boss, Repair Boss, Inspector).",
+      "Step 2: Differential Piece Wage System: Sets two wage rates—a higher rate for workers meeting/exceeding standard output and a lower rate for below-standard output—to reward efficiency.",
+      "Step 3: Fatigue Study determines the amount and frequency of rest intervals needed to restore worker stamina.",
+      "Step 4: Motion Study analyses body movements (lifting, putting, sitting) to eliminate unnecessary unproductive motions."
+    ]
+  },
+  {
+    "id": "rep_12bst_008",
+    "chapterName": "Principles of Management",
+    "questionText": "Differentiate between Henri Fayol's principles and F.W. Taylor's scientific management on four bases (Perspective, Unity of Command, Applicability, Focus).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Fayol: top-level perspective, strict Unity of Command, universal applicability, improving overall administration; Taylor: shop-floor level, Functional Foremanship (8 bosses), specialized factory situations, worker productivity.",
+    "explanationSteps": [
+      "Step 1: Perspective: Fayol focused on Top-level management; Taylor focused on the Shop-floor / factory level.",
+      "Step 2: Unity of Command: Fayol strictly advocated Unity of Command; Taylor violated it via Functional Foremanship (8 specialists).",
+      "Step 3: Applicability & Focus: Fayol's principles are universally applicable to improve overall administration; Taylor's techniques focus specifically on boosting factory productivity."
+    ]
+  },
+  {
+    "id": "rep_12bst_009",
+    "chapterName": "Principles of Management",
+    "questionText": "Explain four features of Principles of Management (Universal applicability, General guidelines, Flexible, Contingent).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Apply to all organisations, act as flexible guidelines (not rigid straitjackets), formed by practice & experimentation, and contingent upon prevailing situations.",
+    "explanationSteps": [
+      "Step 1: Universal Applicability: Applicable across all types and sizes of organisations (business, schools, hospitals, government).",
+      "Step 2: General Guidelines & Flexible: Not ready-made rigid solutions; managers modify them creatively according to situation.",
+      "Step 3: Contingent & Behavioural: Application depends on prevailing conditions at a particular point of time, aiming primarily to influence human behaviour."
+    ]
+  },
+  {
+    "id": "rep_12bst_010",
+    "chapterName": "Business Environment",
+    "questionText": "Explain the five dimensions (PESTL) of Business Environment with one concrete example each.",
+    "mathExpression": "Economic | Social | Technological | Political | Legal",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Economic (interest/inflation/GST), Social (festivals/health trends), Technological (UPI/AI), Political (govt stability/Make in India), Legal (statutory warnings/Acts).",
+    "explanationSteps": [
+      "Step 1: Economic Environment: Interest rates, inflation, disposable income, stock market indices, and rupee value (e.g., lower home loan rates boost real estate).",
+      "Step 2: Social Environment: Customs, traditions, values, literacy, and lifestyle trends (e.g., festival demand spikes, shift toward organic/sugar-free foods).",
+      "Step 3: Technological Environment: Scientific innovations improving production/delivery (e.g., UPI digital payments, e-tickets, AI automation).",
+      "Step 4: Political & Legal Environment: Political ideology/stability (e.g., Digital India, Startup India) and Legislation/Court orders (e.g., mandatory health warning on tobacco packs, Consumer Protection Act 2019)."
+    ]
+  },
+  {
+    "id": "rep_12bst_011",
+    "chapterName": "Business Environment",
+    "questionText": "Explain any four points highlighting the importance of understanding Business Environment (First-mover advantage, Early warning signals, Tapping resources, Coping with rapid changes).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Identifies opportunities for first-mover advantage (e.g., Maruti Udyog), spots threats early, helps assemble resources, adapts to rapid change, and aids planning.",
+    "explanationSteps": [
+      "Step 1: First-Mover Advantage: Scanning opportunities early lets firms lead the market before rivals (e.g., Maruti Udyog launching compact cars).",
+      "Step 2: Early Warning Signals: Identifies threats on time so management can prepare defensively (e.g., spotting new foreign entrants).",
+      "Step 3: Tapping Useful Resources & Coping with Rapid Changes: Helps acquire inputs matching market demand and adapt smoothly to fast tech/fashion shifts.",
+      "Step 4: Assisting in Planning & Improving Performance: Provides objective facts for formulating strategies and continuously improving results."
+    ]
+  },
+  {
+    "id": "rep_12bst_012",
+    "chapterName": "Business Environment",
+    "questionText": "What is Demonetisation (8 November 2016)? State any four features or impacts of demonetisation on the Indian economy.",
+    "mathExpression": "₹500 & ₹1,000 notes withdrawn as legal tender (8 Nov 2016)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Withdrawal of ₹500 & ₹1,000 notes; features: tax administration measure, strict curbing of tax evasion, channelling household savings into formal banking, and creating a less-cash digital economy.",
+    "explanationSteps": [
+      "Step 1: On 8 November 2016, the Government of India demonetised ₹500 and ₹1,000 currency notes (~86% of cash in circulation) to curb corruption, counterfeiting, and black money.",
+      "Step 2: Feature 1 & 2: Viewed as a strict tax administration measure signalling that tax evasion would no longer be tolerated.",
+      "Step 3: Feature 3 & 4: Channelled idle cash savings into the formal banking system (lowering interest rates) and accelerated India's transition toward a less-cash, digital payment (UPI/RuPay) economy."
+    ]
+  },
+  {
+    "id": "rep_12bst_013",
+    "chapterName": "Business Environment",
+    "questionText": "Distinguish between Specific Forces and General Forces of Business Environment. State three features of Business Environment.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Specific forces affect individual firms directly (customers, suppliers, competitors, investors); General forces affect all firms indirectly (PESTL); Features: dynamic, uncertain, complex, relative.",
+    "explanationSteps": [
+      "Step 1: Specific Forces: Investors, customers, competitors, and suppliers—they affect individual enterprises directly and immediately in day-to-day operations.",
+      "Step 2: General Forces: Social, political, legal, economic, and technological conditions—they impact all enterprises broadly and indirectly.",
+      "Step 3: Key Features: Dynamic (keeps changing), Uncertain (hard to predict), Complex (interrelated parts), and Relativity (differs from country to country and region to region)."
+    ]
+  },
+  {
+    "id": "rep_12bst_014",
+    "chapterName": "Planning",
+    "questionText": "Explain the seven sequential steps involved in the Planning Process.",
+    "mathExpression": "Objectives → Premises → Alternatives → Evaluate → Select → Implement → Follow-up",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Setting objectives, 2. Developing premises, 3. Identifying alternatives, 4. Evaluating alternatives, 5. Selecting best alternative, 6. Implementing plan, 7. Follow-up action.",
+    "explanationSteps": [
+      "Step 1: Setting Objectives (what the organisation wants to achieve) → Developing Premises (assumptions/forecasts about future business conditions).",
+      "Step 2: Identifying Alternative Courses of Action → Evaluating Alternatives (weighing pros, cons, risk, and return of each option).",
+      "Step 3: Selecting the Best Alternative (decision-making point) → Implementing the Plan (putting resources and staff into action).",
+      "Step 4: Follow-up Action (monitoring execution continuously to ensure objectives are met on schedule)."
+    ]
+  },
+  {
+    "id": "rep_12bst_015",
+    "chapterName": "Planning",
+    "questionText": "'Planning does not guarantee success.' Explain any five limitations of Planning.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Leads to rigidity, may not work in dynamic environment, reduces creativity, involves huge costs, time-consuming, and does not guarantee success.",
+    "explanationSteps": [
+      "Step 1: Leads to Rigidity: Once a well-defined plan is drawn, managers hesitate to change it even when circumstances shift.",
+      "Step 2: May Not Work in a Dynamic Environment: Sudden economic, political, or competitive shocks can render forecasts useless.",
+      "Step 3: Reduces Creativity: Middle and lower managers blindly execute top-level plans instead of innovating.",
+      "Step 4: Huge Costs & Time-Consuming: Research, expert fees, and lengthy analysis consume time/money and still do not guarantee success if managers rely passively on past plans."
+    ]
+  },
+  {
+    "id": "rep_12bst_016",
+    "chapterName": "Planning",
+    "questionText": "Differentiate between Single-Use Plans and Standing Plans. Briefly explain Strategy, Policy, Procedure, Rule, and Budget.",
+    "mathExpression": "Single-Use: Budget, Programme | Standing: Policy, Procedure, Method, Rule",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Single-use plans handle non-recurring events (Budget, Programme); Standing plans handle recurring activities (Policy, Procedure, Rule, Method); Objectives & Strategy are neither.",
+    "explanationSteps": [
+      "Step 1: Single-Use Plans are crafted for one-time non-recurring events (e.g., Budget = numerical expression of expected results; Programme = detailed project package).",
+      "Step 2: Standing Plans are used repeatedly for recurring situations: Policy (general response guide), Procedure (exact chronological steps), Method (standardised way of doing one step), and Rule (strict statement with no discretion, e.g., 'No Smoking').",
+      "Step 3: Strategy is a comprehensive long-term blueprint defining direction, resource allocation, and competitive edge."
+    ]
+  },
+  {
+    "id": "rep_12bst_017",
+    "chapterName": "Planning",
+    "questionText": "Explain any four points of Importance of Planning in a business organisation.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Provides direction, reduces risks of uncertainty, reduces overlapping/wasteful activities, promotes innovation, facilitates decision-making, and establishes standards for controlling.",
+    "explanationSteps": [
+      "Step 1: Provides Direction & Reduces Uncertainty: Clearly states goals in advance so departments work together and managers anticipate future risks.",
+      "Step 2: Reduces Overlapping & Wasteful Activities: Eliminates confusion, duplication of effort, and resource waste.",
+      "Step 3: Facilitates Decision-Making & Sets Standards for Controlling: Helps choose the best alternative and provides benchmarks against which actual performance is compared."
+    ]
+  },
+  {
+    "id": "rep_12bst_018",
+    "chapterName": "Organising",
+    "questionText": "Differentiate between Functional Structure and Divisional Structure of an organisation (five points). When is each structure most suitable?",
+    "mathExpression": "Functional = By Functions (Single product) | Divisional = By Product Lines (Multi-product)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Functional groups by departments (economical, occupational specialisation, suits single-product firms); Divisional groups by product lines (costly due to duplication, easy profit accountability, suits diversified multi-product firms).",
+    "explanationSteps": [
+      "Step 1: Formation & Specialisation: Functional is formed based on functions (Production, Finance, HR) promoting occupational specialisation; Divisional is based on product lines promoting product specialisation.",
+      "Step 2: Cost & Duplication: Functional is economical with minimal duplication; Divisional is costly because each division duplicates functions.",
+      "Step 3: Responsibility & Managerial Development: Fixing profit accountability is difficult in Functional but easy in Divisional (each division is a profit centre); Divisional builds all-round managers.",
+      "Step 4: Suitability: Functional fits single-product companies; Divisional fits large diversified companies producing multiple unrelated product lines (e.g., cosmetics, garments, footwear)."
+    ]
+  },
+  {
+    "id": "rep_12bst_019",
+    "chapterName": "Organising",
+    "questionText": "What is Delegation of Authority? Explain its three elements (Authority, Responsibility, Accountability) and state why Accountability cannot be delegated.",
+    "mathExpression": "Authority (Downward) | Responsibility (Upward) | Accountability (Upward, Non-delegable)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Downward transfer of authority from superior to subordinate; Authority flows downward, Responsibility & Accountability flow upward; manager remains ultimately answerable even after delegating.",
+    "explanationSteps": [
+      "Step 1: Authority: Right of an individual to command subordinates and take decisions (flows downward; can be delegated).",
+      "Step 2: Responsibility: Obligation of a subordinate to properly perform the assigned duty (flows upward; cannot be entirely delegated).",
+      "Step 3: Accountability: Answerability for the final outcome of the assigned task (flows upward; CANNOT be delegated at all).",
+      "Step 4: Even after delegating work, the superior remains fully accountable to their own boss for the task's success or failure."
+    ]
+  },
+  {
+    "id": "rep_12bst_020",
+    "chapterName": "Organising",
+    "questionText": "Differentiate between Delegation and Decentralisation (four points). State three points of importance of Decentralisation.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Delegation is compulsory (between 2 levels, narrow scope); Decentralisation is an optional top-management policy (dispersed to lowest levels, wide scope) that speeds decisions and builds future managers.",
+    "explanationSteps": [
+      "Step 1: Nature & Scope: Delegation is compulsory (no manager can do everything alone) and narrow in scope (superior → immediate subordinate); Decentralisation is an optional policy decision with wide scope extending authority down to lowest levels.",
+      "Step 2: Control & Purpose: Delegation leaves close control with superior to lighten their workload; Decentralisation grants greater autonomy to lower units to empower the whole organisation.",
+      "Step 3: Importance of Decentralisation: Develops initiative among subordinates, builds managerial talent for the future, enables quick decision-making, relieves top management, and facilitates growth."
+    ]
+  },
+  {
+    "id": "rep_12bst_021",
+    "chapterName": "Organising",
+    "questionText": "Differentiate between Formal Organisation and Informal Organisation (four points).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Formal is deliberately created by management with official scalar chain and written rules; Informal emerges spontaneously from social interactions with grapevine communication and no fixed structure.",
+    "explanationSteps": [
+      "Step 1: Origin: Formal is deliberately designed by management; Informal emerges spontaneously out of social interaction among employees.",
+      "Step 2: Authority & Structure: Formal authority arises from official position with defined hierarchy; Informal authority arises from personal qualities with no rigid structure.",
+      "Step 3: Flow of Communication: Formal follows the Scalar Chain; Informal flows in any direction via the 'grapevine' (faster, though prone to rumours)."
+    ]
+  },
+  {
+    "id": "rep_12bst_022",
+    "chapterName": "Organising",
+    "questionText": "Explain the four sequential steps in the Organising Process.",
+    "mathExpression": "Identify & Divide Work → Departmentalisation → Assignment of Duties → Reporting Relationships",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Identification & division of work, 2. Departmentalisation, 3. Assignment of duties, 4. Establishing authority and reporting relationships.",
+    "explanationSteps": [
+      "Step 1: Identification and Division of Work: Break total work into manageable activities to avoid duplication and share burden.",
+      "Step 2: Departmentalisation: Group similar activities together into departments (functional or divisional) for specialisation.",
+      "Step 3: Assignment of Duties: Allocate jobs to individuals matching their skills and competencies.",
+      "Step 4: Establishing Authority and Reporting Relationships: Clearly clarify who reports to whom, creating a clear hierarchy and smooth coordination."
+    ]
+  },
+  {
+    "id": "rep_12bst_023",
+    "chapterName": "Staffing",
+    "questionText": "Differentiate between Internal Sources and External Sources of Recruitment. State three merits and two limitations of Internal Recruitment.",
+    "mathExpression": "Internal: Transfers, Promotions | External: Campus, Placement Agencies, Web Portals",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Internal (Transfers/Promotions) is cheap, motivates staff, and needs less induction, but stops fresh talent ('inbreeding') and cannot suit new enterprises; External brings fresh talent and wide choice.",
+    "explanationSteps": [
+      "Step 1: Internal Sources (within enterprise): Transfers (horizontal shift, no status/pay change) and Promotions (vertical shift to higher responsibility/pay).",
+      "Step 2: Merits of Internal: Economical, motivates existing employees, reliable evaluation of known candidates, and minimal orientation/training cost.",
+      "Step 3: Limitations of Internal: Prevents infusion of fresh talent ('inbreeding'), employees may become lethargic if promotions are time-bound, and unsuitable for new organisations.",
+      "Step 4: External Sources (Direct recruitment, Casual callers, Advertisements, Campus recruitment, Placement agencies, Web publishing) offer wider choice and fresh competitive talent."
+    ]
+  },
+  {
+    "id": "rep_12bst_024",
+    "chapterName": "Staffing",
+    "questionText": "Explain the sequential steps in the Employee Selection Process. Why is Selection called a 'negative process'?",
+    "mathExpression": "Screening → Selection Tests → Interview → Reference Checks → Decision → Medical → Job Offer → Contract",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Selection eliminates unsuitable applicants at each stage (hence 'negative process') to pick the best fit through 8 steps from Preliminary Screening to Contract of Employment.",
+    "explanationSteps": [
+      "Step 1: Preliminary Screening (eliminates unqualified applicants) → Selection Tests (Intelligence, Aptitude, Personality, Trade, Interest tests).",
+      "Step 2: Employment Interview (in-depth face-to-face evaluation) → Reference and Background Checks (verifying character and past record).",
+      "Step 3: Selection Decision (by concerned manager) → Medical Examination (ensuring physical fitness).",
+      "Step 4: Job Offer (letter of appointment) → Contract of Employment (terms, pay, duties). It is a 'negative process' because more candidates are rejected than selected."
+    ]
+  },
+  {
+    "id": "rep_12bst_025",
+    "chapterName": "Staffing",
+    "questionText": "Differentiate between On-the-Job Training and Off-the-Job Training. Explain Apprenticeship Programme, Internship Training, and Vestibule Training.",
+    "mathExpression": "On-the-Job: Learning while doing | Off-the-Job: Learning before doing",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Apprenticeship (under master worker — plumbers/electricians), Internship (joint college + firm — doctors/CAs), Vestibule (Off-the-job dummy equipment replica for costly machines).",
+    "explanationSteps": [
+      "Step 1: On-the-Job (learning while doing at actual workplace) vs Off-the-Job (learning before doing away from actual work floor).",
+      "Step 2: Apprenticeship Programme (On-the-Job): Trainee works under guidance of a master worker to acquire skilled trades (e.g., electricians, plumbers, ironworkers).",
+      "Step 3: Internship Training (On-the-Job): Joint programme between educational institutions and business firms providing practical experience alongside theory (e.g., CAs, doctors, engineers).",
+      "Step 4: Vestibule Training (Off-the-Job): Employees learn on exact dummy/model machines away from the actual shop floor—ideal when handling sophisticated, expensive, or delicate equipment."
+    ]
+  },
+  {
+    "id": "rep_12bst_026",
+    "chapterName": "Staffing",
+    "questionText": "Differentiate between Training and Development (three points). Explain Workload Analysis vs Workforce Analysis in the Staffing Process.",
+    "mathExpression": "Understaffed (WL > WF) | Overstaffed (WF > WL)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Training is short-term job-oriented skill building; Development is long-term career-oriented holistic growth; Workload analysis estimates staff needed, Workforce analysis reveals existing staff.",
+    "explanationSteps": [
+      "Step 1: Training vs Development: Training is job-oriented (short-term, builds technical skills for current job); Development is career-oriented (continuous, builds overall personality and leadership potential).",
+      "Step 2: Workload Analysis: Estimates the number and types of human resources NECESSARY to perform various jobs in the organisation.",
+      "Step 3: Workforce Analysis: Reveals the number and types of employees CURRENTLY AVAILABLE—comparing both identifies understaffing or overstaffing."
+    ]
+  },
+  {
+    "id": "rep_12bst_027",
+    "chapterName": "Staffing",
+    "questionText": "Explain the five types of Selection Tests used by companies to evaluate job candidates (Intelligence, Aptitude, Personality, Trade, and Interest tests).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Intelligence (IQ/learning ability), Aptitude (potential to learn new skills), Personality (emotions/maturity/values), Trade (existing job skill), Interest (pattern of job preference).",
+    "explanationSteps": [
+      "Step 1: Intelligence Test measures IQ, reasoning, and decision-making capacity; Aptitude Test measures an individual's potential for learning new skills.",
+      "Step 2: Personality Test provides clues to a person's emotions, reactions, maturity, and value system (hardest to design).",
+      "Step 3: Trade Test measures existing practical skills already possessed by the candidate; Interest Test identifies the areas of work that fascinate the candidate."
+    ]
+  },
+  {
+    "id": "rep_12bst_028",
+    "chapterName": "Directing",
+    "questionText": "Explain Abraham Maslow's Need Hierarchy Theory of Motivation with its five levels in order and state two assumptions of the theory.",
+    "mathExpression": "Physiological → Safety/Security → Affiliation/Belonging → Esteem → Self-Actualisation",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Five sequential needs: (1) Basic Physiological (salary), (2) Safety/Security (pension/job security), (3) Affiliation (cordial relations), (4) Esteem (status/job title), (5) Self-Actualisation (self-fulfilment).",
+    "explanationSteps": [
+      "Step 1: Level 1 & 2: Basic Physiological Needs (hunger, shelter — met by basic salary) → Safety/Security Needs (physical & economic security — met by job permanence, PF, pension).",
+      "Step 2: Level 3 & 4: Affiliation/Belongingness Needs (friendship, acceptance — met by cordial peer relations) → Esteem Needs (self-respect, recognition, status — met by job title & praise).",
+      "Step 3: Level 5: Self-Actualisation Needs (highest level — becoming all one is capable of becoming, achieving personal growth and self-fulfilment).",
+      "Step 4: Key Assumptions: People's behaviour is based on needs; a satisfied need can no longer motivate; a person moves to the next higher level only after the lower need is satisfied."
+    ]
+  },
+  {
+    "id": "rep_12bst_029",
+    "chapterName": "Directing",
+    "questionText": "Explain any four Financial Incentives and four Non-Financial Incentives used to motivate employees.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Financial: Pay/allowances, Bonus, Profit-sharing, Co-partnership/ESOPs, Perquisites; Non-Financial: Status, Career advancement, Job enrichment, Employee recognition, Job security, Participation.",
+    "explanationSteps": [
+      "Step 1: Financial Incentives (measurable in money): Pay & allowances, Productivity-linked wage incentives, Bonus, Profit-sharing, Co-partnership / Stock Options (ESOPs), Retirement benefits, and Perquisites (car/housing).",
+      "Step 2: Non-Financial Incentives (psychological/social satisfaction): Status (ranking/authority), Organisational climate, Career advancement opportunity, and Job enrichment (variety & autonomy).",
+      "Step 3: More Non-Financial: Employee recognition programmes (awards/certificates), Job security, Employee participation in decisions, and Employee empowerment."
+    ]
+  },
+  {
+    "id": "rep_12bst_030",
+    "chapterName": "Directing",
+    "questionText": "Explain the three styles of Leadership (Autocratic/Authoritative, Democratic/Participative, and Laissez-Faire/Free-Rein) with their suitability.",
+    "mathExpression": "Autocratic (Boss-centred) | Democratic (Group-centred) | Laissez-Faire (Subordinate-centred)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Autocratic gives orders without consultation (fast decisions/emergencies); Democratic consults group before deciding (high morale); Laissez-Faire grants full autonomy to highly skilled self-motivated staff.",
+    "explanationSteps": [
+      "Step 1: Autocratic (Authoritative): Leader centralises power, issues strict orders, and expects obedience ('dogmatic'); effective for quick crisis decisions or unskilled/unmotivated workers.",
+      "Step 2: Democratic (Participative): Leader develops action plans in consultation with subordinates and encourages participation; boosts morale, job satisfaction, and quality of decisions.",
+      "Step 3: Laissez-Faire (Free-Rein): Leader avoids using power, acts merely as a facilitator, and lets subordinates set their own objectives; works only when subordinates are highly competent, experienced, and self-motivated."
+    ]
+  },
+  {
+    "id": "rep_12bst_031",
+    "chapterName": "Directing",
+    "questionText": "Explain the four categories of Communication Barriers (Semantic, Psychological, Organisational, and Personal) with two examples of each.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Semantic (badly expressed message, technical jargon, faulty translation), Psychological (premature evaluation, lack of attention, distrust), Organisational (rigid rules, status, complex structure), Personal (fear of authority, lack of confidence).",
+    "explanationSteps": [
+      "Step 1: Semantic Barriers (encoding/decoding language issues): Badly expressed message, symbols with different meanings, faulty translations, unclarified assumptions, and technical jargon.",
+      "Step 2: Psychological/Emotional Barriers: Premature evaluation (judging before listening), lack of attention, loss by transmission/poor retention, and distrust.",
+      "Step 3: Organisational Barriers: Rigid organisational policies, complex multi-level structure, status differences, and lack of organisational communication facilities.",
+      "Step 4: Personal Barriers: Fear of challenge to authority, lack of confidence of superior in subordinates, unwillingness to communicate, and lack of proper incentives."
+    ]
+  },
+  {
+    "id": "rep_12bst_032",
+    "chapterName": "Directing",
+    "questionText": "Explain the four elements of Directing (Supervision, Motivation, Leadership, Communication). Suggest four measures to improve communication effectiveness.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Elements: Supervision, Motivation, Leadership, Communication; Improve via clarifying ideas beforehand, consulting others, matching receiver's language, active listening, and ensuring proper feedback.",
+    "explanationSteps": [
+      "Step 1: Four Elements: Supervision (overseeing subordinates), Motivation (stimulating will to work), Leadership (influencing behaviour toward goals), and Communication (exchanging ideas for common understanding).",
+      "Step 2: Measures to overcome barriers: Clarify ideas before communicating, communicate according to needs of the receiver, and consult others before communicating.",
+      "Step 3: Be aware of language/tone/body language, ensure proper feedback, follow up communications, and be a good listener."
+    ]
+  },
+  {
+    "id": "rep_12bst_033",
+    "chapterName": "Controlling",
+    "questionText": "Explain the five sequential steps in the Controlling Process, including Critical Point Control (CPC) and Management by Exception (MBE).",
+    "mathExpression": "Standards → Measure Actual → Compare → Analyse Deviations (CPC & MBE) → Corrective Action",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Setting standards, 2. Measuring actual performance, 3. Comparing actual vs standards, 4. Analysing deviations (CPC focuses on Key Result Areas; MBE escalates only significant deviations), 5. Corrective action.",
+    "explanationSteps": [
+      "Step 1: Setting Performance Standards (quantitative & qualitative benchmarks) → Measuring Actual Performance (personal observation, reports, sample checking).",
+      "Step 2: Comparing Actual Performance with Standards to identify deviations.",
+      "Step 3: Analysing Deviations via two principles: (a) Critical Point Control (CPC) — focus control on Key Result Areas (KRAs) critical to success (e.g., 5% rise in labour cost is more serious than 15% rise in postal cost); (b) Management by Exception (MBE) — 'an attempt to control everything ends up controlling nothing'; report only significant deviations beyond permissible range.",
+      "Step 4: Taking Corrective Action (training, machine repair, or revising unrealistic standards)."
+    ]
+  },
+  {
+    "id": "rep_12bst_034",
+    "chapterName": "Controlling",
+    "questionText": "'Planning and Controlling are inseparable twins of management.' Explain the relationship between Planning and Controlling (including why both are backward-looking and forward-looking).",
+    "mathExpression": "Planning without Controlling is meaningless; Controlling without Planning is blind.",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Planning sets the standards for Controlling; Controlling ensures plans are achieved and feeds past data back to improve future Planning — hence both look forward and backward.",
+    "explanationSteps": [
+      "Step 1: Controlling is blind without Planning: If no standards are set in advance by planning, managers have nothing to compare actual performance against.",
+      "Step 2: Planning is meaningless without Controlling: Without monitoring and corrective action, plans remain mere wishes on paper.",
+      "Step 3: Prescriptive vs Evaluative: Planning is prescriptive (suggests best course), while Controlling is evaluative (checks if decisions were executed).",
+      "Step 4: Both Forward & Backward-Looking: Planning looks forward (future goals) and backward (uses past experience); Controlling looks backward (post-mortem of past work) and forward (corrective actions improve future performance)."
+    ]
+  },
+  {
+    "id": "rep_12bst_035",
+    "chapterName": "Controlling",
+    "questionText": "Explain any four points of Importance of Controlling in an organisation.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Accomplishes organisational goals, judges accuracy of standards, makes efficient use of resources, improves employee motivation, ensures order & discipline, and facilitates coordination.",
+    "explanationSteps": [
+      "Step 1: Accomplishing Organisational Goals & Judging Accuracy of Standards: Tracks progress toward targets and verifies whether set benchmarks remain realistic.",
+      "Step 2: Efficient Use of Resources: Minimises wastage and spoilage by ensuring every activity follows pre-set norms.",
+      "Step 3: Employee Motivation, Order & Discipline: Clear standards motivate staff to perform well and minimize dishonest/careless behaviour through systematic checks."
+    ]
+  },
+  {
+    "id": "rep_12bst_036",
+    "chapterName": "Controlling",
+    "questionText": "Case-based Concept: A production manager notices that 2% defective units (within 3% tolerance) occurred, while manufacturing cost rose by 8% (above 2% tolerance). Which two principles of deviation analysis apply here and why?",
+    "mathExpression": "2% defects ≤ 3% (Ignore via MBE) | 8% cost > 2% (Immediate KRA action via CPC)",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Management by Exception (ignore 2% defect within 3% tolerance) and Critical Point Control (act immediately on 8% manufacturing cost surge in a Key Result Area).",
+    "explanationSteps": [
+      "Step 1: Management by Exception (MBE): The 2% defect rate is within the acceptable 3% range, so top management should not waste time on it.",
+      "Step 2: Critical Point Control (CPC): Manufacturing cost is a Key Result Area (KRA) directly hurting profitability; an 8% spike demands immediate managerial attention.",
+      "Step 3: Applying both saves managerial time while protecting core enterprise viability."
+    ]
+  },
+  {
+    "id": "rep_12bst_037",
+    "chapterName": "Financial Management",
+    "questionText": "What is 'Trading on Equity' (Financial Leverage)? Explain with a numerical example how increasing debt increases Earnings Per Share (EPS) only when ROI > Rate of Interest.",
+    "mathExpression": "Favourable Leverage: ROI > Cost of Debt → EPS rises",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Using fixed-cost debt alongside equity to boost shareholders' EPS; works favourably ONLY when ROI > Rate of Interest (interest is also tax-deductible).",
+    "explanationSteps": [
+      "Step 1: Trading on Equity refers to increasing return on equity shares (EPS) by including cheaper fixed-interest debt in the capital structure.",
+      "Step 2: Example (Total Capital ₹30L, EBIT ₹4L, Tax 30%, Debt @ 10%, Share FV ₹10): Plan A (All Equity: 3L shares) → EBT = ₹4L, EAT = ₹2.8L ⇒ EPS = ₹0.93.",
+      "Step 3: Plan B (₹20L Equity = 2L shares + ₹10L 10% Debt) → Interest = ₹1L, EBT = ₹3L, EAT = ₹2.1L ⇒ EPS = ₹2.1L / 2L = ₹1.05 (Higher!).",
+      "Step 4: Condition: Here ROI = (4L/30L)×100 = 13.33% > 10% interest rate (Favourable leverage). If ROI < Interest Rate, adding debt REDUCES EPS."
+    ]
+  },
+  {
+    "id": "rep_12bst_038",
+    "chapterName": "Financial Management",
+    "questionText": "Explain the three major Financial Decisions (Investment / Capital Budgeting, Financing, and Dividend Decision) and state three factors affecting Dividend Decision.",
+    "mathExpression": "Primary Objective of Financial Management = Wealth Maximisation of Shareholders",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Investment (long-term asset allocation), Financing (debt vs equity mix), Dividend (distribute vs retain profit); Dividend factors: Earnings, Cash flow, Growth opportunities, Taxation policy.",
+    "explanationSteps": [
+      "Step 1: Investment Decision (Capital Budgeting): Deciding how funds are invested in long-term fixed assets based on cash flows, rate of return, and investment criteria.",
+      "Step 2: Financing Decision: Determining proportion of funds to raise from long-term sources (Debt vs Equity) based on cost, risk, floatation cost, cash flow, and control.",
+      "Step 3: Dividend Decision: Deciding how much net profit to distribute as dividends versus retain for reinvestment.",
+      "Step 4: Factors affecting Dividend Decision: Amount & stability of earnings, Cash flow position, Growth opportunities (high growth → lower dividend), Shareholders' preference, and Taxation policy."
+    ]
+  },
+  {
+    "id": "rep_12bst_039",
+    "chapterName": "Financial Management",
+    "questionText": "Explain any four factors affecting the Working Capital requirements of a business.",
+    "mathExpression": "Net Working Capital = Current Assets - Current Liabilities",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Nature of business (manufacturing > trading), Scale of operations, Business cycle (boom > depression), Production cycle (longer cycle → more WC), Credit allowed, and Inflation.",
+    "explanationSteps": [
+      "Step 1: Nature of Business & Scale: Trading/service firms need less working capital than manufacturing firms that hold raw materials and WIP; larger scale requires higher working capital.",
+      "Step 2: Production Cycle: Longer processing time from raw material to finished goods locks up funds longer, needing more working capital.",
+      "Step 3: Credit Allowed & Availed: Liberal credit to customers increases working capital need; liberal credit from suppliers reduces it.",
+      "Step 4: Business Cycle, Seasonal Factors & Inflation: Boom periods, peak seasons, and rising prices increase working capital requirements."
+    ]
+  },
+  {
+    "id": "rep_12bst_040",
+    "chapterName": "Financial Management",
+    "questionText": "Explain any four factors affecting Fixed Capital requirements of a business.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Nature of business (manufacturing > trading), Scale of operations, Choice of technique (capital-intensive > labour-intensive), Technology upgradation, Diversification, and Leasing availability.",
+    "explanationSteps": [
+      "Step 1: Nature & Scale of Business: Manufacturing enterprises and large-scale operations require heavy investment in land, plant, and machinery.",
+      "Step 2: Choice of Technique: Capital-intensive (automated) firms need far higher fixed capital than labour-intensive firms.",
+      "Step 3: Technology Upgradation & Diversification: Industries with fast-changing tech (IT/telecom) or diversified product lines need higher fixed capital.",
+      "Step 4: Financing Alternatives (Leasing) & Collaboration: Leasing assets or sharing facilities (like shared bank ATMs) reduces fixed capital investment."
+    ]
+  },
+  {
+    "id": "rep_12bst_041",
+    "chapterName": "Financial Markets",
+    "questionText": "Differentiate between Primary Market (New Issues Market) and Secondary Market (Stock Exchange) on four bases.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Primary sells NEW securities directly by company to investors (fixed price, direct capital formation); Secondary trades EXISTING securities among investors (market-driven price, provides liquidity).",
+    "explanationSteps": [
+      "Step 1: Type of Securities: Primary deals in NEW securities issued for the first time; Secondary deals in EXISTING previously issued securities.",
+      "Step 2: Parties Involved & Buying/Selling: In Primary, company sells directly to investors (only buying by investors); in Secondary, investors trade among themselves (both buying and selling).",
+      "Step 3: Capital Formation & Price: Primary directly promotes capital formation with prices decided by management; Secondary enhances liquidity indirectly with prices determined by demand and supply."
+    ]
+  },
+  {
+    "id": "rep_12bst_042",
+    "chapterName": "Financial Markets",
+    "questionText": "Explain the Protective, Regulatory, and Developmental functions of SEBI (Securities and Exchange Board of India).",
+    "mathExpression": "SEBI Functions: Protective | Regulatory | Developmental",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Protective: bans insider trading & price rigging; Regulatory: registers brokers/mutual funds & conducts audits; Developmental: trains intermediaries & promotes online e-trading.",
+    "explanationSteps": [
+      "Step 1: Protective Functions: Prohibits fraudulent/unfair trade practices (price rigging, misleading statements), controls insider trading with strict penalties, and promotes investor education.",
+      "Step 2: Regulatory Functions: Registers and regulates brokers, sub-brokers, merchant bankers, and mutual funds; regulates takeover bids; conducts inspections, enquiries, and audits of stock exchanges.",
+      "Step 3: Developmental Functions: Conducts training of intermediaries, promotes research/publication, and permits flexible modern systems like internet trading and optional underwriting."
+    ]
+  },
+  {
+    "id": "rep_12bst_043",
+    "chapterName": "Financial Markets",
+    "questionText": "Explain the Trading and Settlement Procedure on a Stock Exchange (including Demat account and T+1 rolling settlement). State three functions of a Stock Exchange.",
+    "mathExpression": "Select Broker → Open Demat A/c → Place Order → Match & Execute → Contract Note → T+1 Settlement",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Steps: Select SEBI-registered broker, open Demat & Trading A/c (NSDL/CDSL), place order, electronic matching, receive Contract Note (24 hrs), complete pay-in/pay-out on T+1 basis.",
+    "explanationSteps": [
+      "Step 1: Select a SEBI-registered broker (sign KYC/agreement) and open a Demat Account with a Depository Participant (linked to NSDL or CDSL) plus a bank account.",
+      "Step 2: Place buy/sell order specifying price and quantity; broker executes it electronically on the exchange terminal at the best matched price.",
+      "Step 3: Broker issues a legally binding Contract Note within 24 hours; cash/shares are exchanged via pay-in and pay-out under T+1 rolling settlement.",
+      "Step 4: Stock Exchange Functions: Provides liquidity & marketability, pricing of securities, safety of transactions, and spreading equity cult."
+    ]
+  },
+  {
+    "id": "rep_12bst_044",
+    "chapterName": "Marketing Management",
+    "questionText": "Compare the five Marketing Management Philosophies: Production Concept, Product Concept, Selling Concept, Marketing Concept, and Societal Marketing Concept.",
+    "mathExpression": "Production (Quantity) → Product (Quality) → Selling (Push) → Marketing (Customer Needs) → Societal (Needs + Social Welfare)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Production: affordability/availability; Product: superior quality; Selling: aggressive promotion; Marketing: customer satisfaction; Societal: customer satisfaction + long-term environmental/social welfare.",
+    "explanationSteps": [
+      "Step 1: Production Concept: Focuses on large-scale, low-cost, widely available production; Product Concept: Focuses on continuous quality and feature improvements.",
+      "Step 2: Selling Concept: Believes customers must be aggressively persuaded via advertising and salesmanship to buy existing products.",
+      "Step 3: Marketing Concept: Starts with identifying target market needs and earns profit through customer satisfaction.",
+      "Step 4: Societal Marketing Concept: Extends Marketing Concept by adding long-term social and ecological welfare (e.g., eco-friendly packaging, pollution control)."
+    ]
+  },
+  {
+    "id": "rep_12bst_045",
+    "chapterName": "Marketing Management",
+    "questionText": "Explain the 4 Ps of Marketing Mix (Product, Price, Place, Promotion). Explain the three levels of Packaging with examples.",
+    "mathExpression": "4 Ps: Product | Price | Place | Promotion",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Product (branding/packaging/labelling), Price (value charged), Place (physical distribution/channels), Promotion (advertising/PR/personal selling); Packaging levels: Primary (tube), Secondary (cardboard box), Transportation (corrugated carton).",
+    "explanationSteps": [
+      "Step 1: 4 Ps: Product (goods/services + branding, packaging, labelling), Price (monetary value charged), Place (channels & logistics making goods available), Promotion (informing and persuading buyers).",
+      "Step 2: Primary Packaging: Immediate container holding the product (e.g., toothpaste tube).",
+      "Step 3: Secondary Packaging: Additional protective/branding layer discarded when use begins (e.g., cardboard toothpaste box).",
+      "Step 4: Transportation Packaging: Bulk outer packaging for storage and shipping (e.g., corrugated box holding 100 toothpaste boxes)."
+    ]
+  },
+  {
+    "id": "rep_12bst_046",
+    "chapterName": "Marketing Management",
+    "questionText": "Differentiate between Advertising and Personal Selling (four points). State three factors affecting the Price determination of a product.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Advertising is impersonal, non-flexible mass reach (no instant feedback); Personal Selling is face-to-face, flexible, direct feedback; Pricing factors: Product cost, Utility & demand, Competition, Govt regulations.",
+    "explanationSteps": [
+      "Step 1: Advertising: Impersonal paid mass communication, standardised/inflexible message, wide reach at low cost per person, no direct immediate feedback.",
+      "Step 2: Personal Selling: Direct face-to-face personal interaction, highly flexible message tailored to buyer, narrow reach with high cost per person, immediate direct feedback.",
+      "Step 3: Pricing Factors: (i) Product Cost (sets floor price), (ii) Utility & Demand / Elasticity (sets ceiling price), (iii) Extent of Competition, and (iv) Government/Legal regulations."
+    ]
+  },
+  {
+    "id": "rep_12bst_047",
+    "chapterName": "Marketing Management",
+    "questionText": "Explain the four elements of Promotion Mix (Advertising, Personal Selling, Sales Promotion, and Public Relations) and state four functions of Labelling.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Sales Promotion gives short-term incentives (discounts/coupons); PR builds favourable public image; Labelling describes contents, identifies brand, grades product, and fulfils legal disclosures.",
+    "explanationSteps": [
+      "Step 1: Promotion Mix: Advertising (impersonal mass persuasion), Personal Selling (face-to-face selling), Sales Promotion (short-term incentives like rebates, coupons, free samples), and Public Relations (managing goodwill/image via press & events).",
+      "Step 2: Functions of Labelling: (i) Describes the product and specifies contents/usage/expiry, (ii) Identifies the product/brand, (iii) Helps in grading products (e.g., Green/Yellow/Red tea grades).",
+      "Step 3: (iv) Promotes sales via attractive designs and provides mandatory statutory information (e.g., 'Smoking is injurious to health', MRP, Veg/Non-veg dot)."
+    ]
+  },
+  {
+    "id": "rep_12bst_048",
+    "chapterName": "Consumer Protection",
+    "questionText": "Explain the six Consumer Rights provided under the Consumer Protection Act, 2019.",
+    "mathExpression": "Safety | Be Informed | Be Assured (Choose) | Be Heard | Seek Redressal | Consumer Education",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Right to Safety, 2. Right to be Informed, 3. Right to be Assured (Choose), 4. Right to be Heard, 5. Right to Seek Redressal, 6. Right to Consumer Education.",
+    "explanationSteps": [
+      "Step 1: Right to Safety: Protection against hazardous goods/services (look for ISI, AGMARK, FPO marks). Right to be Informed: Complete info on ingredients, MRP, expiry, and usage.",
+      "Step 2: Right to be Assured (Choose): Freedom to choose from a variety of products at competitive prices without forced bundling.",
+      "Step 3: Right to be Heard: Right to file complaints and be assured of fair consideration via company grievance cells and consumer forums.",
+      "Step 4: Right to Seek Redressal (replacement, refund, compensation) and Right to Consumer Education (acquiring knowledge to stay an informed consumer throughout life)."
+    ]
+  },
+  {
+    "id": "rep_12bst_049",
+    "chapterName": "Consumer Protection",
+    "questionText": "Explain the three-tier Redressal Machinery under the Consumer Protection Act, 2019 (District, State, and National Commission) with their latest pecuniary jurisdiction limits and appeal timelines.",
+    "mathExpression": "District: ≤ ₹1 Cr (or revised ₹50L) | State: ₹1 Cr–₹10 Cr | National: > ₹10 Cr",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "CPA 2019 (NCERT): District ≤ ₹1 crore (appeal to State in 45 days); State > ₹1 crore to ₹10 crore (appeal to National in 30 days); National > ₹10 crore (appeal to Supreme Court in 30 days).",
+    "explanationSteps": [
+      "Step 1: District Commission: Handles complaints where value of goods/services paid does not exceed ₹1 crore (per NCERT CPA 2019; revised rules 2021: up to ₹50 lakh). Appeal to State Commission within 45 days.",
+      "Step 2: State Commission: Handles complaints exceeding ₹1 crore up to ₹10 crore (revised: ₹50 lakh–₹2 crore) plus appeals against District orders. Appeal to National Commission within 30 days.",
+      "Step 3: National Commission (NCDRC): Handles complaints exceeding ₹10 crore (revised: > ₹2 crore) plus appeals against State orders. Appeal lies to Supreme Court within 30 days (for original jurisdiction cases)."
+    ]
+  },
+  {
+    "id": "rep_12bst_050",
+    "chapterName": "Consumer Protection",
+    "questionText": "State any four responsibilities of a consumer and mention any four reliefs/remedies available to an aggrieved consumer under the Consumer Protection Act, 2019.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Responsibilities: buy standardised goods, insist on cash memo, read labels carefully, file complaints honestly; Reliefs: remove defect, replace product, refund price, pay compensation, discontinue unfair practice.",
+    "explanationSteps": [
+      "Step 1: Consumer Responsibilities: (i) Buy only standardised goods (ISI, AGMARK, Hallmark), (ii) Ask for a cash memo/bill as legal proof of purchase, (iii) Read labels carefully for MRP/expiry, (iv) Assert yourself and file genuine complaints.",
+      "Step 2: Reliefs Available: (i) Remove defect in goods or deficiency in service, (ii) Replace defective product with a new defect-free one.",
+      "Step 3: (iii) Refund the price paid, (iv) Pay reasonable compensation for loss/injury and punitive damages, and (v) Discontinue unfair trade practices or withdraw hazardous goods."
+    ]
+  }
+]

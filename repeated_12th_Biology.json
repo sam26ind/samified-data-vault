@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "rep_12b_001",
+    "chapterName": "Sexual Reproduction in Flowering Plants",
+    "questionText": "Describe the structure of a mature 7-celled, 8-nucleate embryo sac (female gametophyte) in angiosperms with its functional parts.",
+    "mathExpression": "1 Egg + 2 Synergids + 3 Antipodals + 1 Central Cell (2 Polar Nuclei) = 7 cells, 8 nuclei",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mature embryo sac is 7-celled, 8-nucleate: Egg apparatus (1 egg + 2 synergids with filiform apparatus) at micropylar end, 3 antipodals at chalazal end, and 1 central cell with 2 polar nuclei.",
+    "explanationSteps": [
+      "Step 1: A single functional megaspore undergoes three sequential mitotic nuclear divisions (free-nuclear) to form 8 nuclei.",
+      "Step 2: Micropylar End (Egg Apparatus): Consists of 1 egg cell and 2 synergids containing cellular thickenings called filiform apparatus that guide the pollen tube.",
+      "Step 3: Chalazal End: Consists of 3 antipodal cells.",
+      "Step 4: Central Cell: The largest cell containing 2 polar nuclei; thus the mature angiosperm embryo sac is 7-celled and 8-nucleate."
+    ]
+  },
+  {
+    "id": "rep_12b_002",
+    "chapterName": "Sexual Reproduction in Flowering Plants",
+    "questionText": "Explain the process of Double Fertilisation in angiosperms. What are the post-fertilisation fates of the zygote and primary endosperm nucleus (PEN)?",
+    "mathExpression": "Syngamy (n + n → 2n Zygote) + Triple Fusion (n + 2n → 3n PEN)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Double fertilisation = Syngamy (forms diploid 2n zygote → embryo) + Triple Fusion (forms triploid 3n PEN → endosperm for nourishment).",
+    "explanationSteps": [
+      "Step 1: The pollen tube discharges two haploid male gametes (n) into one of the synergids of the embryo sac.",
+      "Step 2: Syngamy: One male gamete (n) fuses with the egg cell (n) to form a diploid zygote (2n), which develops into the embryo.",
+      "Step 3: Triple Fusion: The second male gamete (n) fuses with two polar nuclei (n + n) in the central cell to form the triploid Primary Endosperm Nucleus (PEN, 3n).",
+      "Step 4: Because two fusions occur in one embryo sac, it is called double fertilisation; PEN develops into nutritive endosperm."
+    ]
+  },
+  {
+    "id": "rep_12b_003",
+    "chapterName": "Sexual Reproduction in Flowering Plants",
+    "questionText": "Describe the four wall layers of a microsporangium (anther) and explain the crucial role of the Tapetum.",
+    "mathExpression": "Epidermis → Endothecium → Middle Layers → Tapetum",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Outer three layers (epidermis, endothecium, middle layers) protect and aid dehiscence; innermost tapetum nourishes developing pollen grains.",
+    "explanationSteps": [
+      "Step 1: A microsporangium is surrounded by four wall layers from outside to inside: Epidermis, Endothecium, Middle layers, and Tapetum.",
+      "Step 2: The outer three layers perform the function of protection and help in dehiscence (splitting) of the anther to release pollen.",
+      "Step 3: Tapetum is the innermost layer with dense cytoplasm and often more than one nucleus; it provides nourishment to developing pollen grains and secretes sporopollenin."
+    ]
+  },
+  {
+    "id": "rep_12b_004",
+    "chapterName": "Sexual Reproduction in Flowering Plants",
+    "questionText": "What are outbreeding devices in flowering plants? Explain any four mechanisms plants use to discourage self-pollination and promote cross-pollination.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Non-synchronised pollen release/stigma receptivity, spatial separation (herkogamy), self-incompatibility, and unisexual flowers (dioecy/monoecy).",
+    "explanationSteps": [
+      "Step 1: Continued self-pollination causes inbreeding depression, so plants evolve outbreeding devices to promote cross-pollination.",
+      "Step 2: Dichogamy (Non-synchronisation): Pollen release and stigma receptivity occur at different times.",
+      "Step 3: Herkogamy & Self-incompatibility: Anther and stigma are placed at different positions, or genetic self-incompatibility prevents self-pollen germination.",
+      "Step 4: Unisexuality: Production of unisexual flowers—monoecious (maize/castor prevents autogamy) or dioecious (papaya prevents both autogamy and geitonogamy)."
+    ]
+  },
+  {
+    "id": "rep_12b_005",
+    "chapterName": "Sexual Reproduction in Flowering Plants",
+    "questionText": "Differentiate between Apomixis, Parthenocarpy, and Polyembryony with one example each. Why is apomixis valuable to the hybrid seed industry?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Apomixis: seed without fertilisation (Asteraceae/grasses); Parthenocarpy: seedless fruit without fertilisation (banana); Polyembryony: >1 embryo per seed (Citrus/Mango).",
+    "explanationSteps": [
+      "Step 1: Apomixis is a form of asexual reproduction mimicking sexual reproduction to produce seeds without fertilisation (e.g., grasses, Asteraceae).",
+      "Step 2: Parthenocarpy is development of fruit without fertilisation, resulting in seedless fruits (e.g., banana).",
+      "Step 3: Polyembryony is occurrence of more than one embryo in a single seed (e.g., Citrus, Mango).",
+      "Step 4: Value in hybrid seeds: Apomictic hybrids show no segregation of traits in progeny, allowing farmers to reuse saved hybrid seeds year after year without buying costly new seeds."
+    ]
+  },
+  {
+    "id": "rep_12b_006",
+    "chapterName": "Human Reproduction",
+    "questionText": "Explain the process of Spermatogenesis with a schematic flowchart and mention the roles of GnRH, LH, FSH, Sertoli cells, and Leydig cells.",
+    "mathExpression": "Spermatogonia (2n) → Primary (2n) → Secondary (n) → Spermatids (n) → Spermatozoa (n)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "GnRH stimulates LH (acts on Leydig cells → androgens) and FSH (acts on Sertoli cells → spermiogenesis).",
+    "explanationSteps": [
+      "Step 1: Diploid spermatogonia (2n) multiply by mitosis and grow into Primary spermatocytes (2n).",
+      "Step 2: Meiosis I forms two haploid Secondary spermatocytes (n); Meiosis II forms four equal haploid Spermatids (n), which transform into motile Spermatozoa (sperms) via spermiogenesis.",
+      "Step 3: Hormonal Control: Hypothalamic GnRH stimulates anterior pituitary to secrete LH and FSH.",
+      "Step 4: LH acts on Leydig cells to secrete androgens (testosterone) triggering spermatogenesis; FSH acts on Sertoli cells to secrete factors aiding spermiogenesis and nourish germ cells."
+    ]
+  },
+  {
+    "id": "rep_12b_007",
+    "chapterName": "Human Reproduction",
+    "questionText": "Describe the four phases of the Menstrual Cycle in human females, highlighting changes in pituitary hormones (LH, FSH), ovarian hormones (estrogen, progesterone), and the uterine endometrium.",
+    "mathExpression": "Menstrual (1–5d) → Follicular (6–13d) → Ovulatory (14d, LH Surge) → Luteal (15–28d)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "LH surge on day 14 causes ovulation; Corpus luteum secretes progesterone to maintain endometrium; if unfertilised, corpus luteum degenerates triggering menstruation.",
+    "explanationSteps": [
+      "Step 1: Menstrual Phase (Days 1–5): Low progesterone causes breakdown of endometrial lining and blood vessels, discharged through vagina.",
+      "Step 2: Follicular/Proliferative Phase (Days 6–13): Rising FSH and LH stimulate Graafian follicle growth; growing follicles secrete estrogen to regenerate the endometrium.",
+      "Step 3: Ovulatory Phase (Day 14): Rapid peak secretion of LH ('LH surge') ruptures the Graafian follicle to release the secondary oocyte (ovulation).",
+      "Step 4: Luteal/Secretory Phase (Days 15–28): Empty follicle transforms into Corpus luteum secreting progesterone to maintain thickened endometrium for implantation; absent fertilisation, it degenerates."
+    ]
+  },
+  {
+    "id": "rep_12b_008",
+    "chapterName": "Human Reproduction",
+    "questionText": "Explain Oogenesis and list three key differences between Spermatogenesis and Oogenesis.",
+    "mathExpression": "Oogonia (2n) → Primary oocyte (2n) → Secondary oocyte (n) + 1st Polar Body → Ovum (n)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Oogenesis starts in fetal life (arrested at Prophase I) and yields 1 ovum + polar bodies; Spermatogenesis begins at puberty and yields 4 equal sperms continuously.",
+    "explanationSteps": [
+      "Step 1: Oogenesis initiates during embryonic development when oogonia form primary oocytes arrested in Prophase I of Meiosis I.",
+      "Step 2: At puberty, unequal Meiosis I produces one large haploid secondary oocyte (retaining nutrient-rich cytoplasm) and a tiny first polar body; Meiosis II completes only upon sperm entry to yield 1 ovum and a second polar body.",
+      "Step 3: Key Differences: (i) Initiation: puberty in males vs fetal stage in females. (ii) Yield per primary germ cell: 4 equal sperms vs 1 large ovum + polar bodies. (iii) Continuity: continuous in males vs cyclic and stops at menopause (~50 yrs) in females."
+    ]
+  },
+  {
+    "id": "rep_12b_009",
+    "chapterName": "Human Reproduction",
+    "questionText": "Draw/describe the structure of a human sperm (spermatozoon) and state the function of acrosome and middle piece. How does polyspermy get prevented during fertilisation?",
+    "mathExpression": "Head (Acrosome + Nucleus) → Neck → Middle Piece (Mitochondria) → Tail",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Acrosome has enzymes to digest ovum membranes; middle piece has spiral mitochondria for tail energy; zona pellucida hardens after first sperm contact to block polyspermy.",
+    "explanationSteps": [
+      "Step 1: Structure: Composed of Head (elongated haploid nucleus capped by acrosome), Neck, Middle piece, and Tail, enveloped by plasma membrane.",
+      "Step 2: Acrosome contains hydrolytic enzymes (hyaluronidase/acrosin) that dissolve corona radiata and zona pellucida to penetrate the ovum.",
+      "Step 3: Middle piece possesses numerous spirally arranged mitochondria producing ATP energy for tail motility.",
+      "Step 4: Block to Polyspermy: Contact of the first sperm with zona pellucida induces membrane changes that block entry of additional sperms."
+    ]
+  },
+  {
+    "id": "rep_12b_010",
+    "chapterName": "Human Reproduction",
+    "questionText": "Name the hormones secreted exclusively during pregnancy by the human placenta. Explain Parturition and the neuroendocrine mechanism ('foetal ejection reflex').",
+    "mathExpression": "Placenta Hormones: hCG, hPL, Relaxin (ovary), Estrogens, Progestogens",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Pregnancy-exclusive hormones: hCG, hPL (placenta), and relaxin (ovary); foetal ejection reflex triggers maternal pituitary oxytocin for stronger uterine contractions.",
+    "explanationSteps": [
+      "Step 1: Placenta acts as an endocrine tissue producing hCG (human chorionic gonadotropin), hPL (human placental lactogen), estrogens, and progestogens; relaxin is secreted by the ovary in late pregnancy.",
+      "Step 2: Signals from the fully developed foetus and placenta induce mild uterine contractions called the 'foetal ejection reflex'.",
+      "Step 3: This reflex triggers oxytocin release from the maternal posterior pituitary, which causes progressively stronger uterine contractions leading to expulsion of the baby (parturition)."
+    ]
+  },
+  {
+    "id": "rep_12b_011",
+    "chapterName": "Reproductive Health",
+    "questionText": "Classify Intra-Uterine Devices (IUDs) into three types with examples and explain how copper-releasing and hormone-releasing IUDs prevent pregnancy.",
+    "mathExpression": "Non-medicated (Lippes loop) | Cu-releasing (CuT, Cu7, Multiload 375) | Hormone-releasing (LNG-20, Progestasert)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "IUDs increase phagocytosis of sperms; Cu²⁺ ions suppress sperm motility/fertilising capacity; hormone IUDs make uterus hostile for implantation & cervix hostile to sperms.",
+    "explanationSteps": [
+      "Step 1: Three Types: (i) Non-medicated IUDs (Lippes loop), (ii) Copper-releasing IUDs (CuT, Cu7, Multiload 375), (iii) Hormone-releasing IUDs (Progestasert, LNG-20).",
+      "Step 2: All IUDs increase phagocytosis of sperms within the uterus.",
+      "Step 3: Copper ions released by Cu-IUDs suppress sperm motility and fertilising capacity; hormone-releasing IUDs additionally make the uterus unsuitable for implantation and the cervix hostile to sperms."
+    ]
+  },
+  {
+    "id": "rep_12b_012",
+    "chapterName": "Reproductive Health",
+    "questionText": "Explain the following Assisted Reproductive Technologies (ART): (i) ZIFT, (ii) IUT, (iii) GIFT, and (iv) ICSI.",
+    "mathExpression": "ZIFT (≤8 blastomeres → Fallopian tube) | IUT (>8 blastomeres → Uterus)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ZIFT transfers zygote/≤8-blastomere embryo into fallopian tube; IUT transfers >8-blastomere embryo into uterus; GIFT transfers donor ovum into fallopian tube; ICSI injects sperm directly into ovum.",
+    "explanationSteps": [
+      "Step 1: ZIFT (Zygote Intra Fallopian Transfer): In-vitro fertilised zygote or early embryo (up to 8 blastomeres) is transferred into the fallopian tube.",
+      "Step 2: IUT (Intra Uterine Transfer): Embryos with more than 8 blastomeres are transferred directly into the uterus.",
+      "Step 3: GIFT (Gamete Intra Fallopian Transfer): Ovum collected from a donor is transferred into the fallopian tube of a female who cannot produce eggs but can support fertilisation.",
+      "Step 4: ICSI (Intra Cytoplasmic Sperm Injection): A single sperm is directly injected into the ovum in the lab to treat severe male infertility."
+    ]
+  },
+  {
+    "id": "rep_12b_013",
+    "chapterName": "Reproductive Health",
+    "questionText": "What is Amniocentesis? Why has the Indian government imposed a statutory ban on amniocentesis for sex determination?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Prenatal diagnostic test analysing fetal cells in amniotic fluid for chromosomal disorders (Down's syndrome); banned for sex testing to stop female foeticide.",
+    "explanationSteps": [
+      "Step 1: Amniocentesis is a prenatal diagnostic technique in which a small sample of amniotic fluid surrounding the developing foetus is withdrawn to examine fetal chromosomal patterns.",
+      "Step 2: Its legitimate medical use is detecting genetic/chromosomal disorders such as Down's syndrome, haemophilia, and sickle-cell anaemia.",
+      "Step 3: It is legally banned for sex determination to curb the social menace of female foeticide and protect the female-to-male sex ratio."
+    ]
+  },
+  {
+    "id": "rep_12b_014",
+    "chapterName": "Principles of Inheritance and Variation",
+    "questionText": "Explain Incomplete Dominance and Co-dominance with one suitable example and F₂ ratio for each.",
+    "mathExpression": "Incomplete Dominance (Snapdragon): 1 Red : 2 Pink : 1 White | Co-dominance: AB Blood Group (IᴬIᴮ)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Incomplete dominance gives intermediate F₁ phenotype (Snapdragon pink, 1:2:1); Co-dominance expresses both alleles equally (human AB blood group, IᴬIᴮ).",
+    "explanationSteps": [
+      "Step 1: Incomplete Dominance: Neither allele is completely dominant, so F₁ hybrid shows an intermediate blend. Example: Dog flower (Antirrhinum/Snapdragon) — RR (Red) × rr (White) → F₁ Rr (Pink).",
+      "Step 2: F₂ generation of Snapdragon has identical phenotypic and genotypic ratio: 1 Red (RR) : 2 Pink (Rr) : 1 White (rr).",
+      "Step 3: Co-dominance: Both alleles express themselves fully and equally in the heterozygote. Example: Human ABO blood group IᴬIᴮ expresses both A and B surface sugars (Blood group AB)."
+    ]
+  },
+  {
+    "id": "rep_12b_015",
+    "chapterName": "Principles of Inheritance and Variation",
+    "questionText": "Explain the inheritance pattern of Haemophilia (or Colour Blindness) as an X-linked recessive disorder. Why is it far more common in males than in females?",
+    "mathExpression": "Carrier Female (XᴴXʰ) × Normal Male (XᴴY) → 50% sons affected (XʰY)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Males have only one X chromosome (hemizygous), so a single recessive allele (XʰY) causes disease; females need two defective copies (XʰXʰ, extremely rare).",
+    "explanationSteps": [
+      "Step 1: Haemophilia is a sex-linked (X-linked) recessive disorder where a single clotting protein cascade factor is missing, causing non-stop bleeding from minor cuts.",
+      "Step 2: A carrier mother (XᴴXʰ) transmits the defective allele to 50% of her sons (who become haemophilic XʰY) and 50% of her daughters (who become carriers XᴴXʰ).",
+      "Step 3: Males are affected much more often because they have only one X chromosome—one recessive allele expresses the disease—whereas females require homozygous XʰXʰ (affected father + carrier mother)."
+    ]
+  },
+  {
+    "id": "rep_12b_016",
+    "chapterName": "Principles of Inheritance and Variation",
+    "questionText": "Explain the genetic basis of Sickle-Cell Anaemia as an example of point mutation. Why is it called an autosomal recessive trait?",
+    "mathExpression": "GAG (Glutamic acid) → GUG (Valine) at 6th position of β-globin chain",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Single base substitution (A → U in mRNA, GAG → GUG) replaces Glutamic acid with Valine at the 6th position of β-globin, deforming RBCs into sickles under low O₂.",
+    "explanationSteps": [
+      "Step 1: Sickle-cell anaemia is an autosomal recessive disorder controlled by a single pair of alleles Hbᴬ and Hbˢ (only homozygous HbˢHbˢ individuals show the disease; HbᴬHbˢ are carriers).",
+      "Step 2: Cause: A single base substitution (point mutation) changes the 6th codon of the β-globin gene from GAG to GUG on mRNA.",
+      "Step 3: This substitutes Glutamic acid (Glu) with Valine (Val) at the 6th amino acid position, causing haemoglobin to polymerise under low oxygen tension and turn biconcave RBCs into elongated sickle shapes."
+    ]
+  },
+  {
+    "id": "rep_12b_017",
+    "chapterName": "Principles of Inheritance and Variation",
+    "questionText": "Distinguish between Down's Syndrome, Klinefelter's Syndrome, and Turner's Syndrome with their karyotypes and two key symptoms each.",
+    "mathExpression": "Down's: 47 (Trisomy 21) | Klinefelter's: 47, XXY | Turner's: 45, XO",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Down's (47, +21, furrowed tongue/broad palm), Klinefelter's (47, XXY sterile male with gynaecomastia), Turner's (45, XO sterile female with rudimentary ovaries).",
+    "explanationSteps": [
+      "Step 1: Down's Syndrome (Trisomy of chromosome 21, 47 chromosomes): Short stature, small round head, furrowed tongue, partially open mouth, palm crease, and retarded psychomotor development.",
+      "Step 2: Klinefelter's Syndrome (47, XXY): Sterile male with overall masculine development accompanied by feminine breast development (gynaecomastia).",
+      "Step 3: Turner's Syndrome (45, XO — monosomy of X): Sterile female with rudimentary ovaries and lack of secondary sexual characters."
+    ]
+  },
+  {
+    "id": "rep_12b_018",
+    "chapterName": "Principles of Inheritance and Variation",
+    "questionText": "Explain the mechanism of sex determination in Honey Bees (Haplodiploidy) and Birds (ZZ-ZW type).",
+    "mathExpression": "Honey Bee: Female = 2n (32), Male = n (16) | Birds: Male = ZZ, Female = ZW",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Honey bees use haplodiploidy (unfertilised egg → haploid male drone by parthenogenesis; fertilised → diploid female); Birds show female heterogamety (ZZ male, ZW female).",
+    "explanationSteps": [
+      "Step 1: Honey Bees (Haplodiploidy): Fertilised eggs (n + n) develop into diploid females (queen or worker, 2n = 32).",
+      "Step 2: Unfertilised eggs develop via parthenogenesis into haploid male drones (n = 16); males produce sperms by mitosis and have a grandfather and grandsons, but no father or sons.",
+      "Step 3: Birds (ZZ-ZW): Exhibits female heterogamety—males are homogametic (ZZ) and females are heterogametic (ZW), so the egg determines the offspring's sex."
+    ]
+  },
+  {
+    "id": "rep_12b_019",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "Describe the Hershey and Chase (1952) blender experiment using T2 bacteriophages to provide unequivocal proof that DNA is the genetic material.",
+    "mathExpression": "³²P-labelled DNA (inside bacteria) vs ³⁵S-labelled Protein (in supernatant)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Radioactive ³²P (DNA) entered E. coli cells (pellet) while ³⁵S (protein coat) stayed outside (supernatant), proving DNA is the genetic material.",
+    "explanationSteps": [
+      "Step 1: Labelling: Two sets of T2 bacteriophages were grown—one on radioactive phosphorus (³²P, labels DNA since protein lacks P) and one on radioactive sulphur (³⁵S, labels protein coat since DNA lacks S).",
+      "Step 2: Infection & Blending: Both phage sets infected E. coli separately, then viral coats were detached by agitation in a blender.",
+      "Step 3: Centrifugation: Heavy bacterial cells settled as a pellet while lighter viral coats remained in the liquid supernatant.",
+      "Step 4: Observation & Conclusion: Radioactivity was found in the bacterial pellet only for ³²P phages (and in supernatant for ³⁵S phages), unequivocally proving DNA enters the host as the genetic material."
+    ]
+  },
+  {
+    "id": "rep_12b_020",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "Explain the Meselson and Stahl (1958) experiment that proved DNA replication is semi-conservative.",
+    "mathExpression": "Gen 0: ¹⁵N/¹⁵N (Heavy) → Gen 1 (20m): ¹⁵N/¹⁴N (Hybrid) → Gen 2 (40m): 50% Hybrid + 50% Light",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Heavy ¹⁵N DNA shifted to 100% hybrid (¹⁵N/¹⁴N) after 20 min and 50% hybrid + 50% light (¹⁴N/¹⁴N) after 40 min in CsCl gradient.",
+    "explanationSteps": [
+      "Step 1: E. coli were grown for many generations in ¹⁵NH₄Cl medium until all DNA became heavy (¹⁵N/¹⁵N), then transferred to normal light ¹⁴NH₄Cl medium.",
+      "Step 2: DNA extracted at intervals was separated by CsCl density gradient centrifugation.",
+      "Step 3: After 20 minutes (Generation I), DNA showed a single intermediate hybrid band (¹⁵N/¹⁴N), ruling out conservative replication.",
+      "Step 4: After 40 minutes (Generation II), DNA showed equal amounts (50%:50%) of hybrid (¹⁵N/¹⁴N) and light (¹⁴N/¹⁴N) bands, confirming semi-conservative replication."
+    ]
+  },
+  {
+    "id": "rep_12b_021",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "Explain the regulation of the Lac Operon in E. coli in the (i) absence and (ii) presence of lactose (inducer).",
+    "mathExpression": "i (Repressor) → p → o → z (β-gal), y (Permease), a (Transacetylase)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Without lactose, repressor binds operator (OFF); with lactose (inducer), repressor is inactivated so RNA polymerase transcribes z, y, a (ON).",
+    "explanationSteps": [
+      "Step 1: Structure: Consists of regulator gene i (codes for repressor), promoter p, operator o, and three structural genes: z (β-galactosidase), y (permease), and a (transacetylase).",
+      "Step 2: Switched OFF (Absence of lactose): Active repressor protein synthesized by i-gene binds to the operator (o), blocking RNA polymerase from transcribing z, y, a.",
+      "Step 3: Switched ON (Presence of lactose/allolactose): Lactose acts as an inducer, binding to and inactivating the repressor protein.",
+      "Step 4: With the operator free, RNA polymerase accesses the promoter and transcribes polycistronic mRNA for lactose metabolism (negative regulation)."
+    ]
+  },
+  {
+    "id": "rep_12b_022",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "Explain the process of Transcription in eukaryotes, including the three post-transcriptional modifications (capping, tailing, and splicing) of hnRNA.",
+    "mathExpression": "DNA —(RNA Pol II)→ hnRNA —(Capping + Tailing + Splicing)→ Mature mRNA",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "RNA Pol II synthesizes hnRNA; 5' capping (methyl guanosine triphosphate), 3' tailing (200–300 adenylate residues), and splicing (introns removed, exons joined).",
+    "explanationSteps": [
+      "Step 1: A transcription unit has a Promoter, Structural gene, and Terminator; RNA Polymerase II transcribes precursor hnRNA in the 5'→3' direction (Initiation, Elongation, Termination).",
+      "Step 2: Splicing: Non-coding introns are excised and coding exons are ligated in defined order.",
+      "Step 3: Capping: Methyl guanosine triphosphate (mGppp) is added to the 5'-end of hnRNA.",
+      "Step 4: Tailing (Polyadenylation): 200–300 adenylate residues (poly-A tail) are added at the 3'-end; fully processed mRNA exits the nucleus for translation."
+    ]
+  },
+  {
+    "id": "rep_12b_023",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "State six salient features of the Genetic Code. Explain the dual role of the AUG codon.",
+    "mathExpression": "64 Codons = 61 Sense + 3 Stop (UAA, UAG, UGA) | AUG = Start + Methionine",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Triplet, unambiguous, degenerate, commaless, nearly universal; AUG codes for Methionine and acts as the initiator (start) codon.",
+    "explanationSteps": [
+      "Step 1: Triplet & Stop Codons: Each codon consists of 3 nitrogenous bases; 61 code for amino acids and 3 (UAA, UAG, UGA) are stop/nonsense codons.",
+      "Step 2: Unambiguous & Degenerate: One codon specifies only one amino acid (unambiguous), while most amino acids are coded by more than one codon (degenerate).",
+      "Step 3: Commaless & Nearly Universal: Read continuously without punctuation, and codes for the same amino acid from bacteria to humans (with rare mitochondrial exceptions).",
+      "Step 4: Dual role of AUG: It codes for Methionine (Met) and also functions as the initiator (start) codon."
+    ]
+  },
+  {
+    "id": "rep_12b_024",
+    "chapterName": "Molecular Basis of Inheritance",
+    "questionText": "What is DNA Fingerprinting? Explain the principle of VNTR (Variable Number of Tandem Repeats) and list the sequential steps of the technique developed by Alec Jeffreys.",
+    "mathExpression": "Isolation → Digestion (RE) → Gel Electrophoresis → Southern Blotting → Hybridisation → Autoradiography",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Identifies individuals via unique VNTR polymorphism in satellite DNA; steps: DNA isolation, restriction digestion, electrophoresis, Southern blotting, VNTR probe hybridisation, autoradiography.",
+    "explanationSteps": [
+      "Step 1: Principle: Identifies differences in repetitive satellite DNA sequences called VNTRs (mini-satellites), whose copy number varies uniquely from person to person (except identical twins).",
+      "Step 2: Steps 1–3: Isolation of DNA → Digestion with restriction endonucleases → Separation of DNA fragments by gel electrophoresis.",
+      "Step 3: Steps 4–6: Transferring (Southern blotting) separated fragments onto nitrocellulose/nylon membrane → Hybridisation using radiolabelled VNTR probes → Detection via autoradiography.",
+      "Step 4: Applications: Forensic crime solving, paternity disputes, and determining genetic/population diversity."
+    ]
+  },
+  {
+    "id": "rep_12b_025",
+    "chapterName": "Evolution",
+    "questionText": "State the Hardy-Weinberg Principle and write its algebraic equation. List the five factors known to affect Hardy-Weinberg equilibrium.",
+    "mathExpression": "p + q = 1 | p² + 2pq + q² = 1",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Allele frequencies remain constant across generations (p² + 2pq + q² = 1) unless disturbed by gene flow, genetic drift, mutation, recombination, or natural selection.",
+    "explanationSteps": [
+      "Step 1: Principle: In a large, randomly mating population, allele frequencies remain stable and constant from generation to generation (gene pool remains constant).",
+      "Step 2: Equation: p² + 2pq + q² = 1 (where p = dominant allele frequency, q = recessive allele frequency, p + q = 1).",
+      "Step 3: Five disturbing factors: (1) Gene migration / gene flow, (2) Genetic drift (founder effect), (3) Mutation, (4) Genetic recombination, and (5) Natural selection."
+    ]
+  },
+  {
+    "id": "rep_12b_026",
+    "chapterName": "Evolution",
+    "questionText": "Differentiate between Homologous organs (Divergent evolution) and Analogous organs (Convergent evolution) with two examples each (one plant, one animal).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Homologous: same anatomical origin, different functions (whale/bat/human forelimbs; Bougainvillea thorn & Cucurbita tendril); Analogous: different origin, same function (butterfly & bird wings; sweet potato & potato).",
+    "explanationSteps": [
+      "Step 1: Homologous Organs share the same basic anatomical structure and common ancestry, adapted for different functions (Divergent Evolution).",
+      "Step 2: Homologous examples: Forelimbs of whales, bats, cheetahs, and humans (animals); Thorns of Bougainvillea and tendrils of Cucurbita (plants).",
+      "Step 3: Analogous Organs have different anatomical origins but evolved to perform similar functions in similar habitats (Convergent Evolution).",
+      "Step 4: Analogous examples: Wings of butterflies and birds (or eye of octopus and mammals); Sweet potato (root) and potato (stem)."
+    ]
+  },
+  {
+    "id": "rep_12b_027",
+    "chapterName": "Evolution",
+    "questionText": "Describe Stanley Miller's (1953) spark-discharge experiment providing experimental proof for Oparin-Haldane's chemical evolution of life.",
+    "mathExpression": "CH₄ + H₂ + NH₃ + H₂O vapour (800°C, electric discharge) → Amino acids",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Simulated primitive reducing atmosphere (CH₄, H₂, NH₃, water vapour at 800°C) with electric sparks, forming simple organic amino acids.",
+    "explanationSteps": [
+      "Step 1: Setup: Miller created primitive Earth's reducing conditions in a closed glass flask containing methane (CH₄), hydrogen (H₂), ammonia (NH₃), and water vapour at 800°C.",
+      "Step 2: Electric discharge via electrodes simulated lightning to supply energy for chemical reactions.",
+      "Step 3: After a week, analysis of condensed liquid revealed formation of amino acids (alanine, glycine, aspartic acid)—supporting Oparin-Haldane's theory of abiogenic chemical evolution."
+    ]
+  },
+  {
+    "id": "rep_12b_028",
+    "chapterName": "Evolution",
+    "questionText": "What is Adaptive Radiation? Explain with two classic examples (Darwin's finches and Australian marsupials).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Evolution of diverse species from a single ancestral stock radiating into different ecological niches in one geographical area (Galapagos finches & Australian marsupials).",
+    "explanationSteps": [
+      "Step 1: Adaptive radiation is the process of evolution of different species in a given geographical area starting from one ancestral point and literally radiating to other habitats/niches.",
+      "Step 2: Example 1 (Darwin's Finches): On the Galapagos Islands, many beak varieties (seed-eating, insectivorous, vegetarian) evolved from one original seed-eating finch ancestor.",
+      "Step 3: Example 2 (Australian Marsupials): Diverse pouched mammals (kangaroo, koala, Tasmanian wolf, sugar glider) evolved independently from one ancestral stock within Australia."
+    ]
+  },
+  {
+    "id": "rep_12b_029",
+    "chapterName": "Human Health and Disease",
+    "questionText": "Explain the replication cycle of HIV (a retrovirus) inside human macrophages/helper T-cells. Why does an AIDS patient become prone to opportunistic infections?",
+    "mathExpression": "Viral RNA —(Reverse Transcriptase)→ Viral DNA → Incorporates into Host DNA",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "HIV converts RNA to DNA via reverse transcriptase, hijacks macrophages ('HIV factory'), and progressively destroys helper T-lymphocytes (T_H), crippling immunity.",
+    "explanationSteps": [
+      "Step 1: HIV enters macrophages where viral RNA genome replicates into viral DNA using the enzyme Reverse Transcriptase.",
+      "Step 2: Viral DNA incorporates into the host cell's genome and directs infected macrophages to continuously produce new virus particles (acting as an 'HIV factory').",
+      "Step 3: Simultaneously, HIV enters Helper T-lymphocytes (T_H), replicates, and destroys them, causing a progressive drop in T_H count.",
+      "Step 4: Due to depleted helper T-cells, the body cannot mount effective immunity and suffers severe opportunistic infections (Mycobacterium, viruses, fungi, Toxoplasma)."
+    ]
+  },
+  {
+    "id": "rep_12b_030",
+    "chapterName": "Human Health and Disease",
+    "questionText": "Describe the life cycle of Plasmodium (malarial parasite) in the human host and female Anopheles mosquito. What causes the recurring chill and high fever in malaria?",
+    "mathExpression": "Sporozoites (infectious stage) → Liver → RBCs → Haemozoin release (chill & fever)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Infectious sporozoites multiply in liver and rupture RBCs releasing toxic haemozoin (causing chills/fever every 3–4 days); sexual cycle completes in female Anopheles gut.",
+    "explanationSteps": [
+      "Step 1: Female Anopheles mosquito injects infectious sporozoites into human blood; they reach the liver and multiply asexually.",
+      "Step 2: Parasites attack RBCs, multiply, and rupture them, releasing a toxic substance called Haemozoin responsible for recurring chills and high fever every 3–4 days.",
+      "Step 3: Sexual stages (gametocytes) develop inside RBCs and are taken up by a biting mosquito.",
+      "Step 4: Fertilisation and development occur in the mosquito's gut; mature sporozoites migrate to salivary glands ready to infect another human."
+    ]
+  },
+  {
+    "id": "rep_12b_031",
+    "chapterName": "Human Health and Disease",
+    "questionText": "Differentiate between Active Immunity and Passive Immunity with examples. Draw/describe the H₂L₂ structure of an antibody molecule.",
+    "mathExpression": "Antibody = 2 Heavy (H) + 2 Light (L) chains (H₂L₂) linked by disulphide bonds",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Active: host makes own antibodies (slow, long-lasting; vaccines/infection); Passive: ready-made antibodies given (fast, temporary; colostrum IgA, antivenom/ATS).",
+    "explanationSteps": [
+      "Step 1: Active Immunity: Host's own immune system produces antibodies upon exposure to antigens (infection or vaccination); slow response but provides long-lasting memory.",
+      "Step 2: Passive Immunity: Pre-formed antibodies are directly injected/transferred for instant protection (e.g., IgA in mother's colostrum, IgG across placenta, anti-tetanus serum).",
+      "Step 3: Antibody (Ig) Structure: Y-shaped protein made of 4 peptide chains—two longer Heavy (H) chains and two smaller Light (L) chains (H₂L₂)—held by disulphide bonds, with antigen-binding sites at the tips."
+    ]
+  },
+  {
+    "id": "rep_12b_032",
+    "chapterName": "Human Health and Disease",
+    "questionText": "Differentiate between Benign tumours and Malignant tumours. What is Contact Inhibition and Metastasis in cancer cells?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Benign stay confined locally; Malignant invade tissues and spread via blood (Metastasis); cancer cells lose normal Contact Inhibition.",
+    "explanationSteps": [
+      "Step 1: Contact Inhibition: Normal body cells stop dividing when they contact neighbouring cells; cancer cells lose this property and divide uncontrollably to form tumours.",
+      "Step 2: Benign Tumours remain confined to their original location, do not spread to other body parts, and cause little damage.",
+      "Step 3: Malignant Tumours are masses of rapidly proliferating neoplastic cells that invade surrounding tissues, starve normal cells, and slough off via blood to start secondary tumours at distant sites (Metastasis)."
+    ]
+  },
+  {
+    "id": "rep_12b_033",
+    "chapterName": "Human Health and Disease",
+    "questionText": "Name the source plant and physiological effect on the human body of: (i) Morphine/Heroin (Opioids), (ii) Cannabinoids, and (iii) Cocaine (Coca alkaloid).",
+    "mathExpression": "Opioids: Papaver somniferum | Cannabinoids: Cannabis sativa | Cocaine: Erythroxylum coca",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Heroin (Papaver somniferum, depressant), Cannabinoids (Cannabis sativa, affects cardiovascular system), Cocaine (Erythroxylum coca, CNS stimulant/hallucinogen).",
+    "explanationSteps": [
+      "Step 1: Opioids (Heroin/Smack = diacetylmorphine): Obtained from latex of poppy plant (Papaver somniferum); acts as a depressant that slows down body functions.",
+      "Step 2: Cannabinoids (Marijuana, hashish, charas, ganja): Obtained from inflorescences of Cannabis sativa; affects the cardiovascular system.",
+      "Step 3: Cocaine (Coke/Crack): Obtained from Erythroxylum coca; interferes with dopamine transport, acting as a potent CNS stimulant producing euphoria and hallucinations at high doses."
+    ]
+  },
+  {
+    "id": "rep_12b_034",
+    "chapterName": "Microbes in Human Welfare",
+    "questionText": "Explain the Primary (physical) and Secondary (biological) stages of Sewage Treatment. Define BOD and state its significance.",
+    "mathExpression": "Higher BOD = Higher organic pollution",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Primary removes grit/debris via filtration & sedimentation; Secondary uses aerobic flocs to reduce BOD, then anaerobic sludge digesters produce biogas.",
+    "explanationSteps": [
+      "Step 1: Primary Treatment (Physical): Removes floating debris by sequential filtration and soil/pebbles by sedimentation; settled solids form primary sludge and supernatant forms primary effluent.",
+      "Step 2: Secondary Treatment (Biological): Effluent enters aeration tanks where vigorous growth of aerobic bacteria + fungal filaments ('flocs') consumes organic matter, sharply lowering BOD.",
+      "Step 3: Activated Sludge & Biogas: Flocs settle in settling tank; major part is pumped to anaerobic sludge digesters where anaerobic bacteria digest them producing biogas (CH₄, H₂S, CO₂).",
+      "Step 4: BOD (Biochemical Oxygen Demand) is the O₂ consumed by bacteria to oxidise all organic matter in 1 L of water; lower BOD indicates cleaner, less polluted water."
+    ]
+  },
+  {
+    "id": "rep_12b_035",
+    "chapterName": "Microbes in Human Welfare",
+    "questionText": "Name the microbe and clinical/industrial use of the following bioactive molecules: (i) Cyclosporin A, (ii) Statins, (iii) Streptokinase, and (iv) Citric acid.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cyclosporin A (Trichoderma polysporum, immunosuppressant); Statins (Monascus purpureus, lowers cholesterol); Streptokinase (Streptococcus, clot buster); Citric acid (Aspergillus niger).",
+    "explanationSteps": [
+      "Step 1: Cyclosporin A — Fungus Trichoderma polysporum → Used as an immunosuppressive agent in organ-transplant patients.",
+      "Step 2: Statins — Yeast Monascus purpureus → Blood-cholesterol lowering agent (competitively inhibits cholesterol-synthesizing enzyme).",
+      "Step 3: Streptokinase — Bacterium Streptococcus → Used as a 'clot buster' to dissolve blood clots in myocardial infarction patients.",
+      "Step 4: Citric acid — Fungus Aspergillus niger → Food preservative and flavouring agent."
+    ]
+  },
+  {
+    "id": "rep_12b_036",
+    "chapterName": "Microbes in Human Welfare",
+    "questionText": "Explain the role of microbes as Biocontrol Agents (Bacillus thuringiensis, Trichoderma, Baculoviruses) and Biofertilisers (Rhizobium, Mycorrhiza, Cyanobacteria).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Biocontrol: Bt kills butterfly caterpillars, Trichoderma fights root pathogens, Baculoviruses (NPV) are species-specific; Biofertilisers: Rhizobium/Anabaena fix N₂, Glomus (Mycorrhiza) absorbs phosphorus.",
+    "explanationSteps": [
+      "Step 1: Biocontrol: Bacillus thuringiensis (Bt) spores kill lepidopteran larvae selectively; Trichoderma (free-living root fungus) controls plant pathogens; Baculoviruses (Nucleopolyhedrovirus) are narrow-spectrum insecticidal agents ideal for IPM.",
+      "Step 2: Biofertilisers: Symbiotic Rhizobium (legume root nodules) and free-living Azospirillum/Azotobacter fix atmospheric nitrogen.",
+      "Step 3: Mycorrhiza (Glomus fungus) absorbs phosphorus for host plants and provides drought/pathogen resistance; Cyanobacteria (Anabaena, Nostoc, Oscillatoria) enrich paddy fields."
+    ]
+  },
+  {
+    "id": "rep_12b_037",
+    "chapterName": "Biotechnology: Principles and Processes",
+    "questionText": "Explain the three steps of Polymerase Chain Reaction (PCR) with temperatures and the role of Taq DNA polymerase.",
+    "mathExpression": "Denaturation (94°C) → Annealing (50–60°C) → Extension (72°C, Taq Pol)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "PCR amplifies a gene of interest into billions of copies via Denaturation, Annealing, and Extension using thermostable Taq polymerase (from Thermus aquaticus).",
+    "explanationSteps": [
+      "Step 1: Denaturation (~94°C): High heat breaks hydrogen bonds between complementary strands of dsDNA to yield two single-stranded templates.",
+      "Step 2: Annealing (~50–60°C): Two sets of short oligonucleotide primers bind (anneal) to complementary 3' ends of each single strand.",
+      "Step 3: Extension (~72°C): Thermostable Taq DNA polymerase (isolated from Thermus aquaticus) adds dNTPs to extend primers and synthesize new DNA strands without denaturing at high heat.",
+      "Step 4: Repeating 30 cycles amplifies the target DNA segment ~1 billion times."
+    ]
+  },
+  {
+    "id": "rep_12b_038",
+    "chapterName": "Biotechnology: Principles and Processes",
+    "questionText": "Describe the essential features of a cloning vector using pBR322 as an example (ori, selectable markers, cloning sites, and insertional inactivation).",
+    "mathExpression": "pBR322: ori + rop + ampᴿ + tetᴿ + unique restriction sites (EcoRI, BamHI, PstI)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Needs ori (controls replication & copy number), selectable markers (ampᴿ/tetᴿ or lacZ blue-white screening), and single recognition sites per restriction enzyme.",
+    "explanationSteps": [
+      "Step 1: Origin of Replication (ori): Sequence where replication begins; also controls the copy number of the linked foreign DNA.",
+      "Step 2: Selectable Markers (e.g., ampᴿ and tetᴿ in pBR322): Help distinguish transformants from non-transformants and recombinants from non-recombinants.",
+      "Step 3: Cloning Sites: Preferably a single recognition site for each common restriction enzyme (e.g., BamHI inside tetᴿ) so the vector isn't cut into multiple fragments.",
+      "Step 4: Insertional Inactivation (Blue-White Screening): Inserting alien DNA into β-galactosidase gene inactivates the enzyme → recombinants form WHITE colonies while non-recombinants form BLUE colonies on chromogenic substrate."
+    ]
+  },
+  {
+    "id": "rep_12b_039",
+    "chapterName": "Biotechnology: Principles and Processes",
+    "questionText": "Explain the principle and procedure of Gel Electrophoresis for separating DNA fragments. How are DNA bands visualised and extracted?",
+    "mathExpression": "Negatively charged DNA migrates toward Anode (+); smaller fragments move faster",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Agarose gel acts as a sieve; negatively charged DNA moves to anode (+) separated by size; stained with Ethidium Bromide (EtBr) → bright orange bands under UV, cut out by elution.",
+    "explanationSteps": [
+      "Step 1: Principle: DNA fragments are negatively charged (due to phosphate groups), so under an electric field they migrate through an agarose gel matrix toward the anode (+).",
+      "Step 2: Sieving Effect: Smaller fragments face less resistance and travel farther toward the anode than larger fragments.",
+      "Step 3: Visualisation: Separated DNA is stained with Ethidium Bromide (EtBr) and exposed to UV light, revealing bright orange-coloured bands.",
+      "Step 4: Elution: Desired DNA bands are cut out from the agarose gel and purified from the gel piece (elution) for cloning."
+    ]
+  },
+  {
+    "id": "rep_12b_040",
+    "chapterName": "Biotechnology: Principles and Processes",
+    "questionText": "What are Restriction Endonucleases (molecular scissors)? Explain palindromic nucleotide sequences and sticky ends using EcoRI as an example.",
+    "mathExpression": "5'-G↓AATTC-3' / 3'-CTTAA↑G-5' (EcoRI)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cut DNA internally at specific palindromic recognition sites; EcoRI cuts between G and A leaving single-stranded overhanging sticky ends that ease DNA ligase joining.",
+    "explanationSteps": [
+      "Step 1: Restriction endonucleases inspect DNA length and cleave both strands internally at specific 4–8 bp recognition sequences.",
+      "Step 2: Palindromic Sequence: Reads identically on both strands in the same orientation (5'→3'), e.g., EcoRI recognises 5'-GAATTC-3' / 3'-CTTAAG-5'.",
+      "Step 3: Sticky Ends: Cutting slightly off-centre (between G and A) produces overhanging single-stranded stretches that form hydrogen bonds with complementary cut ends, facilitating action of DNA ligase."
+    ]
+  },
+  {
+    "id": "rep_12b_041",
+    "chapterName": "Biotechnology: Principles and Processes",
+    "questionText": "How are bacterial host cells made 'competent' to take up recombinant DNA? Mention two vector-less methods of direct gene transfer into plants and animals.",
+    "mathExpression": "Ca²⁺ treatment + Heat Shock (42°C) → Ice",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Treat cells with divalent Ca²⁺ ions + 42°C heat shock; Direct methods: Biolistics/Gene gun (plants) and Micro-injection (animals).",
+    "explanationSteps": [
+      "Step 1: Because DNA is hydrophilic, it cannot cross cell membranes directly. Bacterial cells are treated with a specific concentration of divalent cation (Ca²⁺) to increase membrane pore permeability.",
+      "Step 2: Cells are incubated with rDNA on ice, given a brief heat shock at 42°C, and placed back on ice to force rDNA uptake.",
+      "Step 3: Direct Gene Transfer: (i) Micro-injection: rDNA is injected directly into the nucleus of an animal cell. (ii) Biolistics (Gene Gun): Plant cells are bombarded with high-velocity gold/tungsten microparticles coated with DNA."
+    ]
+  },
+  {
+    "id": "rep_12b_042",
+    "chapterName": "Biotechnology and its Applications",
+    "questionText": "Explain how Bt cotton resists bollworms. Why does the Bt toxin protein not kill the Bacillus thuringiensis bacterium itself?",
+    "mathExpression": "Inactive Protoxin —(Alkaline insect gut pH)→ Active Toxin → Gut pores → Lysis",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Bt toxin exists as an inactive protoxin inside the bacterium; alkaline pH of insect midgut solubilises and activates it, creating pores that lyse gut cells.",
+    "explanationSteps": [
+      "Step 1: Cry genes (cryIAc and cryIIAb control cotton bollworms; cryIAb controls corn borer) from Bacillus thuringiensis are introduced into cotton plants.",
+      "Step 2: Inside the bacterium, the toxin exists as an inactive crystal protoxin, so it never harms the bacterium itself.",
+      "Step 3: When a bollworm ingests Bt cotton, the alkaline pH of its midgut solubilises the crystals and activates the toxin.",
+      "Step 4: Active toxin binds to midgut epithelial cells, creates pores causing swelling and cell lysis, and kills the insect."
+    ]
+  },
+  {
+    "id": "rep_12b_043",
+    "chapterName": "Biotechnology and its Applications",
+    "questionText": "How did Eli Lilly (1983) synthesize genetically engineered human insulin (Humulin)? How does mature insulin differ from pro-insulin?",
+    "mathExpression": "Pro-insulin (A + B + C-peptide) → Mature Insulin (A + B linked by disulphide bonds)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Eli Lilly prepared A and B chain DNA sequences separately in E. coli plasmids, extracted chains, and joined them via disulphide bonds; mature insulin lacks the C-peptide.",
+    "explanationSteps": [
+      "Step 1: Natural human pro-insulin contains three polypeptide chains: A, B, and an extra C-peptide which is removed during maturation to leave A and B joined by disulphide bridges.",
+      "Step 2: Direct assembly of mature insulin was challenging, so Eli Lilly (1983) synthesized two separate DNA sequences corresponding to A and B chains of human insulin.",
+      "Step 3: Each sequence was inserted into separate E. coli plasmids to produce A and B chains independently.",
+      "Step 4: The chains were extracted and chemically combined via disulphide bonds to form functional human insulin (Humulin)."
+    ]
+  },
+  {
+    "id": "rep_12b_044",
+    "chapterName": "Biotechnology and its Applications",
+    "questionText": "Explain Gene Therapy using the first clinical case of ADA (Adenosine Deaminase) deficiency. Why is periodic infusion of engineered lymphocytes required, and how can a permanent cure be achieved?",
+    "mathExpression": "Retroviral vector + functional ADA cDNA → Patient's lymphocytes",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Functional ADA cDNA is introduced into patient's lymphocytes via retroviral vector; periodic infusion is needed because lymphocytes are mortal; permanent cure needs gene transfer at early embryonic stage.",
+    "explanationSteps": [
+      "Step 1: ADA enzyme is crucial for immune system function; its deficiency is caused by deletion of the ADA gene (first treated in a 4-year-old girl in 1990).",
+      "Step 2: Lymphocytes from the patient's blood are cultured outside, a functional ADA cDNA is introduced using a retroviral vector, and engineered cells are infused back into the patient.",
+      "Step 3: Because these lymphocytes are not immortal, the patient requires periodic infusions.",
+      "Step 4: Permanent cure is possible if the functional gene isolated from marrow cells producing ADA is introduced into cells at early embryonic stages."
+    ]
+  },
+  {
+    "id": "rep_12b_045",
+    "chapterName": "Organisms and Populations",
+    "questionText": "Compare Exponential (J-shaped) and Logistic (S-shaped / Verhulst-Pearl) population growth models with their equations. Which one is more realistic in nature and why?",
+    "mathExpression": "dN/dt = rN (Exponential) | dN/dt = rN[(K - N)/K] (Logistic)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Exponential assumes unlimited resources (J-curve); Logistic includes carrying capacity K (S-curve) and is realistic because natural resources are finite.",
+    "explanationSteps": [
+      "Step 1: Exponential Growth: Occurs when food and space are unlimited → dN/dt = rN (or N_t = N₀e^(rt)), producing a J-shaped curve.",
+      "Step 2: Logistic Growth (Verhulst-Pearl): Accounts for finite resources and environmental resistance up to Carrying Capacity (K) → dN/dt = rN[(K - N)/K].",
+      "Step 3: Logistic curve is S-shaped (sigmoid), showing lag phase, acceleration, deceleration, and asymptote when N reaches K.",
+      "Step 4: Logistic growth is more realistic because resources in any natural habitat eventually become limiting."
+    ]
+  },
+  {
+    "id": "rep_12b_046",
+    "chapterName": "Organisms and Populations",
+    "questionText": "Explain Mutualism, Commensalism, Parasitism, and Brood Parasitism as population interactions with one specific example each.",
+    "mathExpression": "Mutualism (+,+) | Commensalism (+,0) | Parasitism (+,-)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mutualism (+,+: Lichens/Fig-wasp), Commensalism (+,0: Orchid on mango/Cattle egret & cattle), Parasitism (+,-: Cuscuta/Plasmodium), Brood parasitism (Cuckoo laying eggs in crow's nest).",
+    "explanationSteps": [
+      "Step 1: Mutualism (+, +): Both interacting species benefit (e.g., Lichens = algae + fungi, Mycorrhiza, Fig tree & fig wasp).",
+      "Step 2: Commensalism (+, 0): One species benefits while the other is neither harmed nor benefited (e.g., Orchid epiphyte on mango branch, Barnacles on whale, Clownfish & sea anemone).",
+      "Step 3: Parasitism (+, -): Parasite obtains food/shelter harming the host (e.g., Cuscuta on hedge plants, liver fluke, ticks on dogs).",
+      "Step 4: Brood Parasitism: Parasitic bird (Cuckoo/Koel) lays eggs in the host bird's (Crow) nest, whose eggs evolved to resemble host eggs in size and colour."
+    ]
+  },
+  {
+    "id": "rep_12b_047",
+    "chapterName": "Ecosystem",
+    "questionText": "Explain the five sequential steps of Decomposition in an ecosystem (Fragmentation, Leaching, Catabolism, Humification, Mineralisation). State two factors that speed up decomposition.",
+    "mathExpression": "Fragmentation → Leaching → Catabolism → Humification → Mineralisation",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Detritivores break detritus (fragmentation), water washes nutrients down (leaching), microbes enzymatically degrade (catabolism) into dark humus (humification) and inorganic minerals (mineralisation).",
+    "explanationSteps": [
+      "Step 1: Fragmentation: Detritivores (like earthworms) break down detritus into smaller particles.",
+      "Step 2: Leaching & Catabolism: Water-soluble inorganic nutrients seep down into soil horizons (leaching); bacterial and fungal enzymes degrade detritus into simpler inorganic substances (catabolism).",
+      "Step 3: Humification & Mineralisation: Humification forms dark, colloidal, nutrient-rich humus resistant to microbial action; Mineralisation slowly releases inorganic nutrients from humus.",
+      "Step 4: Factors accelerating decomposition: Warm and moist environment, abundant oxygen, and nitrogen/sugar-rich detritus (lignin/chitin slows it down)."
+    ]
+  },
+  {
+    "id": "rep_12b_048",
+    "chapterName": "Ecosystem",
+    "questionText": "What are Ecological Pyramids? Why is the pyramid of energy always upright, whereas the pyramid of biomass in the sea is generally inverted?",
+    "mathExpression": "GPP - R = NPP | 10% Energy Transfer Law",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Energy always decreases at each trophic level (90% lost as heat → upright); in sea, tiny short-lived phytoplankton support much larger fish biomass at any given instant (inverted).",
+    "explanationSteps": [
+      "Step 1: Ecological pyramids graphically represent number, biomass, or energy across successive trophic levels.",
+      "Step 2: Pyramid of Energy is always upright because energy flows unidirectionally from producers to consumers and ~90% is lost as heat at every transfer (10% law).",
+      "Step 3: Pyramid of Biomass in Sea is inverted because standing crop biomass of microscopic phytoplankton (producers) is far smaller than that of fishes (consumers), though phytoplankton reproduce very rapidly."
+    ]
+  },
+  {
+    "id": "rep_12b_049",
+    "chapterName": "Biodiversity and Conservation",
+    "questionText": "Explain 'The Evil Quartet' — the four major causes of biodiversity losses across the globe.",
+    "mathExpression": "Habitat Loss | Over-exploitation | Alien Species Invasions | Co-extinctions",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1. Habitat loss & fragmentation (most important), 2. Over-exploitation, 3. Alien species invasions, 4. Co-extinctions.",
+    "explanationSteps": [
+      "Step 1: Habitat Loss and Fragmentation (most critical cause): Clearing tropical rainforests (like the Amazon 'lungs of the planet') breaks large habitats into fragments, threatening migratory/large-territory mammals and birds.",
+      "Step 2: Over-exploitation: Human greed turning need into excess harvesting caused extinctions like Steller's sea cow and passenger pigeon.",
+      "Step 3: Alien Species Invasions: Non-native species turn invasive and wipe out indigenous species (e.g., Nile perch in Lake Victoria wiped out 200+ cichlid species; Parthenium, Lantana, Water hyacinth).",
+      "Step 4: Co-extinctions: When a host species goes extinct, obligatory associated parasites or mutualistic pollinators also go extinct."
+    ]
+  },
+  {
+    "id": "rep_12b_050",
+    "chapterName": "Biodiversity and Conservation",
+    "questionText": "Differentiate between In-situ and Ex-situ biodiversity conservation with examples. Write Alexander von Humboldt's Species-Area relationship equation.",
+    "mathExpression": "S = C · A^Z | log S = log C + Z log A",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "In-situ protects in natural habitat (National parks, Biosphere reserves, Sacred groves, Hotspots); Ex-situ protects outside habitat (Zoos, Botanical gardens, Cryopreservation); log S = log C + Z log A.",
+    "explanationSteps": [
+      "Step 1: In-situ (On-site) Conservation: Protecting species within their natural ecosystems — Biodiversity Hotspots (Western Ghats, Himalaya, Indo-Burma), Biosphere Reserves, National Parks, Wildlife Sanctuaries, and Sacred Groves.",
+      "Step 2: Ex-situ (Off-site) Conservation: Removing threatened organisms to special protective facilities — Zoological parks, Botanical gardens, Wildlife safari parks, Seed banks, and Cryopreservation (liquid N₂ at -196°C).",
+      "Step 3: Species-Area Relationship (Humboldt): S = C·A^Z (rectangular hyperbola) or log S = log C + Z log A (straight line; Z = 0.1–0.2 normally, 0.6–1.2 for whole continents)."
+    ]
+  }
+]

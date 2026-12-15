@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "rep_12cs_001",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Differentiate between Mutable and Immutable data types in Python with two examples each. What happens when each is passed to a function?",
+    "mathExpression": "Mutable: list, dict, set | Immutable: int, float, str, tuple",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Mutable objects can be modified in-place (list, dict, set); Immutable objects cannot be changed in-place (int, str, tuple).",
+    "explanationSteps": [
+      "Step 1: Mutable types (list, dictionary, set) allow in-place modification without changing their memory address (id).",
+      "Step 2: Immutable types (int, float, bool, string, tuple) cannot be altered in-place; reassigning creates a brand-new object at a new memory address.",
+      "Step 3: Inside a function, in-place changes to a mutable argument (e.g., L.append(5)) persist in the caller, whereas reassigning an immutable parameter does not affect the caller's variable."
+    ]
+  },
+  {
+    "id": "rep_12cs_002",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Differentiate between Actual Parameters (Arguments) and Formal Parameters, and explain Positional, Default, and Keyword arguments in Python with an example.",
+    "mathExpression": "def calc(a, b=10): return a + b",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Formal parameters appear in function definition; Actual arguments are values passed in function call; Default parameters must always follow non-default parameters on the right.",
+    "explanationSteps": [
+      "Step 1: Formal parameters are variable names listed in the 'def' header (e.g., def add(x, y):); Actual arguments are the real values passed during the call (e.g., add(5, 10)).",
+      "Step 2: Positional arguments match left-to-right by position; Keyword arguments match explicitly by name (e.g., calc(b=20, a=5)).",
+      "Step 3: Default arguments assign fallback values in the header (e.g., def calc(a, b=10):). Rule: Non-default parameters can NEVER follow a default parameter."
+    ]
+  },
+  {
+    "id": "rep_12cs_003",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Explain LEGB scope resolution in Python. Differentiate between Local and Global variables, and state the role of the 'global' keyword with an example.",
+    "mathExpression": "Local → Enclosing → Global → Built-in",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Local variables exist only inside a function; Global variables are defined at module level; 'global x' permits modifying a global variable inside a function.",
+    "explanationSteps": [
+      "Step 1: LEGB Rule: Python searches variable names in order: Local → Enclosing → Global → Built-in.",
+      "Step 2: A local variable is created inside a function and destroyed when it returns; a global variable is declared outside all functions and readable everywhere.",
+      "Step 3: Assigning to a variable inside a function creates a new local variable by default unless 'global x' is declared first to modify the outer global variable."
+    ]
+  },
+  {
+    "id": "rep_12cs_004",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Predict the exact output of the Python random module snippet and identify the minimum and maximum possible values of variable PICKER: import random; PICKER = random.randint(1, 3); CITY = ['DELHI', 'MUMBAI', 'CHENNAI', 'KOLKATA']; for I in CITY: for J in range(1, PICKER): print(I, end=''); print()",
+    "mathExpression": "random.randint(a, b) includes BOTH a and b",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Min PICKER = 1, Max PICKER = 3; Output prints each city 0, 1, or 2 times per line (e.g., when PICKER=3: DELHIDELHI, MUMBAIMUMBAI, CHENNAICHENNAI, KOLKATAKOLKATA).",
+    "explanationSteps": [
+      "Step 1: random.randint(1, 3) returns an integer from {1, 2, 3} inclusive, so Minimum = 1 and Maximum = 3.",
+      "Step 2: range(1, PICKER) generates: empty (0 iterations) if PICKER=1; [1] (1 time) if PICKER=2; [1, 2] (2 times) if PICKER=3.",
+      "Step 3: Note the key CBSE rule: randint(a, b) includes b, whereas randrange(a, b) excludes b."
+    ]
+  },
+  {
+    "id": "rep_12cs_005",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Find the output of the following Python code: def Change(P, Q=30): P = P + Q; Q = P - Q; print(P, '#', Q); return P; R = 150; S = 100; R = Change(R, S); print(R, '#', S); S = Change(S)",
+    "mathExpression": "Trace step-by-step with default argument Q=30",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Line 1: 250 # 150 | Line 2: 250 # 100 | Line 3: 130 # 100",
+    "explanationSteps": [
+      "Step 1: Call 1 — Change(150, 100): P = 150 + 100 = 250; Q = 250 - 100 = 150 → prints '250 # 150' and returns 250 to R.",
+      "Step 2: Main print: R is now 250 while S is unchanged (100) → prints '250 # 100'.",
+      "Step 3: Call 2 — Change(100) uses default Q = 30: P = 100 + 30 = 130; Q = 130 - 30 = 100 → prints '130 # 100'."
+    ]
+  },
+  {
+    "id": "rep_12cs_006",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Rewrite the following Python code after removing all syntax errors and underline each correction: def checkval: x = input('Enter a number'); if x%2 = 0: print(x, 'is even'); else if x<0: print(x, 'should be positive'); else; print(x, 'is odd')",
+    "mathExpression": "def checkval(): | int(input()) | == | elif | else:",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Fixes: (1) def checkval():, (2) x = int(input(...)), (3) if x % 2 == 0:, (4) elif x < 0:, (5) else:",
+    "explanationSteps": [
+      "Step 1: Add parentheses in function header: def checkval():",
+      "Step 2: Convert input string to integer before arithmetic/comparison: x = int(input('Enter a number')).",
+      "Step 3: Replace assignment '=' with equality '==' (if x % 2 == 0:), replace 'else if' with 'elif', and replace 'else;' with 'else:'."
+    ]
+  },
+  {
+    "id": "rep_12cs_007",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Differentiate between: (i) List vs Tuple, (ii) append() vs extend() in Lists, and (iii) pop() vs remove() in Lists.",
+    "mathExpression": "L.append([4,5]) → nested | L.extend([4,5]) → flat elements",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "List is mutable [], Tuple is immutable (); append adds 1 single item, extend adds multiple iterable items; pop deletes by index & returns value, remove deletes first matching value.",
+    "explanationSteps": [
+      "Step 1: List vs Tuple: Lists use [] and are mutable (slower, editable); Tuples use () and are immutable (faster, can be dictionary keys).",
+      "Step 2: append() vs extend(): L.append([4, 5]) adds [4, 5] as a single nested element (+1 length); L.extend([4, 5]) unpacks and adds 4 and 5 individually (+2 length).",
+      "Step 3: pop() vs remove(): L.pop(index) removes and returns the element at that index (default last); L.remove(val) deletes the first occurrence of value 'val' and returns None."
+    ]
+  },
+  {
+    "id": "rep_12cs_008",
+    "chapterName": "Python Functions and Revision",
+    "questionText": "Predict the output of the string slicing and dictionary code: S = 'CBSE-2025'; print(S[::-2], S[1:6:2]); D = {'A': 10, 'B': 20}; D['A'] = 30; D['C'] = 40; print(list(D.items()))",
+    "mathExpression": "S[start:stop:step]",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "50-SC BE2 | [('A', 30), ('B', 20), ('C', 40)]",
+    "explanationSteps": [
+      "Step 1: Indices of 'CBSE-2025' are 0:C, 1:B, 2:S, 3:E, 4:-, 5:2, 6:0, 7:2, 8:5.",
+      "Step 2: S[::-2] steps backward by 2 from index 8 (indices 8, 6, 4, 2, 0) → '50-SC'; S[1:6:2] picks indices 1, 3, 5 → 'BE2'.",
+      "Step 3: D['A'] = 30 updates existing key 'A', and D['C'] = 40 inserts new key 'C' → [('A', 30), ('B', 20), ('C', 40)]."
+    ]
+  },
+  {
+    "id": "rep_12cs_009",
+    "chapterName": "Exception Handling in Python",
+    "questionText": "Differentiate between Syntax Error and Runtime Exception in Python. Explain the role of try, except, else, and finally blocks with a short example.",
+    "mathExpression": "try → except → else (if no error) → finally (always executes)",
+    "years": [
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Syntax errors violate grammar before execution; Exceptions occur at runtime (e.g., ZeroDivisionError); finally always executes for cleanup regardless of error.",
+    "explanationSteps": [
+      "Step 1: Syntax Error violates Python grammar rules and stops the program before running; Runtime Exception occurs during execution (e.g., ZeroDivisionError, ValueError, FileNotFoundError).",
+      "Step 2: try encloses risky code; except catches and handles specific errors; else runs ONLY if the try block succeeds with no exception.",
+      "Step 3: finally executes unconditionally (whether an exception occurred or not), used for cleanup tasks like closing files or database connections."
+    ]
+  },
+  {
+    "id": "rep_12cs_010",
+    "chapterName": "Exception Handling in Python",
+    "questionText": "Identify the built-in exception raised in each case: (i) Opening a missing file in 'r' mode, (ii) Evaluating 10 / 0, (iii) Accessing index 5 in a 3-element list, (iv) Converting 'abc' using int('abc').",
+    "mathExpression": "FileNotFoundError | ZeroDivisionError | IndexError | ValueError",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) FileNotFoundError, (ii) ZeroDivisionError, (iii) IndexError, (iv) ValueError.",
+    "explanationSteps": [
+      "Step 1: Missing file in read mode raises FileNotFoundError (subclass of IOError/OSError).",
+      "Step 2: Division/modulo by zero raises ZeroDivisionError.",
+      "Step 3: Out-of-bounds sequence subscript raises IndexError; invalid type value conversion like int('abc') raises ValueError."
+    ]
+  },
+  {
+    "id": "rep_12cs_011",
+    "chapterName": "Exception Handling in Python",
+    "questionText": "What is the purpose of the 'raise' statement in Python? Write a short snippet that raises a ValueError if age entered by the user is negative.",
+    "mathExpression": "if age < 0: raise ValueError('Age cannot be negative')",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "'raise' manually triggers a specified exception when a custom validation condition fails.",
+    "explanationSteps": [
+      "Step 1: The 'raise' keyword lets a programmer explicitly throw an exception when business logic or input validation fails.",
+      "Step 2: Code: age = int(input('Enter age: ')) / if age < 0: raise ValueError('Age cannot be negative').",
+      "Step 3: Any enclosing try-except block can catch and gracefully handle the raised ValueError."
+    ]
+  },
+  {
+    "id": "rep_12cs_012",
+    "chapterName": "File Handling in Python",
+    "questionText": "Differentiate between Text files, Binary files, and CSV files in Python. Also explain the difference between 'w' and 'a' file opening modes.",
+    "mathExpression": "'w': overwrites/creates | 'a': appends at end without erasing",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Text stores human-readable ASCII/Unicode with EOL translation; Binary stores raw bytes (faster, no EOL translation); CSV stores tabular comma-separated text; 'w' truncates existing data, 'a' appends.",
+    "explanationSteps": [
+      "Step 1: Text files (.txt) store characters in human-readable form with EOL character translation; Binary files (.dat/.bin) store data in exact memory byte format using pickle (faster, no delimiter).",
+      "Step 2: CSV files (.csv) are plain text files storing tabular data separated by a delimiter (default comma ',').",
+      "Step 3: Mode 'w' creates a new file or overwrites (truncates) existing content; Mode 'a' preserves existing content and appends new data at the end."
+    ]
+  },
+  {
+    "id": "rep_12cs_013",
+    "chapterName": "File Handling in Python",
+    "questionText": "Differentiate between read(), readline(), and readlines() methods used on Python text files.",
+    "mathExpression": "read() → str | readline() → 1 line str | readlines() → list of lines",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "read(n) returns string of n bytes (or full file); readline() returns a single line string; readlines() returns a list of all lines as strings.",
+    "explanationSteps": [
+      "Step 1: f.read(n): Reads at most n characters (or the entire remaining file if n is omitted) and returns a single string.",
+      "Step 2: f.readline(): Reads one single line up to and including the newline '\\n' character and returns it as a string.",
+      "Step 3: f.readlines(): Reads all remaining lines from the file and returns them as a Python list of strings."
+    ]
+  },
+  {
+    "id": "rep_12cs_014",
+    "chapterName": "File Handling in Python",
+    "questionText": "Write a Python function CountLines() to read a text file 'STORY.TXT' and display the count of lines starting with the letter 'A' or 'E' (case-insensitive).",
+    "mathExpression": "if line[0].upper() in ('A', 'E'): count += 1",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Open STORY.TXT in 'r', iterate lines, check line[0].upper() in ('A', 'E'), increment counter, and print count.",
+    "explanationSteps": [
+      "Step 1: Define function and open file safely using with-statement: def CountLines(): count = 0; with open('STORY.TXT', 'r') as f:",
+      "Step 2: Loop through lines: for line in f: if line.strip() and line.strip()[0].upper() in ('A', 'E'): count += 1.",
+      "Step 3: Print result: print('Lines starting with A or E:', count)."
+    ]
+  },
+  {
+    "id": "rep_12cs_015",
+    "chapterName": "File Handling in Python",
+    "questionText": "Write a Python function ShowWords() to read 'POEM.TXT' and display all words having fewer than 4 characters, along with the total count of vowels in the file.",
+    "mathExpression": "words = f.read().split()",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Read full text, split into words with data.split(), print words where len(w) < 4, and count chars in 'aeiouAEIOU'.",
+    "explanationSteps": [
+      "Step 1: Open file and read content: with open('POEM.TXT', 'r') as f: data = f.read().",
+      "Step 2: Display words < 4 chars: for w in data.split(): if len(w) < 4: print(w).",
+      "Step 3: Count vowels: vowels = sum(1 for ch in data if ch in 'aeiouAEIOU'); print('Vowels:', vowels)."
+    ]
+  },
+  {
+    "id": "rep_12cs_016",
+    "chapterName": "File Handling in Python",
+    "questionText": "Write a Python function CountMeMy() to count and display the total number of occurrences of the words 'Me' and 'My' (case-insensitive) in a text file 'NOTES.TXT'.",
+    "mathExpression": "if w.lower() in ('me', 'my'): count += 1",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Split text into words and count every word where word.strip('.,!?').lower() in ('me', 'my').",
+    "explanationSteps": [
+      "Step 1: Open 'NOTES.TXT' in 'r' mode and read text using data = f.read().",
+      "Step 2: Initialize count = 0; iterate for word in data.split(): if word.strip('.,!?;:').lower() in ('me', 'my'): count += 1.",
+      "Step 3: Display print('Total count of Me/My:', count)."
+    ]
+  },
+  {
+    "id": "rep_12cs_017",
+    "chapterName": "File Handling in Python",
+    "questionText": "What is Pickling and Unpickling in Python? Explain the roles of pickle.dump() and pickle.load() along with why a try-except EOFError block is needed while reading binary files.",
+    "mathExpression": "pickle.dump(obj, file) | obj = pickle.load(file)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Pickling serializes Python objects into byte streams via dump(); Unpickling reconstructs objects via load(); try-except EOFError handles end-of-file cleanly.",
+    "explanationSteps": [
+      "Step 1: Pickling (Serialization) converts a Python object hierarchy (list, dict) into a byte stream written to a binary file ('wb'/'ab') via pickle.dump(data, f).",
+      "Step 2: Unpickling (Deserialization) reads byte streams from a binary file ('rb') back into Python objects via pickle.load(f).",
+      "Step 3: Since pickle.load() raises EOFError when no more records remain, wrapping the reading loop in 'try: while True: rec = pickle.load(f) ... except EOFError: pass' stops reading cleanly."
+    ]
+  },
+  {
+    "id": "rep_12cs_018",
+    "chapterName": "File Handling in Python",
+    "questionText": "A binary file 'STUDENT.DAT' stores records in the format [RollNo, Name, Percentage]. Write two Python functions: (i) AddRecord() to append a record, and (ii) CountAbove75() to display and count students scoring above 75%.",
+    "mathExpression": "pickle.dump([rno, name, per], f) | if rec[2] > 75:",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "AddRecord opens in 'ab' and calls pickle.dump([rno, name, per], f); CountAbove75 opens in 'rb', loops pickle.load(f) inside try-except EOFError, and checks rec[2] > 75.",
+    "explanationSteps": [
+      "Step 1: Import pickle. In AddRecord(): open('STUDENT.DAT', 'ab'), input rno, name, per, then call pickle.dump([rno, name, per], f).",
+      "Step 2: In CountAbove75(): open('STUDENT.DAT', 'rb'), set count = 0, start try: while True: rec = pickle.load(f).",
+      "Step 3: Check if rec[2] > 75: print(rec); count += 1.",
+      "Step 4: Catch except EOFError: pass, close file, and print('Total students > 75%:', count)."
+    ]
+  },
+  {
+    "id": "rep_12cs_019",
+    "chapterName": "File Handling in Python",
+    "questionText": "Write a Python function UpdateMarks(roll, new_marks) to search and update the marks of a given RollNo in a binary file 'MARKS.DAT' storing dictionaries {'Roll': r, 'Name': n, 'Marks': m}.",
+    "mathExpression": "pos = f.tell() | f.seek(pos) | pickle.dump(rec, f)",
+    "years": [
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Open in 'rb+' mode (or load all to list and rewrite in 'wb'), locate rec['Roll'] == roll, update rec['Marks'] = new_marks, and write back.",
+    "explanationSteps": [
+      "Step 1: Safest method for variable-length pickled records: Read all records into a list 'records' in 'rb' mode inside try-except EOFError.",
+      "Step 2: Loop through records: if rec['Roll'] == roll: rec['Marks'] = new_marks; found = True.",
+      "Step 3: Re-open 'MARKS.DAT' in 'wb' mode and write every record back using pickle.dump(rec, f).",
+      "Step 4: Print confirmation if found, else print 'Record not found'."
+    ]
+  },
+  {
+    "id": "rep_12cs_020",
+    "chapterName": "File Handling in Python",
+    "questionText": "Write a Python program using the csv module with two functions: (i) AddEmp() to append [EmpID, Name, Salary] into 'EMP.CSV', and (ii) SearchEmp() to display employees with Salary > 50000. Why is newline='' passed to open()?",
+    "mathExpression": "csv.writer(f).writerow([...]) | csv.reader(f)",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Use csv.writer with newline='' (prevents blank alternate rows on Windows) and csv.reader checking int(row[2]) > 50000.",
+    "explanationSteps": [
+      "Step 1: Import csv. In AddEmp(): with open('EMP.CSV', 'a', newline='') as f: w = csv.writer(f); w.writerow([eid, name, sal]).",
+      "Step 2: In SearchEmp(): with open('EMP.CSV', 'r') as f: for row in csv.reader(f): if row and int(row[2]) > 50000: print(row).",
+      "Step 3: Purpose of newline='': Suppresses Python's default EOL translation on Windows so csv.writer does not insert extra blank lines between rows."
+    ]
+  },
+  {
+    "id": "rep_12cs_021",
+    "chapterName": "File Handling in Python",
+    "questionText": "Explain the functions tell() and seek(offset, whence) in Python file handling. What are the three valid values of 'whence'?",
+    "mathExpression": "whence: 0 (beginning) | 1 (current) | 2 (end)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "tell() returns current byte position of file pointer; seek(offset, whence) moves it relative to 0 (start), 1 (current), or 2 (end).",
+    "explanationSteps": [
+      "Step 1: f.tell() returns an integer giving the current byte position of the file pointer from the beginning of the file.",
+      "Step 2: f.seek(offset, whence) repositions the file pointer by 'offset' bytes relative to reference point 'whence'.",
+      "Step 3: Valid whence values: 0 = beginning of file (default), 1 = current pointer position, 2 = end of file (1 and 2 require binary mode in Python 3)."
+    ]
+  },
+  {
+    "id": "rep_12cs_022",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "What is a Stack? Explain the LIFO principle, Overflow, and Underflow conditions, and state three real-world computing applications of a stack.",
+    "mathExpression": "LIFO: Last In, First Out",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Linear data structure following LIFO where push/pop occur at TOP; Underflow = pop on empty stack; Applications: Undo/Redo, recursion call stack, browser Back button, expression evaluation.",
+    "explanationSteps": [
+      "Step 1: A Stack is a linear data structure following LIFO (Last In, First Out)—all insertions (Push) and deletions (Pop) happen at one end called TOP.",
+      "Step 2: Underflow occurs when attempting to Pop from an empty stack; Overflow occurs when pushing onto a full fixed-size stack.",
+      "Step 3: Applications: Undo/Redo in text editors, function call stack (recursion), browser Back history, and infix-to-postfix conversion/evaluation."
+    ]
+  },
+  {
+    "id": "rep_12cs_023",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "Write two user-defined Python functions Push(S, D) and Pop(S) for a stack S where D is a dictionary {Name: Marks}: Push() pushes names of students scoring > 75 onto stack S, and Pop() pops and displays elements until empty (printing 'Stack Empty').",
+    "mathExpression": "S.append(name) | S.pop()",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Push iterates D.items() and appends k when v > 75; Pop checks if not S ('Stack Empty') else returns/prints S.pop().",
+    "explanationSteps": [
+      "Step 1: def Push(S, D): for name, marks in D.items(): if marks > 75: S.append(name).",
+      "Step 2: def Pop(S): while len(S) > 0: print(S.pop()) / print('Stack Empty').",
+      "Step 3: For a single-step Pop(): if not S: print('Underflow / Stack Empty') else: print(S.pop())."
+    ]
+  },
+  {
+    "id": "rep_12cs_024",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "A list NList contains [BookID, Title, Price]. Write PushBook(Books, NList) to push [BookID, Title] onto stack Books for books with Price > 500, and PopBook(Books) to pop and display the top book.",
+    "mathExpression": "if item[2] > 500: Books.append([item[0], item[1]])",
+    "years": [
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "PushBook filters item[2] > 500 and appends [item[0], item[1]]; PopBook checks empty condition before calling Books.pop().",
+    "explanationSteps": [
+      "Step 1: def PushBook(Books, NList): for item in NList: if item[2] > 500: Books.append([item[0], item[1]]).",
+      "Step 2: def PopBook(Books): if len(Books) == 0: print('Underflow') else: print('Popped:', Books.pop()).",
+      "Step 3: Pushing only [BookID, Title] saves memory and matches the exact CBSE specification."
+    ]
+  },
+  {
+    "id": "rep_12cs_025",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "Evaluate the following Postfix expression step-by-step using a Stack: 10, 20, +, 25, 15, -, *, 30, /",
+    "mathExpression": "((10 + 20) * (25 - 15)) / 30 = 10",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "10",
+    "explanationSteps": [
+      "Step 1: Push 10, Push 20 → '+': pop 20 & 10, push (10 + 20) = [30].",
+      "Step 2: Push 25, Push 15 → '-': pop 15 & 25, push (25 - 15) = [30, 10].",
+      "Step 3: '*': pop 10 & 30, push (30 * 10) = [300].",
+      "Step 4: Push 30 → '/': pop 30 & 300, push (300 / 30) = [10]. Final result = 10."
+    ]
+  },
+  {
+    "id": "rep_12cs_026",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "Convert the Infix expression (A + B) * C - (D - E) / F into Postfix form showing stack contents at each step.",
+    "mathExpression": "AB+C*DE-F/-",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "AB+C*DE-F/-",
+    "explanationSteps": [
+      "Step 1: Scan (A + B) → Postfix: AB+. Push '*' and output C → AB+C.",
+      "Step 2: Next operator '-' has lower precedence than '*', so pop '*' → AB+C* and push '-'.",
+      "Step 3: Scan (D - E) → append DE- → AB+C*DE-. Push '/' (higher than '-') and output F → AB+C*DE-F.",
+      "Step 4: End of expression: pop remaining operators '/' then '-' → AB+C*DE-F/-."
+    ]
+  },
+  {
+    "id": "rep_12cs_027",
+    "chapterName": "Data Structures: Stack",
+    "questionText": "Write Python functions PushEven(Stack, NumList) to push all even numbers from NumList onto Stack, and DisplayStack(Stack) to display stack elements from TOP to BOTTOM without popping them.",
+    "mathExpression": "for i in range(len(Stack)-1, -1, -1): print(Stack[i])",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "PushEven checks n % 2 == 0 and calls Stack.append(n); DisplayStack traverses backward from len(Stack)-1 down to 0.",
+    "explanationSteps": [
+      "Step 1: def PushEven(Stack, NumList): for n in NumList: if n % 2 == 0: Stack.append(n).",
+      "Step 2: def DisplayStack(Stack): if not Stack: print('Empty Stack') else: for i in range(len(Stack)-1, -1, -1): print(Stack[i]).",
+      "Step 3: Reverse indexing preserves the stack contents while printing cleanly from TOP to BOTTOM."
+    ]
+  },
+  {
+    "id": "rep_12cs_028",
+    "chapterName": "Computer Networks",
+    "questionText": "Differentiate between Circuit Switching and Packet Switching. Which one is used by the Internet and why?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Circuit switching reserves a dedicated end-to-end physical path (PSTN phone calls); Packet switching breaks data into independent packets routed dynamically (Internet — efficient bandwidth sharing).",
+    "explanationSteps": [
+      "Step 1: Circuit Switching establishes a dedicated physical communication path before transmission and holds it exclusively until the call ends (wastes bandwidth during silence).",
+      "Step 2: Packet Switching splits messages into fixed-size packets with headers that travel independently via optimal paths and reassemble at the destination.",
+      "Step 3: The Internet uses Packet Switching because it maximizes network bandwidth utilisation and routes around failed links automatically."
+    ]
+  },
+  {
+    "id": "rep_12cs_029",
+    "chapterName": "Computer Networks",
+    "questionText": "Differentiate between Hub, Switch, Router, Repeater, and Gateway in computer networking.",
+    "mathExpression": "Hub (broadcast) | Switch (unicast/MAC) | Router (IP/networks) | Gateway (dissimilar protocols)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Hub broadcasts to all ports; Switch sends intelligently using MAC address; Repeater regenerates weak signals; Router connects networks via IP; Gateway connects dissimilar networks.",
+    "explanationSteps": [
+      "Step 1: Hub vs Switch: A Hub broadcasts incoming packets to every connected port (dumb device); a Switch reads destination MAC addresses and forwards data only to the intended port (intelligent device).",
+      "Step 2: Repeater: Regenerates and amplifies attenuated signals over long cable spans (>100 m for Ethernet).",
+      "Step 3: Router vs Gateway: A Router forwards packets between networks based on IP addresses; a Gateway acts as a protocol translator connecting two dissimilar networks."
+    ]
+  },
+  {
+    "id": "rep_12cs_030",
+    "chapterName": "Computer Networks",
+    "questionText": "Compare Star, Bus, and Tree network topologies, and state two advantages of Optical Fibre cable over Twisted Pair cable.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Star: central switch, easy fault isolation; Bus: single backbone cable, cheap; Optical fibre offers high bandwidth, immunity to EMI, and long-distance transmission.",
+    "explanationSteps": [
+      "Step 1: Star Topology: Every node connects to a central Switch/Hub; easy to troubleshoot and one node failure doesn't affect others, though central switch failure halts the network.",
+      "Step 2: Bus Topology: All nodes tap into one shared backbone cable; economical with less cable, but backbone break shuts down the entire LAN.",
+      "Step 3: Optical Fibre advantages: Very high data bandwidth (Gbps–Tbps), complete immunity to electromagnetic interference (EMI), and minimal signal attenuation over long distances."
+    ]
+  },
+  {
+    "id": "rep_12cs_031",
+    "chapterName": "Computer Networks",
+    "questionText": "State the full form and primary function of each network protocol: HTTP, HTTPS, FTP, SMTP, POP3, VoIP, and Telnet.",
+    "mathExpression": "SMTP (Send Mail) | POP3/IMAP (Receive Mail) | HTTPS (Secure Web)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "HTTP/HTTPS (web pages, HTTPS encrypted via SSL/TLS), FTP (file transfer), SMTP (sending email), POP3 (downloading email), VoIP (voice calls over IP), Telnet (remote login).",
+    "explanationSteps": [
+      "Step 1: HTTP / HTTPS (HyperText Transfer Protocol [Secure]): Transfers web pages; HTTPS encrypts traffic using SSL/TLS for security.",
+      "Step 2: FTP (File Transfer Protocol): Uploads and downloads files between client and remote server.",
+      "Step 3: SMTP (Simple Mail Transfer Protocol) sends outgoing emails; POP3 (Post Office Protocol v3) retrieves incoming emails from the mail server.",
+      "Step 4: VoIP (Voice over Internet Protocol) enables voice calls over the internet; Telnet provides remote terminal login."
+    ]
+  },
+  {
+    "id": "rep_12cs_032",
+    "chapterName": "Computer Networks",
+    "questionText": "Case-Study Standard Question: A company sets up a campus with 4 buildings — Admin (120 PCs), HR (40 PCs), Finance (35 PCs), and Tech (60 PCs). Distances: Admin–HR 50m, Admin–Finance 80m, Admin–Tech 120m. Answer: (i) Best building for Server, (ii) Cable layout, (iii) Placement of Switch & Repeater, (iv) Device to connect to Head Office 800 km away.",
+    "mathExpression": "Server → Max PCs (Admin) | Repeater → Span > 100 m (Admin–Tech)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Admin (maximum 120 computers — 80-20 rule), (ii) Star layout centred at Admin, (iii) Switch in every building & Repeater between Admin–Tech (120m > 100m), (iv) Router / Satellite / Leased Line (WAN).",
+    "explanationSteps": [
+      "Step 1: Server Placement: Admin block, because it houses the maximum number of computers (120 PCs), minimising network traffic (80-20 rule).",
+      "Step 2: Cable Layout: Star topology connecting Admin directly to HR (50m), Finance (80m), and Tech (120m).",
+      "Step 3: Devices: Place a Switch/Hub in ALL four buildings to connect local PCs; place a Repeater between Admin and Tech because distance (120 m) exceeds 100 m.",
+      "Step 4: Remote WAN Link (800 km): Use a Router with Broadband/Leased Line or Satellite link (or VoIP for voice/video calls)."
+    ]
+  },
+  {
+    "id": "rep_12cs_033",
+    "chapterName": "Computer Networks",
+    "questionText": "Differentiate between PAN, LAN, MAN, and WAN with range and one real-life example each.",
+    "mathExpression": "PAN (<10m) < LAN (Building) < MAN (City) < WAN (Global)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "PAN (Bluetooth/hotspot ~10m), LAN (school/office up to 1 km), MAN (city cable TV up to ~50 km), WAN (Internet/ATM network across countries).",
+    "explanationSteps": [
+      "Step 1: PAN (Personal Area Network): ~10 m range connecting personal devices (Bluetooth earbuds, mobile hotspot).",
+      "Step 2: LAN (Local Area Network): Single room, school, or campus (up to ~1 km) using Ethernet/Wi-Fi.",
+      "Step 3: MAN (Metropolitan Area Network): Spans an entire city (e.g., city cable TV network); WAN (Wide Area Network) spans countries/continents (e.g., the Internet)."
+    ]
+  },
+  {
+    "id": "rep_12cs_034",
+    "chapterName": "Computer Networks",
+    "questionText": "Differentiate between: (i) Website vs Web Page, (ii) Static vs Dynamic Web Page, and (iii) Web Browser vs Web Server.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Website = collection of linked web pages under one domain; Static page shows fixed HTML, Dynamic generates content on-the-fly; Browser requests pages, Server hosts and serves them.",
+    "explanationSteps": [
+      "Step 1: A Web Page is a single HTML document on the WWW; a Website is a collection of interlinked web pages sharing a common domain name.",
+      "Step 2: Static web pages display identical fixed content to every visitor; Dynamic web pages generate personalised content on the fly using server-side scripts/databases.",
+      "Step 3: Web Browser (Chrome, Firefox) is client software used to request and render web pages; Web Server (Apache, Nginx) stores website files and responds to HTTP requests."
+    ]
+  },
+  {
+    "id": "rep_12cs_035",
+    "chapterName": "Computer Networks",
+    "questionText": "What is a URL and DNS (Domain Name System)? Explain the role of a DNS server when you type www.cbse.gov.in in a browser.",
+    "mathExpression": "Domain Name (www.cbse.gov.in) —(DNS)→ IP Address",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "URL is the unique web address of a resource; DNS translates human-readable domain names into numerical IP addresses.",
+    "explanationSteps": [
+      "Step 1: URL (Uniform Resource Locator) specifies the exact protocol, domain name, and file path of a web resource (e.g., https://www.cbse.gov.in/index.html).",
+      "Step 2: DNS (Domain Name System) acts as the phonebook of the Internet, resolving human-friendly domain names into machine-readable IP addresses.",
+      "Step 3: When you type www.cbse.gov.in, your browser queries a DNS server to fetch the server's IP address so it can connect and load the webpage."
+    ]
+  },
+  {
+    "id": "rep_12cs_036",
+    "chapterName": "Computer Networks",
+    "questionText": "Differentiate between Guided (Wired) and Unguided (Wireless) transmission media. Compare Radio Waves, Microwaves, and Infrared Waves.",
+    "mathExpression": "Guided: Twisted Pair, Coaxial, Fibre | Unguided: Radio, Microwave, Infrared",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Guided uses physical cables; Unguided uses EM waves through air: Radio (omnidirectional, penetrates walls), Microwave (line-of-sight), Infrared (short-range, blocked by walls).",
+    "explanationSteps": [
+      "Step 1: Guided media transmit signals through physical cables (Twisted pair, Coaxial, Optical fibre); Unguided media radiate wireless EM waves through air/space.",
+      "Step 2: Radio Waves are omnidirectional and penetrate walls (Wi-Fi, FM radio); Microwaves are unidirectional line-of-sight waves used for cellular towers and satellites.",
+      "Step 3: Infrared waves work only over very short line-of-sight ranges and cannot pass through solid walls (TV remotes)."
+    ]
+  },
+  {
+    "id": "rep_12cs_037",
+    "chapterName": "Computer Networks",
+    "questionText": "Explain the difference between MAC address and IP address, and state the function of a Firewall and Cookies.",
+    "mathExpression": "MAC = 48-bit permanent hardware address | IP = Logical network address",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "MAC is permanent 48-bit NIC address; IP is changeable logical address; Firewall filters unauthorised traffic; Cookies store small browsing/session text on client device.",
+    "explanationSteps": [
+      "Step 1: MAC Address is a permanent 48-bit (6-byte hex) physical address burned into the Network Interface Card (NIC); IP Address (IPv4 32-bit / IPv6 128-bit) is a logical address that changes with the network.",
+      "Step 2: Firewall is hardware/software security that monitors and blocks unauthorised incoming or outgoing network traffic based on security rules.",
+      "Step 3: Cookies are small text files stored by websites on the user's browser to remember login sessions, preferences, and shopping carts."
+    ]
+  },
+  {
+    "id": "rep_12cs_038",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Define Domain, Tuple, Attribute, Degree, and Cardinality of a Relation in RDBMS. If Table A has 4 columns & 6 rows and Table B has 3 columns & 5 rows, find the Degree and Cardinality of their Cartesian Product (A × B).",
+    "mathExpression": "Degree(A×B) = d₁ + d₂ = 7 | Cardinality(A×B) = c₁ × c₂ = 30",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Degree = no. of columns; Cardinality = no. of rows; For A × B: Degree = 4 + 3 = 7, Cardinality = 6 × 5 = 30.",
+    "explanationSteps": [
+      "Step 1: Attribute = column; Tuple = row; Domain = pool of valid values for an attribute; Degree = total number of attributes (columns); Cardinality = total number of tuples (rows).",
+      "Step 2: In a Cartesian Product (A × B), columns add up: Degree = 4 + 3 = 7.",
+      "Step 3: Rows multiply: Cardinality = 6 × 5 = 30."
+    ]
+  },
+  {
+    "id": "rep_12cs_039",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Differentiate between Primary Key, Candidate Key, Alternate Key, and Foreign Key with a suitable table example.",
+    "mathExpression": "Alternate Keys = Candidate Keys - Primary Key",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Candidate keys can uniquely identify rows (e.g., AdmNo, AadhaarNo); chosen one is Primary Key, remaining are Alternate Keys; Foreign Key references another table's Primary Key.",
+    "explanationSteps": [
+      "Step 1: Candidate Keys: All attributes capable of uniquely identifying every row (e.g., AdmNo and AadhaarNo in STUDENT).",
+      "Step 2: Primary Key: The single candidate key chosen by the designer (Unique + NOT NULL, e.g., AdmNo). Alternate Keys: Remaining unselected candidate keys (AadhaarNo).",
+      "Step 3: Foreign Key: A column in a child table referencing the Primary Key of a parent table to enforce referential integrity."
+    ]
+  },
+  {
+    "id": "rep_12cs_040",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Differentiate between the WHERE clause and the HAVING clause in SQL with one example each.",
+    "mathExpression": "WHERE filters rows (before GROUP BY) | HAVING filters groups (after GROUP BY)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "WHERE filters individual rows before grouping and cannot use aggregate functions; HAVING filters groups after GROUP BY and works with aggregate functions (COUNT, AVG, SUM).",
+    "explanationSteps": [
+      "Step 1: WHERE applies conditions to individual table rows BEFORE GROUP BY and CANNOT use aggregate functions (e.g., SELECT * FROM EMP WHERE Salary > 40000;).",
+      "Step 2: HAVING applies conditions to grouped rows AFTER GROUP BY and CAN use aggregate functions (e.g., SELECT Dept, COUNT(*) FROM EMP GROUP BY Dept HAVING COUNT(*) > 5;).",
+      "Step 3: Both can appear in the same query: WHERE filters raw rows first, then GROUP BY groups them, then HAVING filters the groups."
+    ]
+  },
+  {
+    "id": "rep_12cs_041",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Differentiate between COUNT(*) and COUNT(ColumnName) in SQL. What happens to NULL values in aggregate functions (SUM, AVG, MIN, MAX, COUNT)?",
+    "mathExpression": "COUNT(*) includes NULLs | COUNT(col) ignores NULLs",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "COUNT(*) counts all rows including NULLs; COUNT(col), SUM, AVG, MIN, and MAX all ignore NULL values.",
+    "explanationSteps": [
+      "Step 1: COUNT(*) returns the total number of rows in the table/group, including rows containing NULL values.",
+      "Step 2: COUNT(ColumnName) counts only non-NULL entries in that specific column.",
+      "Step 3: All other aggregate functions (SUM, AVG, MIN, MAX) ignore NULL values during calculation (e.g., AVG divides by the count of non-NULL values only)."
+    ]
+  },
+  {
+    "id": "rep_12cs_042",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Differentiate between Equi-Join and Natural Join in SQL. Write an SQL query to join tables EMP(EID, EName, DeptID) and DEPT(DeptID, DName) using both.",
+    "mathExpression": "Equi-Join keeps duplicate join columns | Natural Join merges common column once",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Equi-Join uses explicit '=' condition and displays the common column twice; Natural Join automatically matches identically named columns and displays the common column only once.",
+    "explanationSteps": [
+      "Step 1: Equi-Join: SELECT * FROM EMP, DEPT WHERE EMP.DeptID = DEPT.DeptID; (keeps both EMP.DeptID and DEPT.DeptID columns).",
+      "Step 2: Natural Join: SELECT * FROM EMP NATURAL JOIN DEPT; (automatically matches common column DeptID and eliminates the duplicate column).",
+      "Step 3: Note: Natural join requires the matching column to have the exact same name in both tables."
+    ]
+  },
+  {
+    "id": "rep_12cs_043",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Given table EMPLOYEE(EmpID, Name, Dept, Salary, DOJ), write SQL queries for: (a) Display Dept and average salary per department where count > 2, (b) Display employees whose Name starts with 'S' and has exactly 5 letters, (c) Increase Salary by 10% for 'IT' dept, (d) Display distinct departments.",
+    "mathExpression": "LIKE 'S____' (% = any chars, _ = exactly 1 char)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(a) GROUP BY Dept HAVING COUNT(*)>2; (b) WHERE Name LIKE 'S____'; (c) UPDATE EMPLOYEE SET Salary=Salary*1.10 WHERE Dept='IT'; (d) SELECT DISTINCT Dept FROM EMPLOYEE;",
+    "explanationSteps": [
+      "Step 1: (a) SELECT Dept, AVG(Salary) FROM EMPLOYEE GROUP BY Dept HAVING COUNT(*) > 2;",
+      "Step 2: (b) SELECT * FROM EMPLOYEE WHERE Name LIKE 'S____'; (four underscores after S = 5 total characters).",
+      "Step 3: (c) UPDATE EMPLOYEE SET Salary = Salary * 1.10 WHERE Dept = 'IT';",
+      "Step 4: (d) SELECT DISTINCT Dept FROM EMPLOYEE;"
+    ]
+  },
+  {
+    "id": "rep_12cs_044",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Differentiate between: (i) DELETE vs DROP command, (ii) ALTER vs UPDATE command, and (iii) CHAR vs VARCHAR in SQL.",
+    "mathExpression": "DDL: ALTER, DROP | DML: UPDATE, DELETE",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "DELETE removes rows (table stays), DROP deletes entire table structure; ALTER modifies table schema, UPDATE modifies row data; CHAR is fixed-length, VARCHAR is variable-length.",
+    "explanationSteps": [
+      "Step 1: DELETE (DML) removes specific or all rows while retaining table structure; DROP (DDL) permanently deletes the table structure and data together.",
+      "Step 2: ALTER (DDL) modifies table structure (ADD/MODIFY/DROP column); UPDATE (DML) modifies existing data values inside rows.",
+      "Step 3: CHAR(n) allocates fixed n bytes (pads spaces); VARCHAR(n) allocates only the actual string length up to n bytes."
+    ]
+  },
+  {
+    "id": "rep_12cs_045",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Explain the use of BETWEEN, IN, and IS NULL operators in SQL with one query example each. Why does 'WHERE Bonus = NULL' not work?",
+    "mathExpression": "BETWEEN 1000 AND 5000 (inclusive) | IS NULL (never = NULL)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "BETWEEN checks inclusive range; IN matches a value list; IS NULL checks missing values because NULL means unknown so '=' always evaluates to unknown/false.",
+    "explanationSteps": [
+      "Step 1: BETWEEN (inclusive of endpoints): SELECT * FROM ITEM WHERE Price BETWEEN 100 AND 500;",
+      "Step 2: IN (matches list of values): SELECT * FROM STUDENT WHERE City IN ('Indore', 'Bhopal', 'Delhi');",
+      "Step 3: IS NULL: SELECT * FROM EMP WHERE Bonus IS NULL; ('= NULL' fails because NULL represents an unknown/missing value, not a comparable number or string)."
+    ]
+  },
+  {
+    "id": "rep_12cs_046",
+    "chapterName": "Database Management and SQL",
+    "questionText": "Write SQL DDL commands to: (a) Create table BOOK(BCode INT PK, Title VARCHAR(40) NOT NULL, Price DECIMAL(6,2) DEFAULT 100), (b) Add column Author VARCHAR(30), (c) Delete column Price, (d) Delete the entire table BOOK.",
+    "mathExpression": "CREATE TABLE | ALTER TABLE ADD/DROP | DROP TABLE",
+    "years": [
+      2020,
+      2022,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "CREATE TABLE BOOK(...); ALTER TABLE BOOK ADD Author VARCHAR(30); ALTER TABLE BOOK DROP Price; DROP TABLE BOOK;",
+    "explanationSteps": [
+      "Step 1: (a) CREATE TABLE BOOK (BCode INT PRIMARY KEY, Title VARCHAR(40) NOT NULL, Price DECIMAL(6,2) DEFAULT 100);",
+      "Step 2: (b) ALTER TABLE BOOK ADD Author VARCHAR(30);",
+      "Step 3: (c) ALTER TABLE BOOK DROP COLUMN Price;",
+      "Step 4: (d) DROP TABLE BOOK;"
+    ]
+  },
+  {
+    "id": "rep_12cs_047",
+    "chapterName": "Database Management and SQL",
+    "questionText": "What are SQL constraints? Explain PRIMARY KEY, UNIQUE, NOT NULL, CHECK, and DEFAULT constraints.",
+    "mathExpression": "UNIQUE allows NULLs; PRIMARY KEY = UNIQUE + NOT NULL",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Rules enforcing data integrity: NOT NULL forbids empty entries, UNIQUE forbids duplicates (allows NULL), PRIMARY KEY enforces both, CHECK validates a condition, DEFAULT assigns fallback value.",
+    "explanationSteps": [
+      "Step 1: NOT NULL ensures a column cannot store NULL values; UNIQUE ensures all values in a column are distinct (though multiple NULLs are allowed in MySQL).",
+      "Step 2: PRIMARY KEY combines UNIQUE + NOT NULL (only one primary key per table).",
+      "Step 3: CHECK enforces a custom domain rule (e.g., CHECK (Marks >= 0 AND Marks <= 100)); DEFAULT inserts a preset value if none is supplied during INSERT."
+    ]
+  },
+  {
+    "id": "rep_12cs_048",
+    "chapterName": "Interface of Python with SQL Database",
+    "questionText": "Write the complete Python-MySQL connectivity steps using mysql.connector to connect to database 'SCHOOL', insert a new student record, and make the change permanent. Why is commit() required?",
+    "mathExpression": "connect() → cursor() → execute() → commit() → close()",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "import mysql.connector → con = connect(...) → cur = con.cursor() → cur.execute(INSERT...) → con.commit() → con.close(); commit() permanently saves DML changes.",
+    "explanationSteps": [
+      "Step 1: Connect: import mysql.connector; con = mysql.connector.connect(host='localhost', user='root', passwd='123', database='SCHOOL').",
+      "Step 2: Create cursor and execute: cur = con.cursor(); cur.execute(\"INSERT INTO STUDENT VALUES (101, 'Aarav', 94)\").",
+      "Step 3: Save permanently: con.commit() — required after INSERT, UPDATE, or DELETE because MySQL Python connector does not auto-commit DML transactions.",
+      "Step 4: Close connection: con.close()."
+    ]
+  },
+  {
+    "id": "rep_12cs_049",
+    "chapterName": "Interface of Python with SQL Database",
+    "questionText": "Differentiate between fetchone(), fetchmany(n), and fetchall() methods, and state the purpose of cursor.rowcount in Python-MySQL connectivity.",
+    "mathExpression": "fetchone() → tuple | fetchmany(n) / fetchall() → list of tuples",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "fetchone() returns next single tuple (or None); fetchmany(n) returns list of next n tuples; fetchall() returns list of all remaining tuples; rowcount gives rows fetched/affected.",
+    "explanationSteps": [
+      "Step 1: cur.fetchone(): Retrieves only the next single row from the result set as a tuple (returns None when no more rows exist).",
+      "Step 2: cur.fetchmany(n): Retrieves the next n rows as a list of tuples.",
+      "Step 3: cur.fetchall(): Retrieves all remaining rows from the result set as a list of tuples.",
+      "Step 4: cur.rowcount: Read-only property returning the number of rows fetched so far (for SELECT) or affected (for INSERT/UPDATE/DELETE)."
+    ]
+  },
+  {
+    "id": "rep_12cs_050",
+    "chapterName": "Interface of Python with SQL Database",
+    "questionText": "Write a Python-MySQL snippet to fetch and display all records from table 'PRODUCT' in database 'STORE' where Price > 1000 using parameterized query (%s) and fetchall().",
+    "mathExpression": "cur.execute('SELECT * FROM PRODUCT WHERE Price > %s', (1000,))",
+    "years": [
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Use cur.execute('SELECT * FROM PRODUCT WHERE Price > %s', (1000,)), fetch rows via cur.fetchall(), loop to print, and close connection.",
+    "explanationSteps": [
+      "Step 1: Connect and get cursor: import mysql.connector; con = mysql.connector.connect(host='localhost', user='root', passwd='pwd', database='STORE'); cur = con.cursor().",
+      "Step 2: Execute parameterized query (prevents SQL injection): cur.execute('SELECT * FROM PRODUCT WHERE Price > %s', (1000,)).",
+      "Step 3: Fetch and print: for row in cur.fetchall(): print(row); con.close()."
+    ]
+  }
+]

@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "rep_12acc_001",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "State the provisions of the Indian Partnership Act, 1932 applicable in the absence of a Partnership Deed regarding: (i) Profit-sharing ratio, (ii) Interest on capital, (iii) Interest on drawings, (iv) Interest on partner's loan, and (v) Remuneration to partners.",
+    "mathExpression": "Profit Sharing = Equal | Interest on Loan = 6% p.a.",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Profits shared equally; NO interest on capital, drawings, or salary; Interest on partner's loan = 6% p.a.",
+    "explanationSteps": [
+      "Step 1: Profit-sharing Ratio: Profits and losses are shared equally among all partners regardless of capital contributed.",
+      "Step 2: Interest on Capital, Drawings & Salary: No interest is allowed on capital, no interest is charged on drawings, and no salary or commission is payable to any partner.",
+      "Step 3: Interest on Partner's Loan: Allowed at 6% per annum (charge against profit, payable even if the firm suffers a loss)."
+    ]
+  },
+  {
+    "id": "rep_12acc_002",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "Differentiate between Fixed Capital Account method and Fluctuating Capital Account method (four points).",
+    "mathExpression": "Fixed: Capital A/c + Current A/c | Fluctuating: Only Capital A/c",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Fixed maintains two accounts (Capital + Current) with always-credit capital balance; Fluctuating maintains one Capital A/c whose balance changes every year and can show a debit balance.",
+    "explanationSteps": [
+      "Step 1: Number of Accounts: Fixed method maintains two accounts per partner (Capital A/c & Current A/c); Fluctuating method maintains only one Capital A/c.",
+      "Step 2: Adjustments: Under Fixed method, interest on capital, salary, drawings, and profit share go to Current A/c; under Fluctuating method, all adjustments go directly into Capital A/c.",
+      "Step 3: Balance: Fixed Capital A/c normally remains unchanged and always shows a credit balance (unless capital is introduced/withdrawn); Fluctuating Capital A/c changes yearly and may show a debit balance."
+    ]
+  },
+  {
+    "id": "rep_12acc_003",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "Differentiate between Charge against Profit and Appropriation of Profit with two examples each.",
+    "mathExpression": "Charge → P&L A/c (mandatory) | Appropriation → P&L Appropriation A/c (out of profits)",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Charge is debited to P&L A/c even in case of loss (Partner's Loan Interest, Rent to Partner); Appropriation is debited to P&L Appropriation A/c only when profit exists (Partner's Salary, IOC).",
+    "explanationSteps": [
+      "Step 1: Nature: Charge against profit is a mandatory expense deducted before arriving at net profit (payable even in loss); Appropriation is distribution of net profit among partners.",
+      "Step 2: Account Debited: Charges are debited to Profit & Loss Account; Appropriations are debited to Profit & Loss Appropriation Account.",
+      "Step 3: Examples: Charges → Rent paid to a partner, Interest on partner's loan, Manager's commission. Appropriations → Interest on capital, Partner's salary/commission, Transfer to General Reserve."
+    ]
+  },
+  {
+    "id": "rep_12acc_004",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "A partner withdraws ₹5,000 regularly (i) at the beginning of each month, (ii) at the end of each month, and (iii) at the beginning of each quarter. Calculate Interest on Drawings @ 10% p.a. for the year.",
+    "mathExpression": "IOD = Total Drawings × (Rate/100) × (Average Period / 12)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) ₹3,250 (Avg 6.5m), (ii) ₹2,750 (Avg 5.5m), (iii) ₹1,250 (Avg 7.5m).",
+    "explanationSteps": [
+      "Step 1: Beginning of each month: Total drawings = 5,000 × 12 = ₹60,000; Avg period = (12 + 1)/2 = 6.5 months ⇒ IOD = 60,000 × 10% × (6.5/12) = ₹3,250.",
+      "Step 2: End of each month: Total drawings = ₹60,000; Avg period = (11 + 0)/2 = 5.5 months ⇒ IOD = 60,000 × 10% × (5.5/12) = ₹2,750.",
+      "Step 3: Beginning of each quarter: Total drawings = 5,000 × 4 = ₹20,000; Avg period = (12 + 3)/2 = 7.5 months ⇒ IOD = 20,000 × 10% × (7.5/12) = ₹1,250."
+    ]
+  },
+  {
+    "id": "rep_12acc_005",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "A, B, and C are partners sharing profits in 3:2:1. C is guaranteed a minimum profit of ₹30,000 p.a. Any deficiency is to be borne by A and B in 2:1. Net profit for the year is ₹1,20,000. Prepare profit distribution and pass the adjustment entry.",
+    "mathExpression": "Deficiency = Guaranteed Share - Actual Share",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Final Shares: A = ₹53,333 (or ₹53,334), B = ₹36,667 (or ₹36,666), C = ₹30,000 (Deficiency ₹10,000 borne 2:1).",
+    "explanationSteps": [
+      "Step 1: Normal distribution of ₹1,20,000 in 3:2:1 → A = ₹60,000, B = ₹40,000, C = ₹20,000.",
+      "Step 2: Deficiency in C's guaranteed profit = ₹30,000 - ₹20,000 = ₹10,000.",
+      "Step 3: Deficiency borne by A and B in 2:1 → A bears ₹6,667 and B bears ₹3,333.",
+      "Step 4: Final profit shares: A = ₹53,333, B = ₹36,667, C = ₹30,000. Entry: A's Capital Dr. 6,667, B's Capital Dr. 3,333 To C's Capital 10,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_006",
+    "chapterName": "Accounting for Partnership: Basic Concepts",
+    "questionText": "Past Adjustments: P and Q share profits in 3:2 with fixed capitals of ₹2,00,000 and ₹1,00,000. After closing accounts, it was noticed that Interest on Capital @ 10% p.a. was omitted. Pass a single adjusting journal entry.",
+    "mathExpression": "Adjustment Table: Rightly Credited vs Wrongly Distributed",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Q's Current A/c Dr. ₹2,000 To P's Current A/c ₹2,000.",
+    "explanationSteps": [
+      "Step 1: Omitted IOC (to be Credited): P = 10% of 2,00,000 = ₹20,000; Q = 10% of 1,00,000 = ₹10,000; Total = ₹30,000.",
+      "Step 2: This ₹30,000 was wrongly distributed as profit in 3:2 (to be Debited): P = ₹18,000; Q = ₹12,000.",
+      "Step 3: Net Effect: P = ₹20,000(Cr) - ₹18,000(Dr) = ₹2,000(Cr); Q = ₹10,000(Cr) - ₹12,000(Dr) = ₹2,000(Dr).",
+      "Step 4: Since capitals are fixed, pass entry through Current A/c: Q's Current A/c Dr. ₹2,000 To P's Current A/c ₹2,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_007",
+    "chapterName": "Admission of a Partner",
+    "questionText": "Explain the Super Profit Method and Capitalisation of Super Profit Method of valuing Goodwill. A firm earns average profit of ₹1,00,000 on capital employed of ₹6,00,000 with NRR 10%. Calculate Goodwill at 3 years' purchase of Super Profit and by Capitalisation of Super Profit.",
+    "mathExpression": "Super Profit = Avg Profit - Normal Profit | Goodwill = SP × Years or SP × (100/NRR)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Normal Profit = ₹60,000; Super Profit = ₹40,000; Goodwill (3 yrs purchase) = ₹1,20,000; Capitalisation of SP = ₹4,00,000.",
+    "explanationSteps": [
+      "Step 1: Normal Profit = Capital Employed × (NRR / 100) = ₹6,00,000 × 10% = ₹60,000.",
+      "Step 2: Super Profit = Average Profit - Normal Profit = ₹1,00,000 - ₹60,000 = ₹40,000.",
+      "Step 3: Super Profit Method (3 years' purchase): Goodwill = ₹40,000 × 3 = ₹1,20,000.",
+      "Step 4: Capitalisation of Super Profit: Goodwill = Super Profit × (100 / NRR) = ₹40,000 × (100 / 10) = ₹4,00,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_008",
+    "chapterName": "Admission of a Partner",
+    "questionText": "A and B are partners sharing profits in 3:2. They admit C for 1/5th share, which he acquires equally from A and B. Calculate the New Profit Sharing Ratio and Sacrificing Ratio.",
+    "mathExpression": "New Share = Old Share - Sacrifice",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Sacrificing Ratio = 1:1; New Profit Sharing Ratio = 5:3:2.",
+    "explanationSteps": [
+      "Step 1: C's share = 1/5, acquired equally from A and B ⇒ A's sacrifice = 1/2 × 1/5 = 1/10; B's sacrifice = 1/2 × 1/5 = 1/10. Sacrificing Ratio = 1:1.",
+      "Step 2: A's New Share = 3/5 - 1/10 = (6 - 1)/10 = 5/10.",
+      "Step 3: B's New Share = 2/5 - 1/10 = (4 - 1)/10 = 3/10; C's Share = 1/5 = 2/10.",
+      "Step 4: New Profit Sharing Ratio (A : B : C) = 5 : 3 : 2."
+    ]
+  },
+  {
+    "id": "rep_12acc_009",
+    "chapterName": "Admission of a Partner",
+    "questionText": "State the accounting treatment (Journal entries) for Goodwill on admission of a new partner when: (i) Existing goodwill appears in books, (ii) New partner brings goodwill in cash, and (iii) New partner is unable to bring goodwill in cash.",
+    "mathExpression": "Sacrificing Partners credited in Sacrificing Ratio",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Write off existing goodwill in Old Ratio; (ii) Credit Sacrificing Partners via Premium for Goodwill A/c; (iii) Debit New Partner's Current A/c.",
+    "explanationSteps": [
+      "Step 1: Existing Goodwill written off (AS-26): Old Partners' Capital A/c Dr. To Goodwill A/c (in Old Ratio).",
+      "Step 2: Brought in Cash: (a) Cash/Bank A/c Dr. To Premium for Goodwill A/c. (b) Premium for Goodwill A/c Dr. To Sacrificing Partners' Capital A/c (in Sacrificing Ratio).",
+      "Step 3: Not brought in Cash: New Partner's Current A/c Dr. To Sacrificing Partners' Capital A/c (in Sacrificing Ratio)."
+    ]
+  },
+  {
+    "id": "rep_12acc_010",
+    "chapterName": "Admission of a Partner",
+    "questionText": "What is Hidden Goodwill? X and Y have capitals of ₹1,60,000 and ₹1,20,000. They admit Z for 1/4th share and Z brings ₹1,20,000 as capital. Calculate Hidden Goodwill and pass the journal entry for Z's share of goodwill.",
+    "mathExpression": "Hidden Goodwill = Implied Total Capital - Actual Combined Capital",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Firm's Hidden Goodwill = ₹80,000; Z's Share = ₹20,000 (Z's Current A/c Dr. 20,000 To X 10,000 To Y 10,000).",
+    "explanationSteps": [
+      "Step 1: Implied Total Capital of new firm based on Z's 1/4th share = ₹1,20,000 × 4 = ₹4,80,000.",
+      "Step 2: Actual Combined Capital of X, Y, and Z = ₹1,60,000 + ₹1,20,000 + ₹1,20,000 = ₹4,00,000.",
+      "Step 3: Hidden Goodwill of firm = ₹4,80,000 - ₹4,00,000 = ₹80,000 ⇒ Z's share = 1/4 × ₹80,000 = ₹20,000.",
+      "Step 4: Entry (assuming equal ratio): Z's Current A/c Dr. ₹20,000 To X's Capital A/c ₹10,000 To Y's Capital A/c ₹10,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_011",
+    "chapterName": "Admission of a Partner",
+    "questionText": "Explain the accounting treatment of Workmen Compensation Reserve (WCR) of ₹60,000 on admission of a partner when: (i) No claim exists, (ii) Claim is ₹24,000, and (iii) Claim is ₹75,000.",
+    "mathExpression": "Excess WCR → Old Partners (Old Ratio) | Deficit → Revaluation A/c Dr.",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Full ₹60,000 to Old Partners; (ii) ₹24,000 to Provision, ₹36,000 to Old Partners; (iii) WCR ₹60,000 Dr. & Revaluation ₹15,000 Dr. To Provision ₹75,000.",
+    "explanationSteps": [
+      "Step 1: Case (i) No claim: WCR A/c Dr. ₹60,000 To Old Partners' Capital A/cs ₹60,000 (in Old Ratio).",
+      "Step 2: Case (ii) Claim ₹24,000 (< WCR): WCR A/c Dr. ₹60,000 To Provision for WC Claim ₹24,000 To Old Partners' Capital A/cs ₹36,000 (in Old Ratio).",
+      "Step 3: Case (iii) Claim ₹75,000 (> WCR): WCR A/c Dr. ₹60,000, Revaluation A/c Dr. ₹15,000 To Provision for WC Claim ₹75,000 (then Revaluation loss ₹15,000 debited to Old Partners)."
+    ]
+  },
+  {
+    "id": "rep_12acc_012",
+    "chapterName": "Admission of a Partner",
+    "questionText": "Why is a Revaluation Account prepared at the time of admission or retirement of a partner? Differentiate between Sacrificing Ratio and Gaining Ratio.",
+    "mathExpression": "Sacrificing = Old - New | Gaining = New - Old",
+    "years": [
+      2018,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Revaluation A/c (Nominal A/c) records gains/losses from revaluing assets & liabilities so new/outgoing partner neither unfairly gains nor loses; Sacrificing = Old - New, Gaining = New - Old.",
+    "explanationSteps": [
+      "Step 1: Purpose of Revaluation A/c: To bring assets and liabilities to their current fair values and distribute resulting pre-reconstitution gain or loss strictly among old partners in their old ratio.",
+      "Step 2: Sacrificing Ratio = Old Share - New Share; calculated at admission to distribute incoming partner's goodwill premium.",
+      "Step 3: Gaining Ratio = New Share - Old Share; calculated at retirement/death so continuing partners compensate the outgoing partner's goodwill share."
+    ]
+  },
+  {
+    "id": "rep_12acc_013",
+    "chapterName": "Retirement and Death of a Partner",
+    "questionText": "P, Q, and R are partners sharing profits in 5:3:2. Q retires and his share is taken over by P and R in the ratio 2:1. Calculate the New Profit Sharing Ratio and Gaining Ratio. Pass the goodwill entry if firm's goodwill is valued at ₹90,000.",
+    "mathExpression": "Gaining Partners Dr. To Retiring Partner (in Gaining Ratio)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Gaining Ratio = 2:1; New Ratio (P:R) = 7:3; Entry: P Dr. ₹18,000, R Dr. ₹9,000 To Q ₹27,000.",
+    "explanationSteps": [
+      "Step 1: Q's share = 3/10. P gains = 2/3 × 3/10 = 2/10; R gains = 1/3 × 3/10 = 1/10 ⇒ Gaining Ratio = 2:1.",
+      "Step 2: New Shares: P = 5/10 + 2/10 = 7/10; R = 2/10 + 1/10 = 3/10 ⇒ New Ratio = 7:3.",
+      "Step 3: Q's share of goodwill = 3/10 × ₹90,000 = ₹27,000.",
+      "Step 4: Entry: P's Capital A/c Dr. ₹18,000, R's Capital A/c Dr. ₹9,000 To Q's Capital A/c ₹27,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_014",
+    "chapterName": "Retirement and Death of a Partner",
+    "questionText": "Explain the two methods of calculating a deceased partner's share of profit up to the date of death (Time Basis and Sales/Turnover Basis). Which account is debited when remaining partners do NOT change their profit-sharing ratio?",
+    "mathExpression": "P&L Suspense A/c Dr. To Deceased Partner's Capital A/c",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Time Basis uses last year's/average profit × (months/12) × share; Sales Basis uses Profit% × Sales till death × share; Debit P&L Suspense A/c if PSR unchanged (else Gaining Partners' Capital A/cs).",
+    "explanationSteps": [
+      "Step 1: Time Basis: Deceased's Profit = Previous/Avg Profit × (Period up to death / 12) × Deceased's Share.",
+      "Step 2: Sales/Turnover Basis: Deceased's Profit = (Last Year Profit / Last Year Sales) × Sales up to date of death × Deceased's Share.",
+      "Step 3: Accounting Entry: If continuing partners keep their old PSR unchanged → P&L Suspense A/c Dr. To Deceased Partner's Capital A/c (shown on Assets side of Balance Sheet). If PSR changes → Gaining Partners' Capital A/c Dr. To Deceased Partner's Capital A/c."
+    ]
+  },
+  {
+    "id": "rep_12acc_015",
+    "chapterName": "Retirement and Death of a Partner",
+    "questionText": "A, B, and C share profits in 2:2:1. Books close on 31 March. B dies on 30 June 2025. Sales for 2024–25 were ₹4,00,000 with profit ₹80,000. Sales from 1 April to 30 June 2025 were ₹1,50,000. Calculate B's share of profit and pass the journal entry.",
+    "mathExpression": "Profit % = (80,000 / 4,00,000) × 100 = 20%",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "B's Profit Share = ₹12,000 (P&L Suspense A/c Dr. ₹12,000 To B's Capital A/c ₹12,000).",
+    "explanationSteps": [
+      "Step 1: Rate of Profit on Sales = (₹80,000 / ₹4,00,000) × 100 = 20%.",
+      "Step 2: Firm's estimated profit up to 30 June 2025 = 20% of ₹1,50,000 = ₹30,000.",
+      "Step 3: B's share (2/5) = 2/5 × ₹30,000 = ₹12,000.",
+      "Step 4: Journal Entry: Profit & Loss Suspense A/c Dr. ₹12,000 To B's Capital A/c ₹12,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_016",
+    "chapterName": "Retirement and Death of a Partner",
+    "questionText": "State Section 37 of the Indian Partnership Act, 1932 regarding settlement of an outgoing (retiring/deceased) partner's unpaid dues.",
+    "mathExpression": "Choice: 6% p.a. interest OR proportionate share of subsequent profits",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Outgoing partner/executor can choose either 6% p.a. interest on unpaid balance OR proportionate share of profits earned using their unpaid amount.",
+    "explanationSteps": [
+      "Step 1: Under Section 37 of the Indian Partnership Act, 1932, if the firm continues business without settling the retiring/deceased partner's balance, the outgoing partner (or legal representative) gets an option.",
+      "Step 2: Option 1: Interest @ 6% per annum on the unpaid amount from retirement/death till settlement.",
+      "Step 3: Option 2: Share of profit earned since retirement/death proportional to their unpaid capital balance."
+    ]
+  },
+  {
+    "id": "rep_12acc_017",
+    "chapterName": "Retirement and Death of a Partner",
+    "questionText": "X, Y, and Z share profits in 3:2:1. Y retires and after all adjustments his capital balance is ₹1,80,000. X and Z agree to pay ₹2,10,000 in full settlement. Pass the journal entry for hidden goodwill on retirement.",
+    "mathExpression": "Hidden Goodwill = Amount Agreed - Adjusted Capital Balance",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Y's Hidden Goodwill = ₹30,000; X Dr. ₹22,500, Z Dr. ₹7,500 To Y ₹30,000 (in Gaining Ratio 3:1).",
+    "explanationSteps": [
+      "Step 1: Y's share of hidden goodwill = Agreed settlement (₹2,10,000) - Adjusted Capital (₹1,80,000) = ₹30,000.",
+      "Step 2: Since no new ratio is mentioned, X and Z gain in their old ratio = 3:1.",
+      "Step 3: X's debit = 3/4 × 30,000 = ₹22,500; Z's debit = 1/4 × 30,000 = ₹7,500.",
+      "Step 4: Entry: X's Capital A/c Dr. ₹22,500, Z's Capital A/c Dr. ₹7,500 To Y's Capital A/c ₹30,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_018",
+    "chapterName": "Dissolution of Partnership Firm",
+    "questionText": "Differentiate between Dissolution of Partnership and Dissolution of Partnership Firm (four points).",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Dissolution of Partnership continues business with changed agreement (Revaluation A/c); Dissolution of Firm closes business permanently (Realisation A/c).",
+    "explanationSteps": [
+      "Step 1: Business Continuity: In dissolution of partnership, business continues with reconstituted firm; in dissolution of firm, business is permanently closed.",
+      "Step 2: Books of Accounts: Books are NOT closed in dissolution of partnership; books of accounts are closed completely in dissolution of firm.",
+      "Step 3: Account Prepared: Revaluation A/c is prepared on dissolution of partnership; Realisation A/c is prepared on dissolution of firm.",
+      "Step 4: Court Intervention: Dissolution of partnership is always voluntary; dissolution of firm may be voluntary or by court order."
+    ]
+  },
+  {
+    "id": "rep_12acc_019",
+    "chapterName": "Dissolution of Partnership Firm",
+    "questionText": "Pass journal entries on dissolution of a firm for: (i) Realisation expenses of ₹5,000 paid by firm, (ii) Realisation expenses of ₹4,000 paid by partner A on behalf of firm, (iii) Partner B agreed to handle dissolution for ₹6,000 remuneration and bear all expenses (actual ₹4,500 paid by firm), (iv) Unrecorded computer worth ₹12,000 taken over by partner C for ₹9,000.",
+    "mathExpression": "Realisation A/c (Nominal A/c)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Realisation Dr. To Bank 5,000; (ii) Realisation Dr. To A's Cap 4,000; (iii) Realisation Dr. To B 6,000 & B Dr. To Bank 4,500; (iv) C's Cap Dr. To Realisation 9,000.",
+    "explanationSteps": [
+      "Step 1: (i) Realisation A/c Dr. ₹5,000 To Bank A/c ₹5,000.",
+      "Step 2: (ii) Realisation A/c Dr. ₹4,000 To A's Capital A/c ₹4,000.",
+      "Step 3: (iii) For remuneration: Realisation A/c Dr. ₹6,000 To B's Capital A/c ₹6,000. For expenses paid by firm on B's behalf: B's Capital A/c Dr. ₹4,500 To Bank A/c ₹4,500.",
+      "Step 4: (iv) Unrecorded asset taken by partner: C's Capital A/c Dr. ₹9,000 To Realisation A/c ₹9,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_020",
+    "chapterName": "Dissolution of Partnership Firm",
+    "questionText": "State the treatment on dissolution when a Creditor of ₹50,000 accepts: (i) Machinery of book value ₹60,000 in full settlement, and (ii) Stock of ₹30,000 and balance in cash. Also state the treatment of a Partner's Loan vs Partner's Wife's Loan.",
+    "mathExpression": "Asset given to Creditor in full settlement = NO ENTRY",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) No entry; (ii) Realisation Dr. ₹20,000 To Bank ₹20,000; Partner's Loan is paid directly (not transferred to Realisation), while Wife's Loan is an outside liability transferred to Realisation A/c.",
+    "explanationSteps": [
+      "Step 1: Case (i): Since both Creditor and Machinery are already transferred to Realisation A/c, settling a liability via an asset requires NO journal entry.",
+      "Step 2: Case (ii): Only the cash portion paid is recorded → Realisation A/c Dr. ₹20,000 To Bank A/c ₹20,000.",
+      "Step 3: Partner's Loan is NOT transferred to Realisation A/c; paid directly: Partner's Loan A/c Dr. To Bank A/c. Partner's Wife's Loan is treated as a third-party external liability and transferred to Realisation A/c Cr."
+    ]
+  },
+  {
+    "id": "rep_12acc_021",
+    "chapterName": "Dissolution of Partnership Firm",
+    "questionText": "Explain the order of application of assets (Section 48) on dissolution of a partnership firm. Distinguish between Revaluation Account and Realisation Account.",
+    "mathExpression": "Order: Outside Debts → Partner's Loan → Partners' Capital → Residue (PSR)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Sec 48 order: (1) Third-party debts, (2) Partner's loans, (3) Partners' capitals, (4) Residue in PSR; Revaluation is prepared at reconstitution, Realisation only once at firm closure.",
+    "explanationSteps": [
+      "Step 1: Section 48 Payment Order: First pay outside/third-party debts; second pay partner's loans proportionately; third repay partners' capital balances; fourth distribute any surplus in profit-sharing ratio.",
+      "Step 2: Revaluation A/c vs Realisation A/c: Revaluation records only net increase/decrease in values during reconstitution; Realisation records book values of all realizable assets & external liabilities sold/settled on firm dissolution.",
+      "Step 3: Revaluation may be prepared multiple times during the firm's life; Realisation is prepared only once when the firm shuts down."
+    ]
+  },
+  {
+    "id": "rep_12acc_022",
+    "chapterName": "Dissolution of Partnership Firm",
+    "questionText": "Pass journal entries on dissolution for: (i) Investment Fluctuation Reserve ₹20,000 when Investments ₹1,00,000 appear in Balance Sheet, (ii) Provision for Doubtful Debts ₹8,000 against Debtors ₹80,000, and (iii) Creditors of ₹40,000 were paid at a discount of 5%.",
+    "mathExpression": "IFR & Provision for DD → Credit side of Realisation A/c",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) IFR Dr. 20,000 To Realisation 20,000; (ii) Realisation Dr. 80,000 To Debtors 80,000 & PDD Dr. 8,000 To Realisation 8,000; (iii) Realisation Dr. 38,000 To Bank 38,000.",
+    "explanationSteps": [
+      "Step 1: Since Investments exist in Balance Sheet, IFR is transferred to Realisation A/c (not distributed to partners): IFR A/c Dr. ₹20,000 To Realisation A/c ₹20,000.",
+      "Step 2: Debtors transferred at gross value (₹80,000) to Realisation Dr., and Provision for Doubtful Debts (₹8,000) transferred to Realisation Cr.",
+      "Step 3: Payment to creditors after 5% discount (₹40,000 - ₹2,000 = ₹38,000): Realisation A/c Dr. ₹38,000 To Bank A/c ₹38,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_023",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "X Ltd. forfeited 500 shares of ₹10 each (issued at ₹2 premium) held by Mohan for non-payment of allotment ₹5 (including premium) and first & final call ₹3. Out of these, 300 shares were reissued at ₹8 per share fully paid-up. Pass journal entries for forfeiture, reissue, and transfer to Capital Reserve.",
+    "mathExpression": "Capital Reserve = [(Forfeited Amt / Forfeited Shares) × Reissued Shares] - Reissue Discount",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Forfeited credit = ₹2,000 (₹4/share); Reissue discount = ₹600; Transfer to Capital Reserve = ₹600.",
+    "explanationSteps": [
+      "Step 1: Application money paid per share = ₹12 - ₹5 - ₹3 = ₹4. Since premium (₹2) on allotment is unpaid, Securities Premium A/c IS debited.",
+      "Step 2: Forfeiture Entry: Share Capital A/c Dr. ₹5,000 (500×10), Securities Premium A/c Dr. ₹1,000 (500×2) To Share Forfeiture A/c ₹2,000 (500×4), To Share Allotment A/c ₹2,500, To Share First & Final Call A/c ₹1,500.",
+      "Step 3: Reissue Entry (300 shares @ ₹8): Bank A/c Dr. ₹2,400, Share Forfeiture A/c Dr. ₹600 To Share Capital A/c ₹3,000.",
+      "Step 4: Capital Reserve = (₹2,000 / 500) × 300 - ₹600 = ₹1,200 - ₹600 = ₹600. Entry: Share Forfeiture A/c Dr. ₹600 To Capital Reserve A/c ₹600."
+    ]
+  },
+  {
+    "id": "rep_12acc_024",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "Pro-rata Allotment & Forfeiture: A Ltd. invited applications for 50,000 shares of ₹10 each (App ₹3, Allot ₹4, Call ₹3). Applications came for 75,000 shares and pro-rata allotment was made. Ram, who applied for 1,500 shares, failed to pay allotment and call money; his shares were forfeited. Calculate Ram's unpaid allotment money and pass forfeiture entry.",
+    "mathExpression": "Allotted Shares = 1,500 × (50,000 / 75,000) = 1,000 shares",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Allotted = 1,000 shares; Excess App = ₹1,500; Unpaid Allotment = ₹2,500; Share Forfeiture Cr. = ₹4,500.",
+    "explanationSteps": [
+      "Step 1: Shares allotted to Ram = 1,500 × (50,000 / 75,000) = 1,000 shares.",
+      "Step 2: Application money paid by Ram = 1,500 × ₹3 = ₹4,500. Needed on application = 1,000 × ₹3 = ₹3,000 ⇒ Excess adjusted on allotment = ₹1,500.",
+      "Step 3: Allotment due from Ram = 1,000 × ₹4 = ₹4,000. Net unpaid allotment (Calls-in-Arrears) = ₹4,000 - ₹1,500 = ₹2,500; Unpaid Call = 1,000 × ₹3 = ₹3,000.",
+      "Step 4: Forfeiture Entry: Share Capital A/c Dr. ₹10,000 To Share Forfeiture A/c ₹4,500 To Share Allotment A/c ₹2,500 To Share Call A/c ₹3,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_025",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "State the five purposes for which Securities Premium Reserve can be utilized under Section 52(2) of the Companies Act, 2013.",
+    "mathExpression": "Section 52(2) of Companies Act, 2013",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(1) Fully paid bonus shares, (2) Writing off preliminary expenses, (3) Writing off issue expenses/discount on shares/debentures, (4) Premium on redemption of pref shares/debentures, (5) Buy-back of own shares.",
+    "explanationSteps": [
+      "Step 1: Issuing fully paid-up bonus shares to existing shareholders.",
+      "Step 2: Writing off preliminary expenses of the company.",
+      "Step 3: Writing off expenses, commission paid, or discount allowed on issue of shares or debentures.",
+      "Step 4: Providing for premium payable on redemption of redeemable preference shares or debentures, and purchasing (buy-back) of company's own shares under Sec 68."
+    ]
+  },
+  {
+    "id": "rep_12acc_026",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "Differentiate between Capital Reserve and Reserve Capital (three points). Also distinguish between Equity Shares and Preference Shares.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Capital Reserve is created out of capital profits (shown in Balance Sheet); Reserve Capital is uncalled share capital reserved only for winding up (not shown in Balance Sheet).",
+    "explanationSteps": [
+      "Step 1: Capital Reserve: Created out of capital profits (e.g., share forfeiture gain), mandatory when capital profit arises, disclosed under Reserves & Surplus in Balance Sheet.",
+      "Step 2: Reserve Capital: Part of uncalled subscribed capital called ONLY at winding up via special resolution, optional, not shown in Balance Sheet.",
+      "Step 3: Equity vs Preference Shares: Preference shareholders enjoy preferential fixed dividend and priority capital repayment on winding up (no general voting rights), whereas Equity shareholders hold voting rights and variable dividends."
+    ]
+  },
+  {
+    "id": "rep_12acc_027",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "Issue of Shares for Consideration Other Than Cash: Y Ltd. purchased running business of Z Bros. taking over Assets of ₹10,00,000 and Liabilities of ₹2,00,000 for purchase consideration of ₹9,00,000, paid by issuing equity shares of ₹100 each at 25% premium. Pass journal entries.",
+    "mathExpression": "No. of Shares = Purchase Consideration / Issue Price = 9,00,000 / 125 = 7,200",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Goodwill = ₹1,00,000 (PC > Net Assets); 7,200 shares issued (Share Capital ₹7,20,000 + Securities Premium ₹1,80,000).",
+    "explanationSteps": [
+      "Step 1: Net Assets = ₹10,00,000 - ₹2,00,000 = ₹8,00,000. Since Purchase Consideration (₹9,00,000) > Net Assets (₹8,00,000), difference = Goodwill ₹1,00,000.",
+      "Step 2: Entry 1: Sundry Assets A/c Dr. ₹10,00,000, Goodwill A/c Dr. ₹1,00,000 To Sundry Liabilities A/c ₹2,00,000 To Z Bros. ₹9,00,000.",
+      "Step 3: Number of shares = ₹9,00,000 / ₹125 = 7,200 shares.",
+      "Step 4: Entry 2: Z Bros. Dr. ₹9,00,000 To Equity Share Capital A/c ₹7,20,000 (7,200×100) To Securities Premium A/c ₹1,80,000 (7,200×25)."
+    ]
+  },
+  {
+    "id": "rep_12acc_028",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "What is Minimum Subscription as per SEBI guidelines? State the maximum permissible discount on reissue of forfeited shares.",
+    "mathExpression": "Minimum Subscription = 90% of Issued Capital | Max Reissue Discount = Amount Forfeited",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Minimum subscription is 90% of issued shares (else refund within 15 days); maximum discount on reissue cannot exceed the amount originally forfeited on those shares.",
+    "explanationSteps": [
+      "Step 1: Minimum Subscription (SEBI): A company must receive applications for at least 90% of the issued shares before proceeding with allotment; otherwise entire application money must be refunded.",
+      "Step 2: Maximum Discount on Reissue: Forfeited shares can be reissued at a discount, provided the discount does not exceed the amount already received and credited to Share Forfeiture A/c on those shares.",
+      "Step 3: Note: Fresh shares cannot be issued at a discount under Section 53 (except Sweat Equity shares under Section 54)."
+    ]
+  },
+  {
+    "id": "rep_12acc_029",
+    "chapterName": "Accounting for Share Capital",
+    "questionText": "Explain how Subscribed Capital is presented in Notes to Accounts of a Company's Balance Sheet (Subscribed and Fully Paid-up vs Subscribed but not Fully Paid-up) with treatment of Calls-in-Arrears and Share Forfeiture balance.",
+    "mathExpression": "Subscribed Capital = Fully Paid + (Not Fully Paid - Calls-in-Arrears) + Share Forfeiture A/c",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Calls-in-Arrears is deducted from 'Subscribed but not fully paid-up'; credit balance of Share Forfeiture A/c (of un-reissued shares) is added to Subscribed Capital.",
+    "explanationSteps": [
+      "Step 1: Under Note 1 (Share Capital), list Authorised Capital and Issued Capital (double-underlined, not added to total).",
+      "Step 2: Under Subscribed Capital, show (a) Subscribed and Fully Paid-up (full face value called AND received).",
+      "Step 3: Show (b) Subscribed but not Fully Paid-up (less than face value called, OR full called with Calls-in-Arrears), and deduct Calls-in-Arrears.",
+      "Step 4: Add the credit balance of Share Forfeiture A/c (relating to forfeited shares NOT yet reissued) to arrive at final Share Capital carried to Balance Sheet."
+    ]
+  },
+  {
+    "id": "rep_12acc_030",
+    "chapterName": "Issue of Debentures",
+    "questionText": "Pass journal entries for issue of 1,000, 9% Debentures of ₹100 each under each of the following 3 redemption conditions: (i) Issued at par, redeemable at 10% premium, (ii) Issued at 5% discount, redeemable at 10% premium, (iii) Issued at 5% premium, redeemable at 10% premium.",
+    "mathExpression": "Loss on Issue of Debentures Dr. = Issue Discount + Redemption Premium",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 6,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Loss Dr. ₹10,000; (ii) Loss Dr. ₹15,000; (iii) Loss Dr. ₹10,000 & SPR Cr. ₹5,000 (all credit Premium on Redemption ₹10,000).",
+    "explanationSteps": [
+      "Step 1: Case (i) Par → 10% Premium: Bank Dr. 1,00,000 To Deb App & Allot 1,00,000; then Deb App & Allot Dr. 1,00,000, Loss on Issue Dr. 10,000 To 9% Debentures 1,00,000 To Premium on Redemption 10,000.",
+      "Step 2: Case (ii) 5% Discount → 10% Premium: Bank Dr. 95,000; then Deb App & Allot Dr. 95,000, Loss on Issue Dr. 15,000 (5,000 disc + 10,000 prem) To 9% Debentures 1,00,000 To Premium on Redemption 10,000.",
+      "Step 3: Case (iii) 5% Premium → 10% Premium: Bank Dr. 1,05,000; then Deb App & Allot Dr. 1,05,000, Loss on Issue Dr. 10,000 To 9% Debentures 1,00,000 To Securities Premium 5,000 To Premium on Redemption 10,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_031",
+    "chapterName": "Issue of Debentures",
+    "questionText": "What is meant by 'Issue of Debentures as Collateral Security'? Explain both accounting methods (Without Entry and With Debentures Suspense A/c) with Balance Sheet disclosure.",
+    "mathExpression": "Debentures Suspense A/c Dr. To % Debentures A/c",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Debentures pledged as secondary security for a bank loan (no interest paid on them); Method 1 shows only a note under Long-Term Borrowings, Method 2 passes Debentures Suspense Dr. To Debentures and deducts Suspense in Notes.",
+    "explanationSteps": [
+      "Step 1: Collateral security means subsidiary/secondary security given to a lender in addition to principal security; lender can claim debentures only if the company defaults on the loan.",
+      "Step 2: Method 1 (No entry): Only bank loan entry is passed; issue of collateral debentures is disclosed as a footnote under Long-Term Borrowings.",
+      "Step 3: Method 2 (Journal Entry): Debentures Suspense A/c Dr. To % Debentures A/c. In Notes to Accounts under Long-Term Borrowings, Debentures Suspense is deducted from % Debentures showing Net ₹Nil."
+    ]
+  },
+  {
+    "id": "rep_12acc_032",
+    "chapterName": "Issue of Debentures",
+    "questionText": "How is 'Discount / Loss on Issue of Debentures' written off as per Accounting Standards? Pass the journal entry to write off ₹50,000 Loss on Issue when Securities Premium has a balance of ₹30,000.",
+    "mathExpression": "Order: (1) Securities Premium A/c → (2) Statement of P&L (Finance Cost)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Written off in the very first year of issue: Securities Premium Dr. ₹30,000, Statement of P&L Dr. ₹20,000 To Loss on Issue of Debentures ₹50,000.",
+    "explanationSteps": [
+      "Step 1: Rule (AS-16 / Revised CBSE): Discount or Loss on issue of debentures must be written off completely in the SAME year in which debentures are allotted.",
+      "Step 2: Priority Order: First utilize available Securities Premium A/c (₹30,000), then charge the remaining balance (₹20,000) to Statement of Profit & Loss.",
+      "Step 3: Entry: Securities Premium A/c Dr. ₹30,000, Statement of P&L Dr. ₹20,000 To Loss on Issue of Debentures A/c ₹50,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_033",
+    "chapterName": "Issue of Debentures",
+    "questionText": "Differentiate between Shares and Debentures (four points).",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Shares = ownership capital (dividend appropriation, voting rights, unsecured); Debentures = borrowed debt (fixed interest charge, no voting rights, usually secured).",
+    "explanationSteps": [
+      "Step 1: Status & Capital: Shareholders are owners (Owned Capital); Debentureholders are creditors (Borrowed Capital).",
+      "Step 2: Return: Dividend on shares is an appropriation of profit (variable); Interest on debentures is a mandatory charge against profit at a fixed rate.",
+      "Step 3: Voting Rights & Security: Equity shareholders have voting rights and shares are unsecured; Debentureholders lack voting rights and debentures are generally secured by charge on assets."
+    ]
+  },
+  {
+    "id": "rep_12acc_034",
+    "chapterName": "Issue of Debentures",
+    "questionText": "Pass journal entries for Interest on 2,000, 10% Debentures of ₹100 each paid annually on 31 March, and its closure to Statement of Profit & Loss.",
+    "mathExpression": "Annual Interest = 2,00,000 × 10% = ₹20,000",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Interest Due (₹20,000) → Paid to Debentureholders → Closed to Statement of P&L.",
+    "explanationSteps": [
+      "Step 1: Interest calculated always on Face Value: 2,000 × ₹100 × 10% = ₹20,000.",
+      "Step 2: On Interest Due: Debenture Interest A/c Dr. ₹20,000 To Debentureholders' A/c ₹20,000.",
+      "Step 3: On Payment: Debentureholders' A/c Dr. ₹20,000 To Bank A/c ₹20,000.",
+      "Step 4: Closing Entry (31 March): Statement of Profit & Loss Dr. ₹20,000 To Debenture Interest A/c ₹20,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_035",
+    "chapterName": "Issue of Debentures",
+    "questionText": "A Ltd. purchased machinery worth ₹4,50,000 from B Ltd. and issued 10% Debentures of ₹100 each at a discount of 10% in full settlement. Calculate the number of debentures issued and pass journal entries.",
+    "mathExpression": "No. of Debentures = 4,50,000 / 90 = 5,000",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5,000 Debentures issued (Discount on Issue Dr. ₹50,000; 10% Debentures Cr. ₹5,00,000).",
+    "explanationSteps": [
+      "Step 1: Entry 1 (Purchase): Machinery A/c Dr. ₹4,50,000 To B Ltd. ₹4,50,000.",
+      "Step 2: Issue price per debenture = ₹100 - 10% = ₹90 ⇒ Number of debentures = ₹4,50,000 / ₹90 = 5,000 debentures.",
+      "Step 3: Entry 2 (Issue): B Ltd. Dr. ₹4,50,000, Discount on Issue of Debentures A/c Dr. ₹50,000 To 10% Debentures A/c ₹5,00,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_036",
+    "chapterName": "Financial Statements of a Company",
+    "questionText": "Under which Major Heads and Sub-Heads (Schedule III, Part I of Companies Act, 2013) are the following items shown in a Company's Balance Sheet: (i) Calls-in-Advance, (ii) Loose Tools, (iii) Patents/Computer Software, (iv) Premium on Redemption of Debentures, (v) Proposed Dividend, (vi) Unclaimed Dividend?",
+    "mathExpression": "Schedule III, Part I — Companies Act, 2013",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) CL → Other CL; (ii) CA → Inventories; (iii) NCA → PPE & Intangible Assets (Intangible); (iv) NCL → Other Long-term Liabilities; (v) Contingent Liability (Notes); (vi) CL → Other CL.",
+    "explanationSteps": [
+      "Step 1: Calls-in-Advance & Unclaimed Dividend → Major Head: Current Liabilities | Sub-head: Other Current Liabilities.",
+      "Step 2: Loose Tools → Major Head: Current Assets | Sub-head: Inventories. Patents / Computer Software → Non-Current Assets | Property, Plant & Equipment and Intangible Assets (Intangible Assets).",
+      "Step 3: Premium on Redemption of Debentures → Non-Current Liabilities | Other Long-Term Liabilities. Proposed Dividend (Current Year) → Shown ONLY in Notes to Accounts as Contingent Liability (AS-4)."
+    ]
+  },
+  {
+    "id": "rep_12acc_037",
+    "chapterName": "Financial Statements of a Company",
+    "questionText": "State the Major Heads and Sub-Heads for: (i) Mining Rights, (ii) Debentures maturing within 12 months, (iii) Cheques/Drafts on hand, (iv) Provision for Tax, (v) Capital Work-in-Progress, (vi) Public Deposits.",
+    "mathExpression": "Debentures maturing in ≤12 months → Short-Term Borrowings",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) NCA/Intangible; (ii) CL/Short-term Borrowings; (iii) CA/Cash & Cash Equivalents; (iv) CL/Short-term Provisions; (v) NCA/PPE (CWIP); (vi) NCL/Long-term Borrowings.",
+    "explanationSteps": [
+      "Step 1: Mining Rights → Non-Current Assets (Intangible Assets); Capital Work-in-Progress → Non-Current Assets (PPE & Intangible Assets – CWIP).",
+      "Step 2: Debentures maturing within 12 months (Current Maturities of Long-Term Debt) → Current Liabilities (Short-Term Borrowings); Public Deposits → Non-Current Liabilities (Long-Term Borrowings).",
+      "Step 3: Cheques/Drafts on hand → Current Assets (Cash & Cash Equivalents); Provision for Tax → Current Liabilities (Short-Term Provisions)."
+    ]
+  },
+  {
+    "id": "rep_12acc_038",
+    "chapterName": "Financial Statements of a Company",
+    "questionText": "Differentiate between Comparative Statements (Horizontal Analysis) and Common-Size Statements (Vertical Analysis). Write the base used in a Common-Size Statement of Profit & Loss and Balance Sheet.",
+    "mathExpression": "Common-Size P&L Base = Revenue from Operations (100%) | BS Base = Balance Sheet Total (100%)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Comparative compares 2+ years horizontally (absolute & % change); Common-Size expresses each item vertically as % of a common base (Revenue from Operations for P&L; Total Equity & Liabilities/Assets for BS).",
+    "explanationSteps": [
+      "Step 1: Comparative Statements (Horizontal/Dynamic Analysis) show financial data of two or more years side-by-side with Absolute Change and Percentage Change.",
+      "Step 2: Common-Size Statements (Vertical/Static Analysis) convert each figure into a percentage of a common base within the same year.",
+      "Step 3: Bases: Common-Size Statement of P&L uses Revenue from Operations = 100%; Common-Size Balance Sheet uses Total Assets (or Total Equity & Liabilities) = 100%."
+    ]
+  },
+  {
+    "id": "rep_12acc_039",
+    "chapterName": "Financial Statements of a Company",
+    "questionText": "State any four limitations of Financial Statement Analysis.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Historical cost basis (ignores inflation), ignores qualitative factors, affected by window dressing, and lacks comparability under differing accounting policies.",
+    "explanationSteps": [
+      "Step 1: Historical Analysis: Based on past historical costs, ignoring current market values and price-level changes (inflation).",
+      "Step 2: Ignores Qualitative Aspects: Cannot measure vital non-monetary strengths like management quality, brand loyalty, or employee morale.",
+      "Step 3: Window Dressing & Bias: Figures may be manipulated to look better than reality, and different depreciation/inventory policies hamper inter-firm comparison."
+    ]
+  },
+  {
+    "id": "rep_12acc_040",
+    "chapterName": "Accounting Ratios",
+    "questionText": "Current Ratio of a company is 2.5:1 and Quick Ratio is 1.5:1. If Inventory is ₹60,000, calculate Current Assets, Current Liabilities, and Quick Assets. Note the treatment of Loose Tools and Stores & Spares while computing Current Ratio.",
+    "mathExpression": "Current Ratio = CA / CL | Quick Ratio = (CA - Inventory - Prepaid) / CL",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "CL = ₹60,000; CA = ₹1,50,000; Quick Assets = ₹90,000 (Loose Tools & Stores are EXCLUDED from Current Assets for Current Ratio).",
+    "explanationSteps": [
+      "Step 1: Let CL = x. Then CA = 2.5x and Quick Assets (QA) = 1.5x.",
+      "Step 2: Inventory = CA - QA = 2.5x - 1.5x = 1.0x ⇒ x = ₹60,000 (Current Liabilities).",
+      "Step 3: Current Assets = 2.5 × ₹60,000 = ₹1,50,000; Quick Assets = 1.5 × ₹60,000 = ₹90,000.",
+      "Step 4: Key CBSE Rule: Loose Tools and Stores & Spares are excluded from Current Assets when calculating Current Ratio."
+    ]
+  },
+  {
+    "id": "rep_12acc_041",
+    "chapterName": "Accounting Ratios",
+    "questionText": "From the following data, calculate Inventory Turnover Ratio (ITR): Revenue from Operations = ₹4,00,000; Gross Profit = 25% on Cost; Opening Inventory = ₹40,000; Closing Inventory = 1.5 times Opening Inventory.",
+    "mathExpression": "ITR = Cost of Revenue from Operations / Average Inventory",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Cost of RFO = ₹3,20,000; Avg Inventory = ₹50,000; ITR = 6.4 Times.",
+    "explanationSteps": [
+      "Step 1: Let Cost of RFO = 100 ⇒ GP = 25 ⇒ Revenue = 125. Therefore Cost of RFO = ₹4,00,000 × (100/125) = ₹3,20,000.",
+      "Step 2: Closing Inventory = 1.5 × ₹40,000 = ₹60,000.",
+      "Step 3: Average Inventory = (₹40,000 + ₹60,000) / 2 = ₹50,000.",
+      "Step 4: Inventory Turnover Ratio = ₹3,20,000 / ₹50,000 = 6.4 Times."
+    ]
+  },
+  {
+    "id": "rep_12acc_042",
+    "chapterName": "Accounting Ratios",
+    "questionText": "Calculate Debt-to-Equity Ratio and Interest Coverage Ratio from: Equity Share Capital ₹4,00,000; General Reserve ₹1,00,000; 10% Debentures ₹3,00,000; Net Profit after Tax ₹1,40,000; Tax Rate 30%.",
+    "mathExpression": "D/E = Long-term Debt / Shareholders' Funds | ICR = PBIT / Interest",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Debt-to-Equity = 0.6 : 1; PBIT = ₹2,30,000; Interest Coverage Ratio = 7.67 Times.",
+    "explanationSteps": [
+      "Step 1: Shareholders' Funds = ₹4,00,000 + ₹1,00,000 = ₹5,00,000; Long-Term Debt = ₹3,00,000 ⇒ Debt-to-Equity = 3,00,000 / 5,00,000 = 0.6 : 1.",
+      "Step 2: Profit Before Tax (PBT) = Profit After Tax / (1 - Tax Rate) = ₹1,40,000 / 0.70 = ₹2,00,000.",
+      "Step 3: Interest on 10% Debentures = ₹30,000 ⇒ PBIT = PBT + Interest = ₹2,00,000 + ₹30,000 = ₹2,30,000.",
+      "Step 4: Interest Coverage Ratio = PBIT / Interest = ₹2,30,000 / ₹30,000 = 7.67 Times."
+    ]
+  },
+  {
+    "id": "rep_12acc_043",
+    "chapterName": "Accounting Ratios",
+    "questionText": "State with reason whether the Current Ratio (2:1) will Increase, Decrease, or Not Change for each transaction: (i) Cash paid to Trade Payables, (ii) Goods purchased on credit, (iii) Sale of goods costing ₹20,000 for ₹25,000 cash, (iv) Cash collected from Trade Receivables.",
+    "mathExpression": "When CR > 1: Equal decrease → Increases CR | Equal increase → Decreases CR",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Increase, (ii) Decrease, (iii) Increase, (iv) No Change.",
+    "explanationSteps": [
+      "Step 1: (i) Cash paid to Trade Payables: Both CA and CL decrease equally; since CR > 1, ratio INCREASES.",
+      "Step 2: (ii) Goods purchased on credit: Both CA and CL increase equally; since CR > 1, ratio DECREASES.",
+      "Step 3: (iii) Sale at profit: Cash increases by ₹25,000 while Inventory falls by ₹20,000 (net CA +₹5,000, CL unchanged) ⇒ ratio INCREASES.",
+      "Step 4: (iv) Cash from Debtors: Cash increases and Receivables decrease by the exact same amount (CA & CL unchanged) ⇒ NO CHANGE."
+    ]
+  },
+  {
+    "id": "rep_12acc_044",
+    "chapterName": "Accounting Ratios",
+    "questionText": "Calculate Return on Investment (ROI / Return on Capital Employed) from: Net Profit after Tax ₹3,00,000; Tax Rate 40%; 12% Long-Term Debentures ₹5,00,000; Shareholders' Funds ₹10,00,000.",
+    "mathExpression": "ROI = (PBIT / Capital Employed) × 100",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "PBIT = ₹5,60,000; Capital Employed = ₹15,00,000; ROI = 37.33%.",
+    "explanationSteps": [
+      "Step 1: Profit Before Tax (PBT) = ₹3,00,000 / (1 - 0.40) = ₹3,00,000 / 0.60 = ₹5,00,000.",
+      "Step 2: Interest on 12% Debentures = 12% of ₹5,00,000 = ₹60,000 ⇒ PBIT = ₹5,00,000 + ₹60,000 = ₹5,60,000.",
+      "Step 3: Capital Employed = Shareholders' Funds + Long-Term Debt = ₹10,00,000 + ₹5,00,000 = ₹15,00,000.",
+      "Step 4: ROI = (₹5,60,000 / ₹15,00,000) × 100 = 37.33%."
+    ]
+  },
+  {
+    "id": "rep_12acc_045",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "Classify the following into Operating, Investing, Financing Activities, or Cash & Cash Equivalents as per AS-3 (Revised) for a non-financial enterprise: (i) Dividend Paid, (ii) Dividend Received, (iii) Purchase of Goodwill, (iv) Bank Overdraft, (v) Marketable Securities, (vi) Income Tax Paid.",
+    "mathExpression": "AS-3 (Revised): Operating | Investing | Financing",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Financing, (ii) Investing, (iii) Investing, (iv) Financing, (v) Cash & Cash Equivalents, (vi) Operating.",
+    "explanationSteps": [
+      "Step 1: Dividend Paid & Bank Overdraft (CBSE convention) → Financing Activities (outflow / inflow).",
+      "Step 2: Dividend Received & Purchase of Goodwill → Investing Activities (for non-financial firms; note: for financial firms, dividend received is Operating).",
+      "Step 3: Marketable Securities / Current Investments → Cash & Cash Equivalents; Income Tax Paid → Operating Activities (outflow)."
+    ]
+  },
+  {
+    "id": "rep_12acc_046",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "Explain the treatment of Provision for Tax in a Cash Flow Statement when: (i) Only opening and closing balances are given, and (ii) Tax Paid during the year is also given in additional information.",
+    "mathExpression": "Opening Prov + Tax Made = Tax Paid + Closing Prov",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Closing added to NPBT, Opening deducted as Tax Paid; (ii) Prepare Provision for Tax A/c to find balancing figure (Tax Made added to NPBT; Tax Paid deducted at end of Operating Activities).",
+    "explanationSteps": [
+      "Step 1: Case (i) No adjustment given: Previous year's (Opening) Provision is assumed paid and deducted at the end of Operating Activities; Current year's (Closing) Provision is assumed made and added to Net Profit Before Tax.",
+      "Step 2: Case (ii) Adjustment given: Prepare Provision for Tax A/c (Credit opening balance, Debit closing balance).",
+      "Step 3: Debit 'Bank (Tax Paid)' if given to get balancing credit 'Statement of P&L (Tax Made)' — add Tax Made to NPBT and subtract Tax Paid from Cash Generated from Operations."
+    ]
+  },
+  {
+    "id": "rep_12acc_047",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "Explain the treatment of Proposed Dividend (Previous Year vs Current Year) in a Cash Flow Statement as per AS-4 (Revised).",
+    "mathExpression": "Previous Year Proposed Dividend = Paid in Current Year | Current Year = Ignored",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Previous year's proposed dividend is added to NPBT (Operating) and deducted as cash outflow (Financing); Current year's proposed dividend is ignored.",
+    "explanationSteps": [
+      "Step 1: Under AS-4 (Revised), proposed dividend is a contingent liability declared in the AGM of the NEXT financial year.",
+      "Step 2: Previous Year's Proposed Dividend is approved and paid in the current year: (a) Add while computing Net Profit Before Tax & Extraordinary Items, and (b) Deduct as Cash Outflow under Financing Activities.",
+      "Step 3: Current Year's Proposed Dividend has no effect on the current year's Cash Flow Statement (completely ignored)."
+    ]
+  },
+  {
+    "id": "rep_12acc_048",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "Machinery (Cost): Opening ₹5,00,000, Closing ₹6,50,000. Accumulated Depreciation: Opening ₹1,20,000, Closing ₹1,50,000. During the year, a machine costing ₹1,00,000 (accumulated depreciation ₹40,000) was sold for ₹45,000. Calculate Cash Flow from Investing Activities and Depreciation for the year.",
+    "mathExpression": "Book Value = Cost - Acc. Dep = 1,00,000 - 40,000 = ₹60,000",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "Loss on sale = ₹15,000; Current Year Depreciation = ₹70,000; Machinery Purchased = ₹2,50,000; Net Cash Used in Investing = ₹(2,05,000).",
+    "explanationSteps": [
+      "Step 1: Sold machine Book Value = ₹1,00,000 - ₹40,000 = ₹60,000; Sold for ₹45,000 ⇒ Loss on sale = ₹15,000 (added in Operating).",
+      "Step 2: Accumulated Depreciation A/c: Opening Cr. 1,20,000; Sold machine Dr. 40,000; Closing Dr. 1,50,000 ⇒ Balancing Cr. (Current Year Depreciation) = 1,50,000 + 40,000 - 1,20,000 = ₹70,000.",
+      "Step 3: Machinery A/c (at Cost): Opening Dr. 5,00,000; Sold Cr. (Bank 45,000 + Acc. Dep 40,000 + Loss 15,000 = 1,00,000); Closing Cr. 6,50,000 ⇒ Balancing Dr. (Purchase) = ₹2,50,000.",
+      "Step 4: Cash Flow from Investing = Sale (+₹45,000) - Purchase (-₹2,50,000) = Cash Used ₹2,05,000."
+    ]
+  },
+  {
+    "id": "rep_12acc_049",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "State the rules for Working Capital adjustments (Current Assets and Current Liabilities) while calculating Cash Flow from Operating Activities by the Indirect Method.",
+    "mathExpression": "CA ↓ (+) | CA ↑ (-) | CL ↑ (+) | CL ↓ (-)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ADD Decrease in Current Assets & Increase in Current Liabilities; LESS Increase in Current Assets & Decrease in Current Liabilities (excluding Cash, Bank, Bank Overdraft, Marketable Securities).",
+    "explanationSteps": [
+      "Step 1: Add to Operating Profit before Working Capital Changes: (a) Decrease in Current Assets (e.g., cash collected from debtors/inventory sold) and (b) Increase in Current Liabilities (unpaid expenses/creditors saved cash).",
+      "Step 2: Subtract from Operating Profit: (a) Increase in Current Assets (cash tied up in stock/debtors) and (b) Decrease in Current Liabilities (cash paid to settle payables).",
+      "Step 3: Never include Cash, Bank, Marketable Securities (Cash Equivalents), or Bank Overdraft/Short-term Borrowings (Financing) in working capital changes."
+    ]
+  },
+  {
+    "id": "rep_12acc_050",
+    "chapterName": "Cash Flow Statement",
+    "questionText": "From the following balances, calculate Cash Flow from Financing Activities: Equity Share Capital (Op ₹4,00,000, Cl ₹5,00,000); Securities Premium (Op ₹40,000, Cl ₹60,000); 10% Debentures (Op ₹3,00,000, Cl ₹2,00,000 — redeemed at end of year); Interim Dividend paid ₹40,000.",
+    "mathExpression": "Net Financing = Inflows (Issue) - Outflows (Redemption + Interest + Dividend)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Net Cash Used in Financing Activities = ₹(50,000).",
+    "explanationSteps": [
+      "Step 1: Inflows: Issue of Equity Shares including Securities Premium = ₹1,00,000 + ₹20,000 = +₹1,20,000.",
+      "Step 2: Outflows: Redemption of 10% Debentures = -₹1,00,000; Interim Dividend Paid = -₹40,000.",
+      "Step 3: Interest on Debentures (redeemed at year-end, so calculated on opening ₹3,00,000 @ 10%) = -₹30,000.",
+      "Step 4: Net Cash Flow from Financing = +1,20,000 - 1,00,000 - 40,000 - 30,000 = -₹50,000 (Cash Used)."
+    ]
+  }
+]

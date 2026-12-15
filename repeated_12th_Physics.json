@@ -1,0 +1,1069 @@
+[
+  {
+    "id": "rep_12p_001",
+    "chapterName": "Electric Charges and Fields",
+    "questionText": "State Gauss's Law in electrostatics. Use it to derive an expression for the electric field due to an infinitely long straight uniformly charged wire of linear charge density λ.",
+    "mathExpression": "∮ E·dS = q / ε₀ | E = λ / (2πε₀r)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "E = λ / (2πε₀r)",
+    "explanationSteps": [
+      "Step 1: Gauss's Law: The total electric flux through a closed surface is equal to 1/ε₀ times the net charge enclosed by the surface: Φ = ∮ E·dS = q_enc / ε₀.",
+      "Step 2: Consider a coaxial cylindrical Gaussian surface of radius r and length l enclosing charge q = λl.",
+      "Step 3: Electric field is radial and perpendicular to the curved surface (θ = 0°), while flux through both flat circular ends is zero (θ = 90°).",
+      "Step 4: Total flux Φ = E × (2πrl). Equating to q/ε₀: E(2πrl) = λl / ε₀ ⇒ E = λ / (2πε₀r)."
+    ]
+  },
+  {
+    "id": "rep_12p_002",
+    "chapterName": "Electric Charges and Fields",
+    "questionText": "Derive an expression for the electric field intensity at a point on the (i) axial line and (ii) equatorial line of an electric dipole of dipole moment p.",
+    "mathExpression": "E_axial = 2p / (4πε₀r³) | E_eq = p / (4πε₀r³)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "E_axial = 2p / (4πε₀r³); E_eq = p / (4πε₀r³) for r >> a.",
+    "explanationSteps": [
+      "Step 1: Consider a dipole with charges -q and +q separated by distance 2a, having dipole moment p = q(2a).",
+      "Step 2: Axial point at distance r from centre: E = (q / 4πε₀)[1/(r-a)² - 1/(r+a)²] = (q / 4πε₀)[4ar / (r² - a²)²] = 2pr / [4πε₀(r² - a²)²]. For r >> a, E_axial = 2p / (4πε₀r³).",
+      "Step 3: Equatorial point at distance r: Vertical components of E_+ and E_- cancel, horizontal components add: E_eq = 2E_+ cosθ = 2[q / 4πε₀(r²+a²)] × [a / √(r²+a²)] = p / [4πε₀(r²+a²)^(3/2)].",
+      "Step 4: For a short dipole (r >> a), E_eq = p / (4πε₀r³), directed opposite to p."
+    ]
+  },
+  {
+    "id": "rep_12p_003",
+    "chapterName": "Electric Charges and Fields",
+    "questionText": "Use Gauss's Law to find the electric field due to a uniformly charged thin spherical shell at a point (i) outside the shell and (ii) inside the shell.",
+    "mathExpression": "E_out = q / (4πε₀r²) | E_in = 0",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Outside (r > R): E = q / (4πε₀r²); Inside (r < R): E = 0.",
+    "explanationSteps": [
+      "Step 1: Let a thin spherical shell of radius R carry uniform surface charge q.",
+      "Step 2: Outside (r > R): Draw a concentric spherical Gaussian surface of radius r. Enclosed charge = q. By symmetry, E(4πr²) = q/ε₀ ⇒ E = q / (4πε₀r²), as if all charge is concentrated at the centre.",
+      "Step 3: Inside (r < R): A concentric Gaussian sphere of radius r encloses zero charge (q_enc = 0). Hence E(4πr²) = 0 ⇒ E = 0 everywhere inside."
+    ]
+  },
+  {
+    "id": "rep_12p_004",
+    "chapterName": "Electric Charges and Fields",
+    "questionText": "Derive the expression for torque acting on an electric dipole placed in a uniform electric field E. State the conditions for stable and unstable equilibrium.",
+    "mathExpression": "τ = p × E = pE sinθ",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "τ = pE sinθ; Stable at θ = 0°, Unstable at θ = 180°.",
+    "explanationSteps": [
+      "Step 1: Forces on +q and -q in uniform field E are +qE and -qE, so net translational force is zero, forming a couple.",
+      "Step 2: Perpendicular distance between the two forces = 2a sinθ.",
+      "Step 3: Torque τ = Force × perpendicular distance = qE(2a sinθ) = pE sinθ (vector form: τ = p × E).",
+      "Step 4: Equilibrium occurs when τ = 0: θ = 0° (p parallel to E, minimum potential energy) is stable equilibrium; θ = 180° (antiparallel) is unstable equilibrium."
+    ]
+  },
+  {
+    "id": "rep_12p_005",
+    "chapterName": "Electrostatic Potential and Capacitance",
+    "questionText": "Derive the expression for the capacitance of a parallel plate capacitor with a dielectric slab of thickness t (t < d) and dielectric constant K inserted between its plates.",
+    "mathExpression": "C = ε₀A / [d - t + t/K]",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "C = ε₀A / [d - t(1 - 1/K)]",
+    "explanationSteps": [
+      "Step 1: Let plate area be A, separation be d, and surface charge density be σ = Q/A. Electric field in air gap (thickness d - t) is E₀ = σ/ε₀.",
+      "Step 2: Electric field inside the dielectric slab (thickness t) reduces to E = E₀/K = σ/(Kε₀).",
+      "Step 3: Total potential difference V = E₀(d - t) + E·t = (Q / ε₀A)[d - t + t/K].",
+      "Step 4: Capacitance C = Q / V = ε₀A / [d - t + t/K] = ε₀A / [d - t(1 - 1/K)]."
+    ]
+  },
+  {
+    "id": "rep_12p_006",
+    "chapterName": "Electrostatic Potential and Capacitance",
+    "questionText": "Define equipotential surface. State three important properties of equipotential surfaces and draw them for (i) a point charge and (ii) a uniform electric field.",
+    "mathExpression": "W = q(V_B - V_A) = 0",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Surface with identical potential at every point; zero work to move a charge, always perpendicular to E, never intersect.",
+    "explanationSteps": [
+      "Step 1: An equipotential surface is a surface over which the electric potential has the same value at every point.",
+      "Step 2: Property 1: No work is done in moving a test charge between any two points on an equipotential surface (W = qΔV = 0).",
+      "Step 3: Property 2 & 3: Electric field lines are always perpendicular to equipotential surfaces, and two equipotential surfaces can never intersect.",
+      "Step 4: Shapes: Concentric spheres for an isolated point charge; parallel equidistant planes perpendicular to E for a uniform field."
+    ]
+  },
+  {
+    "id": "rep_12p_007",
+    "chapterName": "Electrostatic Potential and Capacitance",
+    "questionText": "Derive an expression for the electrostatic energy stored in a parallel plate capacitor of capacitance C charged to potential V. Hence obtain energy density.",
+    "mathExpression": "U = ½CV² | u = ½ε₀E²",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "U = ½CV² = Q²/(2C); Energy density u = ½ε₀E².",
+    "explanationSteps": [
+      "Step 1: At an intermediate stage when charge on capacitor is q, potential is V' = q/C. Small work done to transfer charge dq is dW = (q/C)dq.",
+      "Step 2: Total work done to charge from 0 to Q: U = ∫₀^Q (q/C)dq = Q²/(2C) = ½CV² = ½QV.",
+      "Step 3: Using C = ε₀A/d and V = Ed: U = ½(ε₀A/d)(Ed)² = (½ε₀E²)(Ad).",
+      "Step 4: Energy per unit volume (energy density) u = U / (Ad) = ½ε₀E²."
+    ]
+  },
+  {
+    "id": "rep_12p_008",
+    "chapterName": "Electrostatic Potential and Capacitance",
+    "questionText": "A 12 pF capacitor is connected to a 50 V battery. How much electrostatic energy is stored? If disconnected and connected to another uncharged 12 pF capacitor, find the new energy and energy loss.",
+    "mathExpression": "U₁ = ½CV² | U₂ = ½U₁",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "U₁ = 1.5 × 10⁻⁸ J; U₂ = 0.75 × 10⁻⁸ J; Loss = 0.75 × 10⁻⁸ J.",
+    "explanationSteps": [
+      "Step 1: Initial energy U₁ = ½CV² = ½ × (12 × 10⁻¹²) × (50)² = 6 × 10⁻¹² × 2500 = 1.5 × 10⁻⁸ J.",
+      "Step 2: When connected in parallel to an identical uncharged 12 pF capacitor, total charge Q = CV is conserved across C_eq = 24 pF.",
+      "Step 3: Common potential V' = (CV + 0)/(2C) = 50/2 = 25 V. Final energy U₂ = ½(24 × 10⁻¹²)(25)² = 0.75 × 10⁻⁸ J.",
+      "Step 4: Energy lost as heat/sparks during charge sharing = U₁ - U₂ = 0.75 × 10⁻⁸ J."
+    ]
+  },
+  {
+    "id": "rep_12p_009",
+    "chapterName": "Current Electricity",
+    "questionText": "Define drift velocity and relaxation time. Derive the relation between electric current and drift velocity, and deduce Ohm's Law (resistivity ρ = m / ne²τ).",
+    "mathExpression": "I = neAv_d | ρ = m / (ne²τ)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "I = neAv_d; v_d = (eE/m)τ; ρ = m / (ne²τ).",
+    "explanationSteps": [
+      "Step 1: Drift velocity (v_d) is the average constant velocity acquired by free electrons opposite to an applied electric field; relaxation time (τ) is the average time between two successive collisions.",
+      "Step 2: In time Δt, electrons in volume A(v_dΔt) cross a section: Δq = n·e·A·v_d·Δt ⇒ I = Δq/Δt = neAv_d.",
+      "Step 3: Since acceleration a = eE/m = eV/(ml), v_d = (eV/ml)τ. Substituting into I gives I = (ne²Aτ/ml)V.",
+      "Step 4: Comparing with V = IR yields R = (m / ne²τ)(l/A), proving Ohm's Law with resistivity ρ = m / (ne²τ)."
+    ]
+  },
+  {
+    "id": "rep_12p_010",
+    "chapterName": "Current Electricity",
+    "questionText": "State Kirchhoff's two rules for electrical networks. Apply them to obtain the balance condition for a Wheatstone Bridge.",
+    "mathExpression": "P / Q = R / S",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Junction Rule (∑I = 0, charge conservation), Loop Rule (∑ΔV = 0, energy conservation); Balance: R₁/R₂ = R₃/R₄.",
+    "explanationSteps": [
+      "Step 1: Junction Rule: At any junction, sum of currents entering equals sum of currents leaving (conservation of charge).",
+      "Step 2: Loop Rule: Algebraic sum of changes in potential around any closed loop is zero (conservation of energy).",
+      "Step 3: At balanced Wheatstone bridge, galvanometer current I_g = 0, so I₁ = I₃ and I₂ = I₄.",
+      "Step 4: Applying Loop Rule to loops ABDA and BCDB gives I₁R₁ = I₂R₂ and I₁R₃ = I₂R₄. Dividing yields R₁/R₃ = R₂/R₄ (or P/Q = R/S)."
+    ]
+  },
+  {
+    "id": "rep_12p_011",
+    "chapterName": "Current Electricity",
+    "questionText": "Derive the expressions for equivalent EMF and equivalent internal resistance of two cells (E₁, r₁) and (E₂, r₂) connected in parallel.",
+    "mathExpression": "E_eq = (E₁r₂ + E₂r₁)/(r₁ + r₂) | 1/r_eq = 1/r₁ + 1/r₂",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "E_eq / r_eq = E₁/r₁ + E₂/r₂ and 1/r_eq = 1/r₁ + 1/r₂.",
+    "explanationSteps": [
+      "Step 1: Both cells share the same terminal potential difference V, while total current I = I₁ + I₂.",
+      "Step 2: Using V = E - Ir ⇒ I₁ = (E₁ - V)/r₁ and I₂ = (E₂ - V)/r₂.",
+      "Step 3: Adding: I = (E₁/r₁ + E₂/r₂) - V(1/r₁ + 1/r₂) ⇒ V = [(E₁r₂ + E₂r₁)/(r₁+r₂)] - I[r₁r₂/(r₁+r₂)].",
+      "Step 4: Comparing with V = E_eq - I·r_eq gives E_eq = (E₁r₂ + E₂r₁)/(r₁+r₂) and r_eq = r₁r₂/(r₁+r₂)."
+    ]
+  },
+  {
+    "id": "rep_12p_012",
+    "chapterName": "Current Electricity",
+    "questionText": "Distinguish between EMF and terminal potential difference of a cell. How does the resistivity of a metal and a semiconductor vary with temperature?",
+    "mathExpression": "V = E - Ir | ρ = ρ₀[1 + α(T - T₀)]",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "EMF is open-circuit potential difference; V is closed-circuit PD (V = E - Ir). Metal ρ increases with T; semiconductor ρ decreases with T.",
+    "explanationSteps": [
+      "Step 1: EMF (E) is the potential difference across cell terminals in an open circuit (I = 0) and is independent of external resistance; Terminal PD (V) is across a closed circuit (V = E - Ir).",
+      "Step 2: In metals, rising temperature increases lattice vibrations and collision frequency, decreasing relaxation time τ, so resistivity ρ increases.",
+      "Step 3: In semiconductors, rising temperature exponentially increases free charge carrier density n, causing resistivity ρ to decrease sharply."
+    ]
+  },
+  {
+    "id": "rep_12p_013",
+    "chapterName": "Moving Charges and Magnetism",
+    "questionText": "State Biot-Savart Law. Use it to derive the magnetic field at a point on the axis of a circular current-carrying loop of radius R.",
+    "mathExpression": "B = μ₀IR² / [2(R² + x²)^(3/2)]",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "B_axis = μ₀IR² / [2(R² + x²)^(3/2)]; at centre (x = 0): B = μ₀I / (2R).",
+    "explanationSteps": [
+      "Step 1: Biot-Savart Law: dB = (μ₀/4π) (I dl sinθ) / r².",
+      "Step 2: For a current element dl on a loop of radius R, angle between dl and position vector r (where r = √(R²+x²)) is 90°, so dB = (μ₀/4π)(I dl / r²).",
+      "Step 3: Perpendicular components (dB cosφ) of diametrically opposite elements cancel out; axial components (dB sinφ, where sinφ = R/r) add up.",
+      "Step 4: Integrating over full circumference (∫dl = 2πR): B = (μ₀IR / 4πr³)(2πR) = μ₀IR² / [2(R² + x²)^(3/2)]."
+    ]
+  },
+  {
+    "id": "rep_12p_014",
+    "chapterName": "Moving Charges and Magnetism",
+    "questionText": "Derive an expression for the force per unit length between two infinitely long straight parallel current-carrying conductors. Hence define 1 Ampere.",
+    "mathExpression": "F / l = μ₀I₁I₂ / (2πd)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "F/l = μ₀I₁I₂ / (2πd); parallel currents attract, antiparallel repel; 1 A produces 2 × 10⁻⁷ N/m at d = 1 m.",
+    "explanationSteps": [
+      "Step 1: Magnetic field at wire 2 due to current I₁ in wire 1 at distance d is B₁ = μ₀I₁ / (2πd).",
+      "Step 2: Force on length l of wire 2 carrying current I₂ is F = I₂lB₁ sin90° = (μ₀I₁I₂l) / (2πd).",
+      "Step 3: Force per unit length: f = F/l = μ₀I₁I₂ / (2πd). Same-direction currents attract; opposite currents repel.",
+      "Step 4: Definition of 1 Ampere: Steady current which, flowing in two infinitely long parallel conductors 1 m apart in vacuum, produces a force of 2 × 10⁻⁷ N per metre of length."
+    ]
+  },
+  {
+    "id": "rep_12p_015",
+    "chapterName": "Moving Charges and Magnetism",
+    "questionText": "Explain the principle, construction, and working of a Moving Coil Galvanometer. Why is a radial magnetic field used? How is it converted into an ammeter and a voltmeter?",
+    "mathExpression": "I = (k / NAB)θ | S = I_g·G / (I - I_g) | R = V/I_g - G",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Deflecting torque NIAB = restoring torque kθ; radial field ensures linear scale; Ammeter = low shunt in parallel, Voltmeter = high R in series.",
+    "explanationSteps": [
+      "Step 1: Principle: A current-carrying coil in a uniform magnetic field experiences torque τ = NIAB sinα.",
+      "Step 2: Concave cylindrical pole pieces and a soft iron core create a radial magnetic field so the coil plane is always parallel to B (sinα = 1), giving linear scale θ = (NAB/k)I.",
+      "Step 3: Conversion to Ammeter: Connect a very small resistance (shunt S) in parallel: S = I_g·G / (I - I_g).",
+      "Step 4: Conversion to Voltmeter: Connect a very high resistance R in series: R = (V / I_g) - G."
+    ]
+  },
+  {
+    "id": "rep_12p_016",
+    "chapterName": "Moving Charges and Magnetism",
+    "questionText": "State Ampere's Circuital Law. Use it to obtain the magnetic field inside a long straight current-carrying solenoid.",
+    "mathExpression": "∮ B·dl = μ₀I_enc | B = μ₀nI",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∮ B·dl = μ₀I_enc; inside solenoid B = μ₀nI.",
+    "explanationSteps": [
+      "Step 1: Ampere's Circuital Law: The line integral of magnetic field B around any closed loop equals μ₀ times the net current enclosed by the loop.",
+      "Step 2: Take a rectangular Amperian loop abcd of length l with side ab inside and parallel to the solenoid axis, and cd outside (B ≈ 0).",
+      "Step 3: Side integrals bc and da are zero (B ⊥ dl), leaving ∮ B·dl = Bl. Enclosed current = (nl)I (where n = turns/unit length).",
+      "Step 4: Equating: Bl = μ₀(nl)I ⇒ B = μ₀nI."
+    ]
+  },
+  {
+    "id": "rep_12p_017",
+    "chapterName": "Magnetism and Matter",
+    "questionText": "Distinguish between Diamagnetic, Paramagnetic, and Ferromagnetic substances on the basis of magnetic susceptibility, relative permeability, and behaviour in a non-uniform magnetic field.",
+    "mathExpression": "χ_dia < 0 | χ_para > 0 (small) | χ_ferro >> 1",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Dia: weakly repelled (χ < 0, Bi/Cu); Para: weakly attracted (small +χ, Al/O₂); Ferro: strongly attracted (large +χ, Fe/Ni/Co).",
+    "explanationSteps": [
+      "Step 1: Diamagnetic (e.g., Bi, Cu, Water): Small negative susceptibility (-1 ≤ χ < 0), μ_r < 1; weakly repelled from stronger to weaker field.",
+      "Step 2: Paramagnetic (e.g., Al, Na, O₂): Small positive susceptibility (χ > 0), μ_r slightly > 1; weakly attracted from weaker to stronger field.",
+      "Step 3: Ferromagnetic (e.g., Fe, Co, Ni): Very large positive susceptibility (χ >> 1), μ_r >> 1; strongly attracted into stronger field regions."
+    ]
+  },
+  {
+    "id": "rep_12p_018",
+    "chapterName": "Magnetism and Matter",
+    "questionText": "State Gauss's Law for Magnetism. Why do magnetic monopoles not exist? Write two differences between electric and magnetic field lines.",
+    "mathExpression": "∮ B·dS = 0",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Net magnetic flux through any closed surface is zero (∮ B·dS = 0) because isolated magnetic poles do not exist.",
+    "explanationSteps": [
+      "Step 1: Gauss's Law in Magnetism: The net magnetic flux through any closed Gaussian surface is always zero: Φ_B = ∮ B·dS = 0.",
+      "Step 2: Magnetic poles always occur in equal and opposite N-S pairs; breaking a magnet creates two smaller dipoles, never an isolated monopole.",
+      "Step 3: Difference: Magnetic field lines always form closed continuous loops, whereas electrostatic field lines start on positive charges and terminate on negative charges (never form closed loops)."
+    ]
+  },
+  {
+    "id": "rep_12p_019",
+    "chapterName": "Electromagnetic Induction",
+    "questionText": "State Faraday's Laws of Electromagnetic Induction and Lenz's Law. Show that Lenz's Law is in accordance with the Law of Conservation of Energy.",
+    "mathExpression": "ε = -N (dΦ_B / dt)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Induced emf ε = -N(dΦ/dt); Lenz's law opposes the change in flux, requiring mechanical work that converts into electrical energy.",
+    "explanationSteps": [
+      "Step 1: Faraday's Law: Whenever magnetic flux linked with a circuit changes, an emf is induced whose magnitude equals the rate of change of flux: |ε| = N|dΦ_B/dt|.",
+      "Step 2: Lenz's Law: The polarity of induced emf is such that it tends to produce a current opposing the change in magnetic flux that produced it (indicated by the minus sign).",
+      "Step 3: Energy Conservation: When a magnet's N-pole moves toward a coil, the coil face develops N-polarity to repel it; mechanical work done against this repulsion converts into Joule electrical energy in the coil."
+    ]
+  },
+  {
+    "id": "rep_12p_020",
+    "chapterName": "Electromagnetic Induction",
+    "questionText": "Define Self-Inductance and Mutual Inductance. Derive the expression for mutual inductance of two long coaxial solenoids of the same length l.",
+    "mathExpression": "M = μ₀n₁n₂πr₁²l",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "M = μ₀n₁n₂πr₁²l (where r₁ is radius of inner solenoid).",
+    "explanationSteps": [
+      "Step 1: Self-inductance L = Φ/I is flux linked per unit current in the same coil; Mutual inductance M = Φ₁₂/I₂ is flux linked in coil 1 per unit current in coil 2 (SI unit: Henry).",
+      "Step 2: Consider inner solenoid S₁ (radius r₁, turns/length n₁) inside outer solenoid S₂ (radius r₂, turns/length n₂, current I₂).",
+      "Step 3: Magnetic field inside S₂ is B₂ = μ₀n₂I₂. Total flux linked with S₁ (N₁ = n₁l turns, area πr₁²) is Φ₁ = (n₁l)(μ₀n₂I₂)(πr₁²).",
+      "Step 4: Mutual inductance M = Φ₁ / I₂ = μ₀n₁n₂πr₁²l."
+    ]
+  },
+  {
+    "id": "rep_12p_021",
+    "chapterName": "Electromagnetic Induction",
+    "questionText": "Derive the expression for motional EMF induced across a straight conductor of length l moving with velocity v perpendicular to a uniform magnetic field B.",
+    "mathExpression": "ε = Blv",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "ε = Blv (from Faraday's law or Lorentz force).",
+    "explanationSteps": [
+      "Step 1: Consider rod PQ of length l sliding smoothly on U-shaped rails at speed v perpendicular to uniform field B.",
+      "Step 2: At distance x from the closed end, enclosed area A = lx, so magnetic flux Φ_B = Blx.",
+      "Step 3: By Faraday's Law: ε = -dΦ_B/dt = -Bl(dx/dt) = Blv (since x decreases at rate v, -dx/dt = v)."
+    ]
+  },
+  {
+    "id": "rep_12p_022",
+    "chapterName": "Alternating Current",
+    "questionText": "Using a phasor diagram, derive the expression for impedance Z and phase angle φ of a series LCR circuit connected to an AC source V = V_m sin(ωt). Obtain the condition for resonance.",
+    "mathExpression": "Z = √[R² + (X_L - X_C)²] | ω₀ = 1 / √(LC)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Z = √[R² + (X_L - X_C)²]; tanφ = (X_L - X_C)/R; Resonance at f₀ = 1 / (2π√(LC)).",
+    "explanationSteps": [
+      "Step 1: In a series LCR circuit, V_R = IR is in phase with I, V_L = IX_L leads I by π/2, and V_C = IX_C lags I by π/2.",
+      "Step 2: Resultant voltage phasor: V² = V_R² + (V_L - V_C)² = I²[R² + (X_L - X_C)²].",
+      "Step 3: Impedance Z = V/I = √[R² + (X_L - X_C)²] and phase angle tanφ = (X_L - X_C)/R.",
+      "Step 4: At resonance, Z is minimum (Z = R) and current is maximum when X_L = X_C ⇒ ω₀L = 1/(ω₀C) ⇒ f₀ = 1 / (2π√(LC))."
+    ]
+  },
+  {
+    "id": "rep_12p_023",
+    "chapterName": "Alternating Current",
+    "questionText": "Explain the principle, working, and turns ratio of a step-up Transformer. Mention four main sources of energy loss in a transformer and how they are minimized.",
+    "mathExpression": "V_s / V_p = N_s / N_p = I_p / I_s",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Works on Mutual Induction; V_s/V_p = N_s/N_p; Losses: flux leakage, copper loss, eddy currents (laminated core), hysteresis (soft iron).",
+    "explanationSteps": [
+      "Step 1: Principle: Mutual induction between primary and secondary coils wound on a laminated soft iron core.",
+      "Step 2: Induced emfs: ε_p = -N_p(dΦ/dt) and ε_s = -N_s(dΦ/dt) ⇒ V_s / V_p = N_s / N_p. For an ideal transformer (P_in = P_out), V_s/V_p = I_p/I_s.",
+      "Step 3: Losses & Minimization: (i) Copper/Joule loss → use thick copper wire. (ii) Eddy current loss → use laminated iron core.",
+      "Step 4: (iii) Hysteresis loss → use soft iron core with narrow hysteresis loop. (iv) Flux leakage → wind coils tightly over one another."
+    ]
+  },
+  {
+    "id": "rep_12p_024",
+    "chapterName": "Alternating Current",
+    "questionText": "Explain the principle and working of an AC Generator with a neat description. Derive the expression for the instantaneous induced EMF.",
+    "mathExpression": "ε = NBAω sin(ωt) = ε₀ sin(ωt)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Works on Electromagnetic Induction; instantaneous emf ε = NBAω sin(ωt).",
+    "explanationSteps": [
+      "Step 1: Principle: Converts mechanical energy into alternating electrical energy based on electromagnetic induction.",
+      "Step 2: As an armature coil of N turns and area A rotates at angular speed ω in uniform field B, magnetic flux is Φ_B = NBA cos(ωt).",
+      "Step 3: By Faraday's Law: ε = -dΦ_B/dt = -d/dt[NBA cos(ωt)] = NBAω sin(ωt) = ε₀ sin(ωt).",
+      "Step 4: Slip rings and carbon brushes draw alternating current whose direction reverses every half rotation."
+    ]
+  },
+  {
+    "id": "rep_12p_025",
+    "chapterName": "Alternating Current",
+    "questionText": "Show that the average power dissipated over a complete cycle in a pure inductive or pure capacitive AC circuit is zero. What is 'wattless current'?",
+    "mathExpression": "P_avg = V_rms·I_rms·cosφ",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Phase difference φ = 90° ⇒ cos 90° = 0 ⇒ P_avg = 0; such current consuming zero net power is wattless current.",
+    "explanationSteps": [
+      "Step 1: Average power in AC circuit is P_avg = V_rms·I_rms·cosφ, where cosφ is the power factor.",
+      "Step 2: In a pure inductor or pure capacitor, phase difference between V and I is φ = π/2 (90°).",
+      "Step 3: Hence P_avg = V_rms·I_rms·cos 90° = 0; the current flowing without consuming average power is called wattless current."
+    ]
+  },
+  {
+    "id": "rep_12p_026",
+    "chapterName": "Electromagnetic Waves",
+    "questionText": "What is displacement current? Write Maxwell's modified Ampere's Circuital Law and state four properties of electromagnetic waves.",
+    "mathExpression": "I_d = ε₀ (dΦ_E / dt) | ∮ B·dl = μ₀(I_c + ε₀ dΦ_E/dt)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Displacement current arises from changing electric flux (I_d = ε₀ dΦ_E/dt); EM waves are transverse, travel at c = 1/√(μ₀ε₀), carry energy & momentum.",
+    "explanationSteps": [
+      "Step 1: Displacement current I_d = ε₀(dΦ_E/dt) is produced by a time-varying electric field (e.g., between charging capacitor plates).",
+      "Step 2: Ampere-Maxwell Law: ∮ B·dl = μ₀(I_c + ε₀ dΦ_E/dt).",
+      "Step 3: Properties: (i) Transverse waves with E ⊥ B ⊥ propagation direction. (ii) Need no material medium; speed in vacuum c = 1/√(μ₀ε₀) = 3 × 10⁸ m/s. (iii) E₀/B₀ = c. (iv) Carry energy and momentum (p = U/c)."
+    ]
+  },
+  {
+    "id": "rep_12p_027",
+    "chapterName": "Electromagnetic Waves",
+    "questionText": "Identify the part of the electromagnetic spectrum used in: (a) Radar systems, (b) Treating cancer cells, (c) LASIK eye surgery/water purification, (d) Night vision/remote controls. Arrange them in increasing order of wavelength.",
+    "mathExpression": "γ-rays < UV < Infrared < Microwaves",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(a) Microwaves, (b) Gamma rays, (c) Ultraviolet (UV), (d) Infrared; Order: γ < UV < IR < Microwaves.",
+    "explanationSteps": [
+      "Step 1: (a) Radar & aircraft navigation → Microwaves. (b) Cancer radiotherapy → Gamma rays.",
+      "Step 2: (c) LASIK eye surgery & killing water germs → Ultraviolet (UV) rays. (d) TV remotes & night vision → Infrared (IR) waves.",
+      "Step 3: Increasing order of wavelength: Gamma rays < UV rays < Infrared waves < Microwaves."
+    ]
+  },
+  {
+    "id": "rep_12p_028",
+    "chapterName": "Electromagnetic Waves",
+    "questionText": "In a plane EM wave, the electric field oscillates sinusoidally at frequency 2 × 10¹⁰ Hz and amplitude 48 V/m. Find (a) wavelength of the wave and (b) amplitude of the oscillating magnetic field.",
+    "mathExpression": "λ = c / ν | B₀ = E₀ / c",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(a) λ = 1.5 × 10⁻² m (1.5 cm); (b) B₀ = 1.6 × 10⁻⁷ T.",
+    "explanationSteps": [
+      "Step 1: Given ν = 2 × 10¹⁰ Hz, E₀ = 48 V/m, c = 3 × 10⁸ m/s.",
+      "Step 2: Wavelength λ = c / ν = (3 × 10⁸) / (2 × 10¹⁰) = 1.5 × 10⁻² m = 1.5 cm.",
+      "Step 3: Magnetic field amplitude B₀ = E₀ / c = 48 / (3 × 10⁸) = 1.6 × 10⁻⁷ T."
+    ]
+  },
+  {
+    "id": "rep_12p_029",
+    "chapterName": "Ray Optics and Optical Instruments",
+    "questionText": "Derive the Lens Maker's Formula for a thin convex lens of refractive index n₂ placed in a medium of refractive index n₁.",
+    "mathExpression": "1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "1/f = (n₂₁ - 1)(1/R₁ - 1/R₂)",
+    "explanationSteps": [
+      "Step 1: For refraction at the first spherical surface (radius R₁): n₂/v₁ - n₁/u = (n₂ - n₁)/R₁.",
+      "Step 2: Image I₁ acts as a virtual object for the second surface (radius R₂, thin lens): n₁/v - n₂/v₁ = (n₁ - n₂)/R₂.",
+      "Step 3: Adding both equations eliminates n₂/v₁: n₁(1/v - 1/u) = (n₂ - n₁)(1/R₁ - 1/R₂).",
+      "Step 4: Dividing by n₁ and setting u = ∞ ⇒ v = f gives Lens Maker's Formula: 1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂)."
+    ]
+  },
+  {
+    "id": "rep_12p_030",
+    "chapterName": "Ray Optics and Optical Instruments",
+    "questionText": "Derive the Prism Formula relating refractive index n, angle of prism A, and angle of minimum deviation D_m.",
+    "mathExpression": "n = sin[(A + D_m)/2] / sin(A/2)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "n = sin[(A + D_m)/2] / sin(A/2)",
+    "explanationSteps": [
+      "Step 1: From geometry of prism ABC: r₁ + r₂ = A and total deviation δ = i + e - A.",
+      "Step 2: At minimum deviation (δ = D_m), the ray passes symmetrically parallel to the base, so i = e and r₁ = r₂ = r.",
+      "Step 3: Thus 2r = A ⇒ r = A/2, and D_m = 2i - A ⇒ i = (A + D_m)/2.",
+      "Step 4: By Snell's Law: n = sin i / sin r = sin[(A + D_m)/2] / sin(A/2)."
+    ]
+  },
+  {
+    "id": "rep_12p_031",
+    "chapterName": "Ray Optics and Optical Instruments",
+    "questionText": "What is Total Internal Reflection (TIR)? State its two necessary conditions and explain how optical fibres work using TIR.",
+    "mathExpression": "n = 1 / sin(i_c)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Conditions: light travels denser→rarer medium & i > i_c; optical fibres guide light through successive TIR inside high-index core.",
+    "explanationSteps": [
+      "Step 1: TIR is the complete reflection of light back into the denser medium when incident at an angle greater than the critical angle (i_c).",
+      "Step 2: Conditions: (i) Light must travel from an optically denser medium to a rarer medium. (ii) Angle of incidence must exceed critical angle (i > i_c, where sin i_c = 1/n).",
+      "Step 3: Optical Fibres: Consist of a high-refractive-index glass/quartz core surrounded by lower-index cladding; light entering at suitable angle undergoes repeated TIR with minimal signal loss."
+    ]
+  },
+  {
+    "id": "rep_12p_032",
+    "chapterName": "Ray Optics and Optical Instruments",
+    "questionText": "Draw a labelled ray diagram of a Compound Microscope forming the final image at the least distance of distinct vision (D) and derive its magnifying power.",
+    "mathExpression": "m = (v₀ / u₀)(1 + D / f_e) ≈ (L / f₀)(1 + D / f_e)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "m = (v₀/u₀)(1 + D/f_e) ≈ (L/f₀)(1 + D/f_e).",
+    "explanationSteps": [
+      "Step 1: Objective (short f₀, small aperture) forms a real, inverted, magnified image A'B' just inside the focus of the eyepiece.",
+      "Step 2: Eyepiece acts as a simple magnifier, forming a final virtual, inverted, highly magnified image A''B'' at distance D.",
+      "Step 3: Total magnification m = m₀ × m_e, where m₀ = h'/h = v₀/u₀ ≈ L/f₀ (L = tube length).",
+      "Step 4: For eyepiece at D, m_e = 1 + D/f_e. Hence m = (L/f₀)(1 + D/f_e)."
+    ]
+  },
+  {
+    "id": "rep_12p_033",
+    "chapterName": "Ray Optics and Optical Instruments",
+    "questionText": "Draw a ray diagram of an Astronomical Refracting Telescope in normal adjustment and derive its magnifying power. State two advantages of a reflecting telescope over a refracting telescope.",
+    "mathExpression": "m = -f₀ / f_e | L = f₀ + f_e",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "m = -f₀/f_e (tube length f₀ + f_e); Reflecting telescope has zero chromatic aberration and lighter/cheaper large parabolic mirror.",
+    "explanationSteps": [
+      "Step 1: In normal adjustment, parallel rays from a distant object form an inverted real image at the common focal plane of objective (f₀) and eyepiece (f_e), so final image forms at infinity.",
+      "Step 2: Magnifying power m = β / α ≈ tanβ / tanα = (h / f_e) / (h / f₀) = f₀ / f_e (with negative sign for inverted image: m = -f₀/f_e).",
+      "Step 3: Advantages of Reflecting (Cassegrain) Telescope: (i) Complete freedom from chromatic aberration (mirrors don't disperse colours). (ii) Parabolic mirror removes spherical aberration and is easier/cheaper to support in large apertures."
+    ]
+  },
+  {
+    "id": "rep_12p_034",
+    "chapterName": "Wave Optics",
+    "questionText": "State Huygens' Principle. Using Huygens' wave theory, verify the Laws of Refraction (Snell's Law) for a plane wavefront moving from a rarer to a denser medium.",
+    "mathExpression": "sin i / sin r = v₁ / v₂ = n₂ / n₁",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "sin i / sin r = v₁/v₂ = n₂₁ (Snell's Law verified).",
+    "explanationSteps": [
+      "Step 1: Huygens' Principle: Every point on a wavefront acts as a source of secondary wavelets spreading at the speed of light; the common forward tangent envelope gives the new wavefront.",
+      "Step 2: Let plane wavefront AB hit boundary PP' at angle i. While edge B travels distance BC = v₁τ to reach C, wavelet from A travels distance AE = v₂τ in medium 2.",
+      "Step 3: Tangent CE gives refracted wavefront at angle r. In △ABC, sin i = BC/AC = v₁τ/AC; in △AEC, sin r = AE/AC = v₂τ/AC.",
+      "Step 4: Dividing gives sin i / sin r = v₁/v₂ = n₂/n₁ (Snell's Law)."
+    ]
+  },
+  {
+    "id": "rep_12p_035",
+    "chapterName": "Wave Optics",
+    "questionText": "In Young's Double Slit Experiment (YDSE), state the conditions for constructive and destructive interference in terms of path difference and phase difference. Write the formula for fringe width β.",
+    "mathExpression": "Δx = nλ (Bright) | Δx = (2n-1)λ/2 (Dark) | β = λD / d",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Constructive: Δx = nλ, φ = 2nπ; Destructive: Δx = (2n-1)λ/2, φ = (2n-1)π; Fringe width β = λD/d.",
+    "explanationSteps": [
+      "Step 1: Resultant intensity I = I₁ + I₂ + 2√(I₁I₂) cosφ (for I₁ = I₂ = I₀, I = 4I₀ cos²(φ/2)).",
+      "Step 2: Constructive interference (Maxima): cosφ = +1 ⇒ phase difference φ = 2nπ and path difference Δx = nλ (n = 0, 1, 2...).",
+      "Step 3: Destructive interference (Minima): cosφ = -1 ⇒ φ = (2n - 1)π and Δx = (2n - 1)λ/2 (n = 1, 2, 3...).",
+      "Step 4: Fringe width β = λD / d; all interference fringes have equal width and equal bright intensity."
+    ]
+  },
+  {
+    "id": "rep_12p_036",
+    "chapterName": "Wave Optics",
+    "questionText": "Explain diffraction of light due to a single slit of width a. Write the conditions for minima and secondary maxima, and derive the linear width of the central maximum.",
+    "mathExpression": "a sinθ = nλ (Minima) | W_central = 2λD / a",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Minima: a sinθ = nλ; Secondary maxima: a sinθ = (2n+1)λ/2; Central maximum width = 2λD/a.",
+    "explanationSteps": [
+      "Step 1: Central maximum occurs at θ = 0° where all wavelets from the slit arrive in phase.",
+      "Step 2: For nth minimum, dividing the slit into 2n equal zones causes pairwise destructive interference: a sinθ = nλ (n = ±1, ±2...).",
+      "Step 3: Secondary maxima occur at a sinθ = (2n + 1)λ/2 with rapidly decreasing intensity.",
+      "Step 4: Angular width of central maximum = 2θ₁ = 2λ/a, so linear width on a screen at distance D is W = 2λD / a."
+    ]
+  },
+  {
+    "id": "rep_12p_037",
+    "chapterName": "Wave Optics",
+    "questionText": "State three differences between Interference and Diffraction of light. What happens to YDSE fringe width if the apparatus is immersed in water?",
+    "mathExpression": "β' = β / n_water",
+    "years": [
+      2018,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Interference: 2 coherent sources, equal widths & bright intensities; Diffraction: 1 slit wavelets, central max is 2x wider & intensity falls sharply; β decreases by factor n in water.",
+    "explanationSteps": [
+      "Step 1: Interference occurs by superposition of waves from two separate coherent slits; Diffraction occurs by superposition of secondary wavelets from different parts of a single slit.",
+      "Step 2: In interference, all bright fringes have equal width and identical maximum intensity; in diffraction, the central bright band is twice as wide and intensity drops sharply for outer maxima.",
+      "Step 3: In water (refractive index n = 4/3), wavelength decreases to λ' = λ/n, so fringe width β' = β/n decreases."
+    ]
+  },
+  {
+    "id": "rep_12p_038",
+    "chapterName": "Dual Nature of Radiation and Matter",
+    "questionText": "Write Einstein's Photoelectric Equation and explain how it accounts for: (i) threshold frequency, (ii) instantaneous emission, and (iii) dependence of stopping potential on frequency.",
+    "mathExpression": "K_max = eV₀ = hν - φ₀ = h(ν - ν₀)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "eV₀ = hν - φ₀; emission needs ν > ν₀, happens instantaneously via 1-to-1 photon-electron collision, and V₀ increases linearly with ν.",
+    "explanationSteps": [
+      "Step 1: Einstein's Photoelectric Equation: K_max = eV₀ = hν - φ₀, where φ₀ = hν₀ is the metal's work function.",
+      "Step 2: Threshold frequency: Since K_max ≥ 0, emission is impossible if ν < ν₀ regardless of intensity.",
+      "Step 3: Instantaneous emission: Each electron absorbs one complete photon energy hν in a single elastic-like collision (~10⁻⁹ s).",
+      "Step 4: Stopping potential V₀ = (h/e)ν - φ₀/e increases linearly with frequency ν and is independent of intensity."
+    ]
+  },
+  {
+    "id": "rep_12p_039",
+    "chapterName": "Dual Nature of Radiation and Matter",
+    "questionText": "Write the de Broglie wavelength formula for a particle of mass m and charge q accelerated through a potential difference V. Compare the de Broglie wavelengths of a proton and an alpha particle accelerated through the same potential.",
+    "mathExpression": "λ = h / √(2mqV)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "λ = h / √(2mqV); λ_p / λ_α = 2√2 : 1.",
+    "explanationSteps": [
+      "Step 1: Kinetic energy K = qV = p²/(2m) ⇒ momentum p = √(2mqV).",
+      "Step 2: By de Broglie relation λ = h/p = h / √(2mqV).",
+      "Step 3: For alpha particle: m_α = 4m_p and q_α = 2q_p.",
+      "Step 4: Ratio λ_p / λ_α = √[(m_α·q_α)/(m_p·q_p)] = √(4 × 2) = √8 = 2√2 : 1."
+    ]
+  },
+  {
+    "id": "rep_12p_040",
+    "chapterName": "Dual Nature of Radiation and Matter",
+    "questionText": "The work function of caesium metal is 2.14 eV. When light of frequency 6 × 10¹⁴ Hz is incident on the surface, find (a) maximum kinetic energy of photoelectrons (in eV) and (b) stopping potential.",
+    "mathExpression": "K_max = hν - φ₀",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(a) K_max = 0.345 eV; (b) V₀ = 0.345 V.",
+    "explanationSteps": [
+      "Step 1: Incident photon energy E = hν = (6.63 × 10⁻³⁴ × 6 × 10¹⁴) J = 3.978 × 10⁻¹⁹ J.",
+      "Step 2: Convert to eV: E = (3.978 × 10⁻¹⁹) / (1.6 × 10⁻¹⁹) = 2.486 eV.",
+      "Step 3: K_max = E - φ₀ = 2.486 - 2.14 = 0.346 eV (≈ 0.345 eV).",
+      "Step 4: Stopping potential V₀ = K_max / e = 0.346 V."
+    ]
+  },
+  {
+    "id": "rep_12p_041",
+    "chapterName": "Atoms",
+    "questionText": "State Bohr's three postulates for the hydrogen atom. Derive the expression for the radius of the nth stationary orbit and total energy of an electron in the nth orbit.",
+    "mathExpression": "r_n ∝ n² | E_n = -13.6 / n² eV",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "L = nh/(2π); r_n = (ε₀h²n²)/(πme²) = 0.529n² Å; E_n = -13.6/n² eV.",
+    "explanationSteps": [
+      "Step 1: Postulates: (i) Electrons revolve in stable non-radiating orbits. (ii) Angular momentum is quantized: mvr = nh/(2π). (iii) Photon emitted/absorbed during transition: hν = E_i - E_f.",
+      "Step 2: Centripetal force = Electrostatic force: mv²/r = e²/(4πε₀r²). Combining with v = nh/(2πmr) yields r_n = (ε₀h²n²)/(πme²).",
+      "Step 3: Kinetic energy K = e²/(8πε₀r) and Potential energy U = -e²/(4πε₀r), so Total Energy E = K + U = -e²/(8πε₀r).",
+      "Step 4: Substituting r_n gives E_n = -me⁴ / (8ε₀²h²n²) = -13.6 / n² eV."
+    ]
+  },
+  {
+    "id": "rep_12p_042",
+    "chapterName": "Atoms",
+    "questionText": "Using Bohr's model, explain the spectral series of the hydrogen atom (Lyman, Balmer, Paschen). Calculate the shortest and longest wavelengths of the Balmer series (R = 1.097 × 10⁷ m⁻¹).",
+    "mathExpression": "1/λ = R(1/2² - 1/n²)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Shortest (n=∞): 364.6 nm; Longest (n=3): 656.3 nm (Visible region).",
+    "explanationSteps": [
+      "Step 1: Lyman series (n₁ = 1, UV), Balmer series (n₁ = 2, Visible), Paschen series (n₁ = 3, Infrared).",
+      "Step 2: Shortest wavelength of Balmer series (n₂ = ∞): 1/λ_min = R(1/4 - 0) ⇒ λ_min = 4/R = 4 / (1.097 × 10⁷) = 364.6 nm.",
+      "Step 3: Longest wavelength (H_α line, n₂ = 3): 1/λ_max = R(1/4 - 1/9) = 5R/36 ⇒ λ_max = 36/(5R) = 656.3 nm."
+    ]
+  },
+  {
+    "id": "rep_12p_043",
+    "chapterName": "Atoms",
+    "questionText": "The ground state energy of hydrogen atom is -13.6 eV. What are the kinetic and potential energies of the electron in this state? How much energy is required to excite it from n = 1 to n = 3?",
+    "mathExpression": "K = -E | U = 2E | ΔE = E₃ - E₁",
+    "years": [
+      2019,
+      2021,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "K = +13.6 eV; U = -27.2 eV; Excitation energy (n=1 to 3) = 12.09 eV.",
+    "explanationSteps": [
+      "Step 1: For a Bohr orbit, Kinetic Energy K = -E = +13.6 eV.",
+      "Step 2: Potential Energy U = 2E = 2(-13.6) = -27.2 eV.",
+      "Step 3: Energy in n = 3 state: E₃ = -13.6 / 3² = -1.51 eV. Required excitation energy ΔE = E₃ - E₁ = -1.51 - (-13.6) = 12.09 eV."
+    ]
+  },
+  {
+    "id": "rep_12p_044",
+    "chapterName": "Nuclei",
+    "questionText": "Draw the Binding Energy per nucleon (BE/A) versus Mass Number (A) curve. Use it to explain energy release in both nuclear fission and nuclear fusion.",
+    "mathExpression": "ΔE = Δm · c² (1 u = 931.5 MeV)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Peak BE/A ≈ 8.75 MeV at Fe-56; heavy nuclei split (fission) and light nuclei combine (fusion) to move toward higher BE/A, releasing huge energy.",
+    "explanationSteps": [
+      "Step 1: BE/A rises steeply for light nuclei (peaks at He-4, C-12, O-16), stays nearly constant (~8.0–8.75 MeV) for 30 < A < 170 with maximum 8.75 MeV at Fe-56, then drops gently to ~7.6 MeV at U-238.",
+      "Step 2: Nuclear Fission: A heavy nucleus (A > 200) splits into two intermediate-mass nuclei having higher BE/A, so the mass defect converts into huge released energy.",
+      "Step 3: Nuclear Fusion: Two very light nuclei (A < 10) fuse into a heavier nucleus with substantially higher BE/A, releasing enormous energy per nucleon."
+    ]
+  },
+  {
+    "id": "rep_12p_045",
+    "chapterName": "Nuclei",
+    "questionText": "Show that nuclear density is independent of the mass number A. State three characteristic properties of nuclear force.",
+    "mathExpression": "R = R₀A^(1/3) ⇒ ρ = 3m / (4πR₀³)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "ρ ≈ 2.3 × 10¹⁷ kg/m³ (independent of A); Nuclear force is strongest, short-range, charge-independent, and saturating.",
+    "explanationSteps": [
+      "Step 1: Nuclear radius R = R₀A^(1/3) (R₀ ≈ 1.2 × 10⁻¹⁵ m), so Volume V = (4/3)πR₀³A and Mass M = m·A.",
+      "Step 2: Density ρ = M/V = (m·A) / [(4/3)πR₀³A] = 3m / (4πR₀³) ≈ 2.3 × 10¹⁷ kg/m³, which is completely independent of A.",
+      "Step 3: Properties of Nuclear Force: (i) Strongest fundamental force in nature. (ii) Very short-range (acts within ~2–3 fm; becomes repulsive below 0.8 fm). (iii) Charge-independent (n-n, p-p, and n-p forces are equal)."
+    ]
+  },
+  {
+    "id": "rep_12p_046",
+    "chapterName": "Nuclei",
+    "questionText": "Define Mass Defect and Binding Energy of a nucleus. Differentiate between Isotopes, Isobars, and Isotones with one example each.",
+    "mathExpression": "Δm = [Z·m_p + (A - Z)·m_n] - M",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Δm = mass of constituent nucleons - actual nuclear mass; Isotopes (same Z), Isobars (same A), Isotones (same N = A - Z).",
+    "explanationSteps": [
+      "Step 1: Mass Defect (Δm): Difference between total mass of free protons and neutrons and the actual mass of the bound nucleus.",
+      "Step 2: Binding Energy: Energy equivalent to mass defect (E_b = Δm·c²) needed to separate all nucleons to infinity.",
+      "Step 3: Isotopes: Same Z, different A (¹H, ²H, ³H). Isobars: Same A, different Z (³H, ³He). Isotones: Same neutron number A - Z (¹⁹⁸Hg, ¹⁹⁷Au)."
+    ]
+  },
+  {
+    "id": "rep_12p_047",
+    "chapterName": "Semiconductor Electronics",
+    "questionText": "Explain the formation of the depletion layer and potential barrier in a p-n junction diode using the concepts of diffusion and drift.",
+    "mathExpression": "I_diffusion = I_drift (at equilibrium)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Majority carriers diffuse across junction leaving immobile ions (depletion layer); resulting E-field sets up potential barrier and opposing drift current until equilibrium.",
+    "explanationSteps": [
+      "Step 1: Diffusion: Due to concentration gradient, holes diffuse from p to n and electrons from n to p, recombining near the junction.",
+      "Step 2: Depletion Layer: Diffusion leaves uncovered immobile negative acceptor ions on the p-side and positive donor ions on the n-side—forming a carrier-free depletion region.",
+      "Step 3: Drift & Barrier Potential: These immobile ions build an electric field from n to p (potential barrier V_B ≈ 0.7 V for Si) that drives minority carriers in reverse (drift current) until I_drift = I_diffusion."
+    ]
+  },
+  {
+    "id": "rep_12p_048",
+    "chapterName": "Semiconductor Electronics",
+    "questionText": "Draw the circuit diagram of a Full-Wave Rectifier using two p-n junction diodes and a centre-tap transformer. Explain its working with input and output waveforms.",
+    "mathExpression": "f_output = 2 × f_input",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "D₁ conducts in positive half-cycle and D₂ in negative half-cycle, yielding unidirectional pulsating DC across R_L during both halves.",
+    "explanationSteps": [
+      "Step 1: Principle: A p-n junction diode conducts heavily in forward bias and blocks current in reverse bias.",
+      "Step 2: During the positive half-cycle of AC, end A is positive and B is negative w.r.t. centre tap C: diode D₁ is forward biased (conducts) and D₂ is reverse biased (blocks), sending current through R_L.",
+      "Step 3: During the negative half-cycle, end B becomes positive and A negative: D₂ conducts while D₁ blocks, sending current through R_L in the exact same direction.",
+      "Step 4: Thus, unidirectional pulsating DC is obtained across both half-cycles (output ripple frequency = 2f), smoothed using a shunt capacitor filter."
+    ]
+  },
+  {
+    "id": "rep_12p_049",
+    "chapterName": "Semiconductor Electronics",
+    "questionText": "Distinguish between Intrinsic and Extrinsic (n-type and p-type) semiconductors. Draw their energy band diagrams at T > 0 K.",
+    "mathExpression": "Intrinsic: n_e = n_h | n-type: n_e >> n_h | p-type: n_h >> n_e",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Intrinsic = pure Si/Ge (n_e = n_h); n-type = pentavalent doped (P/As, donor level below E_C); p-type = trivalent doped (B/Al, acceptor level above E_V).",
+    "explanationSteps": [
+      "Step 1: Intrinsic Semiconductor: Pure Si or Ge crystal with n_e = n_h = n_i and low conductivity at room temperature.",
+      "Step 2: n-type Extrinsic: Doped with pentavalent Group 15 donors (P, As, Sb); electrons are majority carriers (n_e >> n_h); donor energy level lies just below the conduction band (E_C).",
+      "Step 3: p-type Extrinsic: Doped with trivalent Group 13 acceptors (B, Al, In); holes are majority carriers (n_h >> n_e); acceptor energy level lies just above the valence band (E_V)."
+    ]
+  },
+  {
+    "id": "rep_12p_050",
+    "chapterName": "Semiconductor Electronics",
+    "questionText": "Explain the V-I characteristics of a p-n junction diode under Forward Bias and Reverse Bias. Define knee (threshold) voltage and breakdown voltage.",
+    "mathExpression": "Si: V_knee ≈ 0.7 V | Ge: V_knee ≈ 0.3 V",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Forward bias narrows depletion layer (mA current after knee voltage ~0.7 V); Reverse bias widens depletion layer (µA leakage until breakdown voltage).",
+    "explanationSteps": [
+      "Step 1: Forward Bias (p to +, n to -): Applied voltage opposes barrier potential, narrowing the depletion width; beyond knee/threshold voltage (~0.7 V for Si, ~0.3 V for Ge), current rises sharply in mA.",
+      "Step 2: Reverse Bias (p to -, n to +): Applied voltage aids barrier potential, widening the depletion layer; only tiny minority-carrier drift current (µA) flows.",
+      "Step 3: Breakdown Voltage: Critical high reverse voltage at which reverse current surges abruptly due to covalent bond breakdown."
+    ]
+  }
+]
