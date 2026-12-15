@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "rep_9m_001",
+    "chapterName": "Number Systems",
+    "questionText": "Express 0.2353535... (i.e., 0.23̄5̄) in the form p/q, where p and q are integers and q ≠ 0.",
+    "mathExpression": "x = 0.23535... ⇒ 1000x - 10x = 233",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "233 / 990",
+    "explanationSteps": [
+      "Step 1: Let x = 0.2353535... Multiply by 10 to shift the non-repeating digit '2' left of the decimal: 10x = 2.353535... (Eq. 1).",
+      "Step 2: Since 2 digits (35) repeat, multiply Eq. 1 by 100: 1000x = 235.353535... (Eq. 2).",
+      "Step 3: Subtract Eq. 1 from Eq. 2: 990x = 235 - 2 = 233 ⇒ x = 233 / 990."
+    ]
+  },
+  {
+    "id": "rep_9m_002",
+    "chapterName": "Number Systems",
+    "questionText": "If x = 3 + 2√2, find the value of (i) x + 1/x and (ii) x² + 1/x².",
+    "mathExpression": "1/x = 3 - 2√2 | (x + 1/x)² = x² + 1/x² + 2",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 6; (ii) 34.",
+    "explanationSteps": [
+      "Step 1: Rationalise 1/x = 1/(3 + 2√2) × (3 - 2√2)/(3 - 2√2) = (3 - 2√2) / (9 - 8) = 3 - 2√2.",
+      "Step 2: Add x and 1/x: x + 1/x = (3 + 2√2) + (3 - 2√2) = 6.",
+      "Step 3: Square both sides: x² + 1/x² + 2 = 6² = 36 ⇒ x² + 1/x² = 36 - 2 = 34."
+    ]
+  },
+  {
+    "id": "rep_9m_003",
+    "chapterName": "Number Systems",
+    "questionText": "Find the values of rational numbers a and b if: (5 + 2√3) / (7 + 4√3) = a - b√3.",
+    "mathExpression": "Multiply numerator & denominator by conjugate (7 - 4√3)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "a = 11, b = 6.",
+    "explanationSteps": [
+      "Step 1: Rationalise LHS: [(5 + 2√3)(7 - 4√3)] / [(7 + 4√3)(7 - 4√3)].",
+      "Step 2: Denominator = 7² - (4√3)² = 49 - 48 = 1.",
+      "Step 3: Numerator = 35 - 20√3 + 14√3 - 24 = 11 - 6√3.",
+      "Step 4: Comparing 11 - 6√3 = a - b√3 gives a = 11 and b = 6."
+    ]
+  },
+  {
+    "id": "rep_9m_004",
+    "chapterName": "Number Systems",
+    "questionText": "Simplify using laws of exponents: (i) (125)^(-1/3) × (81)^(3/4), and (ii) (256)^(0.16) × (256)^(0.09).",
+    "mathExpression": "a^m × a^n = a^(m+n) | (a^m)^n = a^(mn)",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 27 / 5 (or 5.4); (ii) 4.",
+    "explanationSteps": [
+      "Step 1: (i) 125^(-1/3) = (5³)^(-1/3) = 5⁻¹ = 1/5; 81^(3/4) = (3⁴)^(3/4) = 3³ = 27 ⇒ Product = 27/5.",
+      "Step 2: (ii) Add exponents: (256)^(0.16 + 0.09) = (256)^(0.25) = (256)^(1/4).",
+      "Step 3: Write 256 = 4⁴ ⇒ (4⁴)^(1/4) = 4."
+    ]
+  },
+  {
+    "id": "rep_9m_005",
+    "chapterName": "Number Systems",
+    "questionText": "Represent √5 (or √9.3) geometrically on the number line and write three irrational numbers between 5/7 and 9/11.",
+    "mathExpression": "5/7 = 0.714285... | 9/11 = 0.818181...",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Use right triangle with base 2 and height 1 (hypotenuse √(2²+1²) = √5); e.g., 0.720720072..., 0.750750075..., 0.801800180001...",
+    "explanationSteps": [
+      "Step 1: To plot √5: Mark OA = 2 units on number line, draw perpendicular AB = 1 unit at A; by Pythagoras theorem OB = √(2² + 1²) = √5.",
+      "Step 2: With centre O and radius OB, draw an arc cutting the number line at P; point P represents √5.",
+      "Step 3: 5/7 = 0.714285... and 9/11 = 0.818181...; three non-terminating non-repeating irrationals between them are 0.720720072..., 0.750750075..., and 0.801800180001..."
+    ]
+  },
+  {
+    "id": "rep_9m_006",
+    "chapterName": "Polynomials",
+    "questionText": "Factorise the cubic polynomial using the Factor Theorem: p(x) = x³ - 23x² + 142x - 120.",
+    "mathExpression": "p(1) = 0 ⇒ (x - 1) is a factor",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(x - 1)(x - 10)(x - 12)",
+    "explanationSteps": [
+      "Step 1: Test x = 1: p(1) = 1 - 23 + 142 - 120 = 0 ⇒ By Factor Theorem, (x - 1) is a factor.",
+      "Step 2: Divide p(x) by (x - 1) (or group terms): x³ - x² - 22x² + 22x + 120x - 120 = (x - 1)(x² - 22x + 120).",
+      "Step 3: Split middle term of quadratic: x² - 12x - 10x + 120 = (x - 10)(x - 12).",
+      "Step 4: Complete factorisation: (x - 1)(x - 10)(x - 12)."
+    ]
+  },
+  {
+    "id": "rep_9m_007",
+    "chapterName": "Polynomials",
+    "questionText": "Verify the algebraic identity: x³ + y³ + z³ - 3xyz = ½(x + y + z)[(x - y)² + (y - z)² + (z - x)²]. Hence show that if x + y + z = 0, then x³ + y³ + z³ = 3xyz.",
+    "mathExpression": "x + y + z = 0 ⇒ x³ + y³ + z³ = 3xyz",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Verified; when x + y + z = 0, RHS = 0 ⇒ x³ + y³ + z³ = 3xyz.",
+    "explanationSteps": [
+      "Step 1: Expand the bracket on RHS: (x - y)² + (y - z)² + (z - x)² = (x² - 2xy + y²) + (y² - 2yz + z²) + (z² - 2zx + x²).",
+      "Step 2: Combine like terms: 2(x² + y² + z² - xy - yz - zx).",
+      "Step 3: Multiply by ½(x + y + z): (x + y + z)(x² + y² + z² - xy - yz - zx) = x³ + y³ + z³ - 3xyz = LHS.",
+      "Step 4: Put x + y + z = 0 ⇒ x³ + y³ + z³ - 3xyz = 0 ⇒ x³ + y³ + z³ = 3xyz."
+    ]
+  },
+  {
+    "id": "rep_9m_008",
+    "chapterName": "Polynomials",
+    "questionText": "Without actually calculating the cubes, find the value of: (i) (-12)³ + (7)³ + (5)³, and (ii) (28)³ + (-15)³ + (-13)³.",
+    "mathExpression": "If a + b + c = 0, then a³ + b³ + c³ = 3abc",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) -1,260; (ii) 16,380.",
+    "explanationSteps": [
+      "Step 1: Identity: If a + b + c = 0, then a³ + b³ + c³ = 3abc.",
+      "Step 2: (i) Check sum: -12 + 7 + 5 = 0 ⇒ Value = 3(-12)(7)(5) = -1,260.",
+      "Step 3: (ii) Check sum: 28 + (-15) + (-13) = 0 ⇒ Value = 3(28)(-15)(-13) = +16,380."
+    ]
+  },
+  {
+    "id": "rep_9m_009",
+    "chapterName": "Polynomials",
+    "questionText": "Factorise: (i) 27x³ + y³ + z³ - 9xyz, and (ii) 4x² + 9y² + 16z² + 12xy - 24yz - 16xz.",
+    "mathExpression": "a³+b³+c³-3abc | (a+b+c)²",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) (3x + y + z)(9x² + y² + z² - 3xy - yz - 3zx); (ii) (2x + 3y - 4z)².",
+    "explanationSteps": [
+      "Step 1: (i) Rewrite as (3x)³ + y³ + z³ - 3(3x)(y)(z).",
+      "Step 2: Apply a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ⇒ (3x + y + z)(9x² + y² + z² - 3xy - yz - 3zx).",
+      "Step 3: (ii) Notice negative terms (-24yz and -16xz) share 'z', so z-term is negative: (2x)² + (3y)² + (-4z)² + 2(2x)(3y) + 2(3y)(-4z) + 2(-4z)(2x) = (2x + 3y - 4z)²."
+    ]
+  },
+  {
+    "id": "rep_9m_010",
+    "chapterName": "Polynomials",
+    "questionText": "If both (x - 2) and (x - ½) are factors of px² + 5x + r, show that p = r.",
+    "mathExpression": "f(2) = 0 and f(1/2) = 0",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "p = r (Proved, both equal -2).",
+    "explanationSteps": [
+      "Step 1: Let f(x) = px² + 5x + r. Since (x - 2) is a factor, f(2) = 0 ⇒ 4p + 10 + r = 0 (Eq. 1).",
+      "Step 2: Since (x - 1/2) is a factor, f(1/2) = 0 ⇒ p/4 + 5/2 + r = 0. Multiply by 4: p + 10 + 4r = 0 (Eq. 2).",
+      "Step 3: Subtract Eq. 2 from Eq. 1: (4p - p) + (r - 4r) = 0 ⇒ 3p - 3r = 0 ⇒ p = r (Proved)."
+    ]
+  },
+  {
+    "id": "rep_9m_011",
+    "chapterName": "Polynomials",
+    "questionText": "Evaluate using suitable algebraic identities: (i) (99)³, and (ii) 103 × 107.",
+    "mathExpression": "(a - b)³ = a³ - b³ - 3ab(a - b) | (x + a)(x + b) = x² + (a+b)x + ab",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) 970,299; (ii) 11,021.",
+    "explanationSteps": [
+      "Step 1: (i) (99)³ = (100 - 1)³ = 100³ - 1³ - 3(100)(1)(100 - 1) = 10,00,000 - 1 - 29,700 = 9,70,299.",
+      "Step 2: (ii) 103 × 107 = (100 + 3)(100 + 7) = 100² + (3 + 7)(100) + (3 × 7).",
+      "Step 3: Simplify: 10,000 + 1,000 + 21 = 11,021."
+    ]
+  },
+  {
+    "id": "rep_9m_012",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Plot the points A(-2, 4), B(3, -1), C(-1, 0), D(1, 2), and E(-3, -5) and identify the quadrant or axis on which each point lies. Also write the abscissa and ordinate of A and B.",
+    "mathExpression": "Q I (+,+) | Q II (-,+) | Q III (-,-) | Q IV (+,-)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "A(-2,4): Q II; B(3,-1): Q IV; C(-1,0): Negative x-axis; D(1,2): Q I; E(-3,-5): Q III.",
+    "explanationSteps": [
+      "Step 1: Quadrant signs: Q I (+, +), Q II (-, +), Q III (-, -), Q IV (+, -); y = 0 lies on x-axis, x = 0 lies on y-axis.",
+      "Step 2: Classify: A(-2, 4) → Q II; B(3, -1) → Q IV; C(-1, 0) → Negative x-axis; D(1, 2) → Q I; E(-3, -5) → Q III.",
+      "Step 3: Abscissa = x-coordinate, Ordinate = y-coordinate → For A: abscissa = -2, ordinate = 4; For B: abscissa = 3, ordinate = -1."
+    ]
+  },
+  {
+    "id": "rep_9m_013",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Three vertices of a rectangle ABCD are A(3, 1), B(-3, 1), and C(-3, 3). Plot these points on a Cartesian plane, find the coordinates of the fourth vertex D, and calculate the area of rectangle ABCD.",
+    "mathExpression": "Length AB = |3 - (-3)| = 6 | Breadth BC = |3 - 1| = 2",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "D = (3, 3); Area = 12 sq. units.",
+    "explanationSteps": [
+      "Step 1: Side AB lies along y = 1 from x = -3 to x = 3 (Length = 6 units). Side BC runs vertically along x = -3 from y = 1 to y = 3 (Breadth = 2 units).",
+      "Step 2: To complete rectangle ABCD, vertex D must share A's x-coordinate (3) and C's y-coordinate (3) ⇒ D = (3, 3).",
+      "Step 3: Area of rectangle ABCD = Length × Breadth = 6 × 2 = 12 sq. units."
+    ]
+  },
+  {
+    "id": "rep_9m_014",
+    "chapterName": "Coordinate Geometry",
+    "questionText": "Find the mirror image of point P(-4, 6) in (i) the x-axis and (ii) the y-axis, and find its perpendicular distance from both axes.",
+    "mathExpression": "Image in x-axis: (x, -y) | Image in y-axis: (-x, y)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) (-4, -6), (ii) (4, 6); Distance from x-axis = 6 units, from y-axis = 4 units.",
+    "explanationSteps": [
+      "Step 1: Reflection across x-axis flips sign of y only: (-4, 6) → (-4, -6).",
+      "Step 2: Reflection across y-axis flips sign of x only: (-4, 6) → (4, 6).",
+      "Step 3: Perpendicular distance from x-axis = |y| = 6 units; perpendicular distance from y-axis = |x| = 4 units."
+    ]
+  },
+  {
+    "id": "rep_9m_015",
+    "chapterName": "Linear Equations in Two Variables",
+    "questionText": "Write four distinct solutions of the linear equation 2x + y = 7. Find the value of k if x = 2, y = 1 is a solution of 2x + 3y = k.",
+    "mathExpression": "ax + by + c = 0 has infinitely many solutions",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Solutions: (0, 7), (1, 5), (2, 3), (3, 1); k = 7.",
+    "explanationSteps": [
+      "Step 1: Rewrite 2x + y = 7 as y = 7 - 2x.",
+      "Step 2: Choose four values of x: x = 0 ⇒ y = 7; x = 1 ⇒ y = 5; x = 2 ⇒ y = 3; x = 3 ⇒ y = 1 ⇒ (0,7), (1,5), (2,3), (3,1).",
+      "Step 3: Substitute x = 2, y = 1 into 2x + 3y = k: 2(2) + 3(1) = k ⇒ 4 + 3 = k ⇒ k = 7."
+    ]
+  },
+  {
+    "id": "rep_9m_016",
+    "chapterName": "Linear Equations in Two Variables",
+    "questionText": "The taxi fare in a city is ₹8 for the first kilometre and ₹5 per km for the subsequent distance. Taking total distance covered as x km and total fare as ₹y, write a linear equation for this information and find the fare for 12 km.",
+    "mathExpression": "y = 8 + 5(x - 1) ⇒ 5x - y + 3 = 0",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Equation: y = 5x + 3 (or 5x - y + 3 = 0); Fare for 12 km = ₹63.",
+    "explanationSteps": [
+      "Step 1: Fare for 1st km = ₹8; remaining distance = (x - 1) km charged at ₹5/km.",
+      "Step 2: Total fare y = 8 + 5(x - 1) = 8 + 5x - 5 = 5x + 3 (in standard form: 5x - y + 3 = 0).",
+      "Step 3: For x = 12 km: y = 5(12) + 3 = 60 + 3 = ₹63."
+    ]
+  },
+  {
+    "id": "rep_9m_017",
+    "chapterName": "Linear Equations in Two Variables",
+    "questionText": "If the temperature relation between Fahrenheit and Celsius is F = (9/5)C + 32: (i) If temperature is 30°C, find F; (ii) Is there a temperature numerically identical in both °F and °C? Find it.",
+    "mathExpression": "F = (9/5)C + 32 | Put F = C = x",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) 86°F; (ii) Yes, -40° (-40°C = -40°F).",
+    "explanationSteps": [
+      "Step 1: (i) Put C = 30: F = (9/5)(30) + 32 = 54 + 32 = 86°F.",
+      "Step 2: (ii) Set F = C = x: x = (9/5)x + 32 ⇒ x - (9/5)x = 32 ⇒ (-4/5)x = 32.",
+      "Step 3: Solve: x = 32 × (-5/4) = -40. Thus -40°C = -40°F."
+    ]
+  },
+  {
+    "id": "rep_9m_018",
+    "chapterName": "Introduction to Euclid's Geometry",
+    "questionText": "If a point C lies between two points A and B such that AC = BC, prove that AC = ½AB using Euclid's axioms. Also state Euclid's Fifth Postulate.",
+    "mathExpression": "AC + AC = AB ⇒ 2AC = AB ⇒ AC = ½AB",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "AC = ½AB (Proved via Axiom 2 & Axiom 7); Fifth Postulate: if interior angles on same side sum to < 180°, the two lines meet on that side.",
+    "explanationSteps": [
+      "Step 1: Given AC = BC. Add AC to both sides (Euclid's Axiom 2: equals added to equals give equals): AC + AC = BC + AC.",
+      "Step 2: Since C lies between A and B, BC + AC coincides with AB (Axiom 4: things coinciding with one another are equal) ⇒ 2AC = AB.",
+      "Step 3: Divide by 2 (Axiom 7: halves of equals are equal) ⇒ AC = ½AB. Fifth Postulate: If a straight line falling on two straight lines makes interior angles on the same side less than two right angles (180°), the two lines meet on that side if extended."
+    ]
+  },
+  {
+    "id": "rep_9m_019",
+    "chapterName": "Introduction to Euclid's Geometry",
+    "questionText": "In a line segment AD, if AC = BD, then prove that AB = CD using Euclid's axioms. Differentiate between Axioms and Postulates.",
+    "mathExpression": "AC - BC = BD - BC ⇒ AB = CD",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "AB = CD (Proved using Axiom 3: equals subtracted from equals leave equals); Axioms apply across all mathematics, Postulates are specific to geometry.",
+    "explanationSteps": [
+      "Step 1: Given AC = BD, with points A, B, C, D in order on a line.",
+      "Step 2: Subtract common segment BC from both sides (Euclid's Axiom 3: if equals are subtracted from equals, remainders are equal): AC - BC = BD - BC.",
+      "Step 3: Since AC - BC = AB and BD - BC = CD, we obtain AB = CD. Axioms are universal mathematical truths; Postulates are assumptions specific to geometry."
+    ]
+  },
+  {
+    "id": "rep_9m_020",
+    "chapterName": "Lines and Angles",
+    "questionText": "Prove the Vertically Opposite Angles Theorem: If two lines intersect each other, then the vertically opposite angles are equal.",
+    "mathExpression": "∠AOC = ∠BOD and ∠AOD = ∠BOC",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Proved using Linear Pair Axiom (both adjacent pairs sum to 180°).",
+    "explanationSteps": [
+      "Step 1: Let lines AB and CD intersect at O forming angles ∠AOC, ∠BOC, ∠BOD, ∠AOD.",
+      "Step 2: Ray OA stands on line CD ⇒ ∠AOC + ∠AOD = 180° (Linear Pair Axiom, Eq. 1).",
+      "Step 3: Ray OD stands on line AB ⇒ ∠AOD + ∠BOD = 180° (Linear Pair Axiom, Eq. 2).",
+      "Step 4: Equating Eq. 1 and Eq. 2: ∠AOC + ∠AOD = ∠AOD + ∠BOD ⇒ ∠AOC = ∠BOD (similarly ∠AOD = ∠BOC)."
+    ]
+  },
+  {
+    "id": "rep_9m_021",
+    "chapterName": "Lines and Angles",
+    "questionText": "Ray OR is perpendicular to line PQ, and ray OS lies between rays OP and OR. Prove that ∠ROS = ½(∠QOS - ∠POS).",
+    "mathExpression": "∠ROS = ½(∠QOS - ∠POS)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠ROS = ½(∠QOS - ∠POS) (Proved).",
+    "explanationSteps": [
+      "Step 1: Given OR ⊥ PQ ⇒ ∠POR = ∠QOR = 90°.",
+      "Step 2: From figure: ∠POS = ∠POR - ∠ROS = 90° - ∠ROS (Eq. 1).",
+      "Step 3: Also ∠QOS = ∠QOR + ∠ROS = 90° + ∠ROS (Eq. 2).",
+      "Step 4: Subtract Eq. 1 from Eq. 2: ∠QOS - ∠POS = (90° + ∠ROS) - (90° - ∠ROS) = 2∠ROS ⇒ ∠ROS = ½(∠QOS - ∠POS)."
+    ]
+  },
+  {
+    "id": "rep_9m_022",
+    "chapterName": "Lines and Angles",
+    "questionText": "If PQ || ST, ∠PQR = 110° and ∠RST = 130°, find ∠QRS (draw a parallel construction line through R).",
+    "mathExpression": "Co-interior angles sum to 180°",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠QRS = 60°.",
+    "explanationSteps": [
+      "Step 1: Draw a line XY parallel to ST (and hence parallel to PQ) passing through R.",
+      "Step 2: Since PQ || RX, co-interior angles sum to 180°: ∠PQR + ∠QRX = 180° ⇒ ∠QRX = 180° - 110° = 70°.",
+      "Step 3: Since ST || RY: ∠RST + ∠SRY = 180° ⇒ ∠SRY = 180° - 130° = 50°.",
+      "Step 4: Since XY is a straight line: ∠QRX + ∠QRS + ∠SRY = 180° ⇒ 70° + ∠QRS + 50° = 180° ⇒ ∠QRS = 60°."
+    ]
+  },
+  {
+    "id": "rep_9m_023",
+    "chapterName": "Lines and Angles",
+    "questionText": "If AB || CD, CD || EF and y : z = 3 : 7 (where x and y are co-interior angles between AB and CD, and x = z alternate interior), find the values of x, y, and z.",
+    "mathExpression": "x + y = 180° and x = z ⇒ y + z = 180°",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "x = 126°, y = 54°, z = 126°.",
+    "explanationSteps": [
+      "Step 1: Since AB || CD and CD || EF ⇒ AB || EF, so alternate interior angles x = z.",
+      "Step 2: Co-interior angles x + y = 180° ⇒ z + y = 180°.",
+      "Step 3: Let y = 3k, z = 7k ⇒ 3k + 7k = 180° ⇒ 10k = 180° ⇒ k = 18°.",
+      "Step 4: Thus y = 54°, z = 126°, and x = z = 126°."
+    ]
+  },
+  {
+    "id": "rep_9m_024",
+    "chapterName": "Triangles",
+    "questionText": "Prove that angles opposite to equal sides of an isosceles triangle are equal (Theorem 7.2).",
+    "mathExpression": "AB = AC ⇒ ∠B = ∠C (by SAS congruence)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠B = ∠C (Proved via angle bisector AD and SAS congruence).",
+    "explanationSteps": [
+      "Step 1: Given △ABC with AB = AC. Construction: Draw bisector AD of ∠A meeting BC at D.",
+      "Step 2: In △ABD and △ACD: AB = AC (given), ∠BAD = ∠CAD (by construction), AD = AD (common side).",
+      "Step 3: By SAS congruence criterion, △ABD ≅ △ACD.",
+      "Step 4: By CPCT (Corresponding Parts of Congruent Triangles), ∠ABD = ∠ACD, i.e., ∠B = ∠C."
+    ]
+  },
+  {
+    "id": "rep_9m_025",
+    "chapterName": "Triangles",
+    "questionText": "In right triangle ABC, right-angled at C, M is the midpoint of hypotenuse AB. C is joined to M and produced to a point D such that DM = CM. Point D is joined to B. Show that: (i) △AMC ≅ △BMD, (ii) ∠DBC is a right angle, (iii) △DBC ≅ △ACB, (iv) CM = ½AB.",
+    "mathExpression": "Median to hypotenuse = ½ × Hypotenuse",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "All four parts proved using SAS congruence, parallel alternate angles, and CPCT.",
+    "explanationSteps": [
+      "Step 1: (i) In △AMC & △BMD: AM = BM (midpoint), ∠AMC = ∠BMD (vert. opp.), CM = DM (given) ⇒ △AMC ≅ △BMD (SAS).",
+      "Step 2: (ii) By CPCT, ∠ACM = ∠BDM (alternate angles) ⇒ DB || AC ⇒ co-interior ∠DBC + ∠ACB = 180° ⇒ ∠DBC = 180° - 90° = 90°.",
+      "Step 3: (iii) In △DBC & △ACB: DB = AC (CPCT), ∠DBC = ∠ACB = 90°, BC = CB (common) ⇒ △DBC ≅ △ACB (SAS).",
+      "Step 4: (iv) By CPCT, DC = AB ⇒ 2CM = AB ⇒ CM = ½AB."
+    ]
+  },
+  {
+    "id": "rep_9m_026",
+    "chapterName": "Triangles",
+    "questionText": "Two sides AB and BC and median AM of one triangle ABC are respectively equal to sides PQ and QR and median PN of △PQR. Show that: (i) △ABM ≅ △PQN, and (ii) △ABC ≅ △PQR.",
+    "mathExpression": "BM = ½BC = ½QR = QN",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) SSS congruence; (ii) SAS congruence (Proved).",
+    "explanationSteps": [
+      "Step 1: Since AM and PN are medians, BM = ½BC and QN = ½QR. Given BC = QR ⇒ BM = QN.",
+      "Step 2: (i) In △ABM & △PQN: AB = PQ (given), BM = QN (proved), AM = PN (given) ⇒ △ABM ≅ △PQN (SSS).",
+      "Step 3: By CPCT, ∠B = ∠Q.",
+      "Step 4: (ii) In △ABC & △PQR: AB = PQ, ∠B = ∠Q, BC = QR ⇒ △ABC ≅ △PQR (SAS)."
+    ]
+  },
+  {
+    "id": "rep_9m_027",
+    "chapterName": "Triangles",
+    "questionText": "△ABC is an isosceles triangle in which AB = AC. Side BA is produced to D such that AD = AB. Show that ∠BCD is a right angle (90°).",
+    "mathExpression": "∠ACB + ∠ACD = 90°",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠BCD = 90° (Proved via isosceles triangle angle properties).",
+    "explanationSteps": [
+      "Step 1: In △ABC, AB = AC ⇒ ∠ABC = ∠ACB = x.",
+      "Step 2: Given AD = AB and AB = AC ⇒ AD = AC ⇒ In △ACD, ∠ADC = ∠ACD = y.",
+      "Step 3: In △BCD, angle sum property gives: ∠B + (∠ACB + ∠ACD) + ∠D = 180° ⇒ x + (x + y) + y = 180° ⇒ 2(x + y) = 180°.",
+      "Step 4: Hence x + y = 90° ⇒ ∠BCD = 90°."
+    ]
+  },
+  {
+    "id": "rep_9m_028",
+    "chapterName": "Triangles",
+    "questionText": "BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that triangle ABC is isosceles.",
+    "mathExpression": "△BEC ≅ △CFB (RHS) ⇒ ∠B = ∠C ⇒ AB = AC",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "AB = AC, so △ABC is isosceles (Proved).",
+    "explanationSteps": [
+      "Step 1: In right triangles △BEC and △CFB: ∠BEC = ∠CFB = 90° (altitudes).",
+      "Step 2: Hypotenuse BC = CB (common) and side BE = CF (given equal altitudes).",
+      "Step 3: By RHS congruence criterion, △BEC ≅ △CFB ⇒ By CPCT, ∠BCE = ∠CBF, i.e., ∠C = ∠B.",
+      "Step 4: Sides opposite to equal angles are equal ⇒ AB = AC, proving △ABC is isosceles."
+    ]
+  },
+  {
+    "id": "rep_9m_029",
+    "chapterName": "Quadrilaterals",
+    "questionText": "State and prove the Mid-Point Theorem: The line segment joining the mid-points of two sides of a triangle is parallel to the third side and equal to half of it.",
+    "mathExpression": "EF || BC and EF = ½BC",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "EF || BC and EF = ½BC (Proved via construction CD || BA and parallelogram BCDF).",
+    "explanationSteps": [
+      "Step 1: Given E and F are midpoints of AB and AC of △ABC. Construction: Draw line through C parallel to BA meeting extended EF at D.",
+      "Step 2: In △AEF & △CDF: AF = CF (midpoint), ∠AFE = ∠CFD (vert. opp.), ∠EAF = ∠DCF (alternate angles) ⇒ △AEF ≅ △CDF (ASA).",
+      "Step 3: By CPCT: EF = DF and AE = CD. Since AE = BE, BE = CD and BE || CD ⇒ BCDF is a parallelogram.",
+      "Step 4: Therefore ED || BC (so EF || BC) and ED = BC ⇒ 2EF = BC ⇒ EF = ½BC."
+    ]
+  },
+  {
+    "id": "rep_9m_030",
+    "chapterName": "Quadrilaterals",
+    "questionText": "ABCD is a quadrilateral in which P, Q, R, and S are midpoints of sides AB, BC, CD, and DA respectively. Show that PQRS is a parallelogram. What special figure is PQRS if ABCD is a rectangle?",
+    "mathExpression": "SR || AC & SR = ½AC | PQ || AC & PQ = ½AC",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "PQRS is a parallelogram (by Mid-Point Theorem on diagonal AC); if ABCD is a rectangle, PQRS is a Rhombus.",
+    "explanationSteps": [
+      "Step 1: Join diagonal AC. In △DAC, S and R are midpoints of DA and DC ⇒ by Mid-Point Theorem, SR || AC and SR = ½AC.",
+      "Step 2: In △BAC, P and Q are midpoints of BA and BC ⇒ PQ || AC and PQ = ½AC.",
+      "Step 3: Combining both: PQ || SR and PQ = SR ⇒ one pair of opposite sides is equal and parallel ⇒ PQRS is a parallelogram.",
+      "Step 4: If ABCD is a rectangle, diagonals AC = BD ⇒ adjacent sides PQ = ½AC = ½BD = QR, making PQRS a Rhombus."
+    ]
+  },
+  {
+    "id": "rep_9m_031",
+    "chapterName": "Quadrilaterals",
+    "questionText": "Show that the diagonals of a rhombus are perpendicular to each other, and prove that if the diagonals of a parallelogram are equal, then it is a rectangle.",
+    "mathExpression": "Rhombus: AC ⊥ BD | Parallelogram with AC = BD ⇒ Rectangle",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Proved via SSS congruence for both theorems.",
+    "explanationSteps": [
+      "Step 1: Rhombus ABCD (diagonals bisect at O): In △AOB & △COB: AB = CB (rhombus), AO = CO (bisected), BO = BO (common) ⇒ △AOB ≅ △COB (SSS) ⇒ ∠AOB = ∠COB.",
+      "Step 2: Since ∠AOB + ∠COB = 180° (linear pair), ∠AOB = 90° ⇒ AC ⊥ BD.",
+      "Step 3: Parallelogram ABCD with AC = BD: In △ABC & △BAD: AB = BA, BC = AD, AC = BD ⇒ △ABC ≅ △BAD (SSS) ⇒ ∠ABC = ∠BAD.",
+      "Step 4: Since co-interior ∠ABC + ∠BAD = 180°, ∠ABC = 90° ⇒ ABCD is a rectangle."
+    ]
+  },
+  {
+    "id": "rep_9m_032",
+    "chapterName": "Quadrilaterals",
+    "questionText": "The angles of a quadrilateral are in the ratio 3 : 5 : 9 : 13. Find all four angles of the quadrilateral.",
+    "mathExpression": "3x + 5x + 9x + 13x = 360°",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "36°, 60°, 108°, 156°.",
+    "explanationSteps": [
+      "Step 1: Let the angles be 3x, 5x, 9x, and 13x. Sum of interior angles of a quadrilateral = 360°.",
+      "Step 2: 3x + 5x + 9x + 13x = 360° ⇒ 30x = 360° ⇒ x = 12°.",
+      "Step 3: The four angles are 3(12) = 36°, 5(12) = 60°, 9(12) = 108°, and 13(12) = 156°."
+    ]
+  },
+  {
+    "id": "rep_9m_033",
+    "chapterName": "Quadrilaterals",
+    "questionText": "Diagonal AC of a parallelogram ABCD bisects ∠A. Show that: (i) it bisects ∠C also, and (ii) ABCD is a rhombus.",
+    "mathExpression": "∠1 = ∠2, ∠1 = ∠3, ∠2 = ∠4 (alt. int.) ⇒ ∠3 = ∠4",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) ∠DCA = ∠BCA; (ii) AB = BC = CD = DA (Rhombus, Proved).",
+    "explanationSteps": [
+      "Step 1: Let ∠DAC = ∠1, ∠BAC = ∠2, ∠BCA = ∠3, ∠DCA = ∠4. Given ∠1 = ∠2.",
+      "Step 2: Since AB || CD, ∠2 = ∠4 (alt. int.); since AD || BC, ∠1 = ∠3 (alt. int.).",
+      "Step 3: Since ∠1 = ∠2, we get ∠3 = ∠4 ⇒ AC bisects ∠C.",
+      "Step 4: Also ∠2 = ∠3 in △ABC ⇒ AB = BC (sides opp. equal angles). Since opposite sides of parallelogram are equal, AB = BC = CD = DA ⇒ ABCD is a rhombus."
+    ]
+  },
+  {
+    "id": "rep_9m_034",
+    "chapterName": "Circles",
+    "questionText": "Prove Theorem 9.7 (Degree Measure Theorem): The angle subtended by an arc at the centre of a circle is double the angle subtended by it at any point on the remaining part of the circle.",
+    "mathExpression": "∠POQ = 2 ∠PAQ",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠POQ = 2 ∠PAQ (Proved using Exterior Angle Property of isosceles triangles).",
+    "explanationSteps": [
+      "Step 1: Let arc PQ subtend ∠POQ at centre O and ∠PAQ at point A on the remaining circle. Join AO and extend to B.",
+      "Step 2: In △OAP, OA = OP (radii) ⇒ ∠OAP = ∠OPA. By Exterior Angle Theorem, ∠BOP = ∠OAP + ∠OPA = 2∠OAP.",
+      "Step 3: Similarly in △OAQ, OA = OQ ⇒ ∠BOQ = 2∠OAQ.",
+      "Step 4: Adding both equations: ∠BOP + ∠BOQ = 2(∠OAP + ∠OAQ) ⇒ ∠POQ = 2∠PAQ (holds for minor, semicircular, and reflex major arcs)."
+    ]
+  },
+  {
+    "id": "rep_9m_035",
+    "chapterName": "Circles",
+    "questionText": "Prove that the sum of either pair of opposite angles of a cyclic quadrilateral is 180° (Theorem 9.10). Hence prove that a cyclic parallelogram is a rectangle.",
+    "mathExpression": "∠A + ∠C = 180° | ∠B + ∠D = 180°",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠A + ∠C = 180°; for cyclic parallelogram ∠A = ∠C and ∠A + ∠C = 180° ⇒ ∠A = 90° (Rectangle).",
+    "explanationSteps": [
+      "Step 1: Join centre O to vertices B and D of cyclic quadrilateral ABCD. Minor arc BD subtends ∠BOD = 2∠BAD (∠A).",
+      "Step 2: Major arc BD subtends reflex ∠BOD = 2∠BCD (∠C).",
+      "Step 3: Around centre O: ∠BOD + reflex ∠BOD = 360° ⇒ 2∠A + 2∠C = 360° ⇒ ∠A + ∠C = 180° (and ∠B + ∠D = 180°).",
+      "Step 4: Cyclic Parallelogram: Opposite angles are equal (∠A = ∠C) and sum to 180° ⇒ 2∠A = 180° ⇒ ∠A = 90° ⇒ Rectangle."
+    ]
+  },
+  {
+    "id": "rep_9m_036",
+    "chapterName": "Circles",
+    "questionText": "Three girls Reshma, Salma, and Mandip are playing on a circle of radius 5 m drawn in a park. If the distance between Reshma and Salma and between Salma and Mandip is 6 m each, find the distance between Reshma and Mandip.",
+    "mathExpression": "Area of △ORS = ½ × OR × SM = ½ × OS × RK",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Hard",
+    "organization": "CBSE",
+    "exactAnswer": "RM = 9.6 m.",
+    "explanationSteps": [
+      "Step 1: Let R, S, M lie on circle of centre O and radius 5 m with RS = SM = 6 m. Kite ORSM has diagonals OS ⊥ RM bisecting RM at K.",
+      "Step 2: Drop perpendicular OL to chord RS (bisects RS ⇒ RL = 3 m). In right △OLR, OL = √(5² - 3²) = 4 m.",
+      "Step 3: Compute Area(△ORS) in two ways: ½ × RS × OL = ½ × OS × RK ⇒ ½ × 6 × 4 = ½ × 5 × RK ⇒ RK = 24 / 5 = 4.8 m.",
+      "Step 4: Distance between Reshma and Mandip RM = 2 × RK = 2 × 4.8 = 9.6 m."
+    ]
+  },
+  {
+    "id": "rep_9m_037",
+    "chapterName": "Circles",
+    "questionText": "Two circles of radii 5 cm and 3 cm intersect at two points and the distance between their centres is 4 cm. Find the length of the common chord.",
+    "mathExpression": "5² = 3² + 4² ⇒ Right triangle at smaller circle's centre!",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Length of common chord = 6 cm.",
+    "explanationSteps": [
+      "Step 1: Let centres be O (radius 5 cm) and O' (radius 3 cm) with OO' = 4 cm, intersecting at A and B.",
+      "Step 2: In △AOO', OA² = 5² = 25 and O'A² + OO'² = 3² + 4² = 9 + 16 = 25 ⇒ ∠AO'O = 90° (by converse of Pythagoras).",
+      "Step 3: Thus common chord AB passes right through O' and is the diameter of the smaller circle ⇒ AB = 2 × 3 = 6 cm."
+    ]
+  },
+  {
+    "id": "rep_9m_038",
+    "chapterName": "Circles",
+    "questionText": "In a circle with centre O, ∠PQR = 100°, where P, Q, and R are points on the circle. Find ∠OPR.",
+    "mathExpression": "Reflex ∠POR = 2 × 100° = 200° ⇒ Interior ∠POR = 160°",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "∠OPR = 10°.",
+    "explanationSteps": [
+      "Step 1: By Degree Measure Theorem, reflex ∠POR = 2 ∠PQR = 2 × 100° = 200°.",
+      "Step 2: Interior ∠POR = 360° - 200° = 160°.",
+      "Step 3: In isosceles △OPR (OP = OR = radii), ∠OPR = ∠ORP ⇒ 2∠OPR + 160° = 180° ⇒ ∠OPR = 10°."
+    ]
+  },
+  {
+    "id": "rep_9m_039",
+    "chapterName": "Heron's Formula",
+    "questionText": "Sides of a triangle are in the ratio 12 : 17 : 25 and its perimeter is 540 cm. Find its area using Heron's Formula.",
+    "mathExpression": "Area = √[s(s - a)(s - b)(s - c)]",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "9,000 cm².",
+    "explanationSteps": [
+      "Step 1: Let sides be 12x, 17x, 25x ⇒ 54x = 540 ⇒ x = 10 ⇒ Sides are a = 120 cm, b = 170 cm, c = 250 cm.",
+      "Step 2: Semi-perimeter s = 540 / 2 = 270 cm.",
+      "Step 3: s - a = 150, s - b = 100, s - c = 20.",
+      "Step 4: Area = √(270 × 150 × 100 × 20) = √(81,000,000) = 9,000 cm²."
+    ]
+  },
+  {
+    "id": "rep_9m_040",
+    "chapterName": "Heron's Formula",
+    "questionText": "The triangular side walls of a flyover have sides 122 m, 22 m, and 120 m. Advertisements yield an earning of ₹5,000 per m² per year. A company hired one wall for 3 months. How much rent did it pay?",
+    "mathExpression": "s = (122 + 22 + 120)/2 = 132 m",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Area = 1,320 m²; Rent for 3 months = ₹16,50,000.",
+    "explanationSteps": [
+      "Step 1: s = (122 + 22 + 120) / 2 = 132 m; s - a = 10, s - b = 110, s - c = 12.",
+      "Step 2: Area = √(132 × 10 × 110 × 12) = √(12 × 11 × 10 × 11 × 10 × 12) = 12 × 11 × 10 = 1,320 m².",
+      "Step 3: Rent for 3 months (3/12 year) = 1,320 × ₹5,000 × (3 / 12) = 1,320 × ₹1,250 = ₹16,50,000."
+    ]
+  },
+  {
+    "id": "rep_9m_041",
+    "chapterName": "Heron's Formula",
+    "questionText": "An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle.",
+    "mathExpression": "Sides: 12 cm, 12 cm, 6 cm | s = 15 cm",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "9√15 cm².",
+    "explanationSteps": [
+      "Step 1: Third side c = 30 - (12 + 12) = 6 cm; semi-perimeter s = 30 / 2 = 15 cm.",
+      "Step 2: s - a = 3, s - b = 3, s - c = 9.",
+      "Step 3: Area = √(15 × 3 × 3 × 9) = 3 × 3 × √15 = 9√15 cm²."
+    ]
+  },
+  {
+    "id": "rep_9m_042",
+    "chapterName": "Heron's Formula",
+    "questionText": "A traffic signal board indicating 'SCHOOL AHEAD' is an equilateral triangle with side 'a'. Using Heron's Formula, derive its area formula and find the area if its perimeter is 180 cm.",
+    "mathExpression": "Area = (√3 / 4) a²",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Formula = (√3/4)a²; Area for perimeter 180 cm (a = 60 cm) = 900√3 cm².",
+    "explanationSteps": [
+      "Step 1: Semi-perimeter s = 3a/2 ⇒ s - a = a/2 (for all three sides).",
+      "Step 2: Area = √[(3a/2)(a/2)(a/2)(a/2)] = √(3a⁴ / 16) = (√3 / 4) a².",
+      "Step 3: For perimeter 180 cm ⇒ a = 60 cm ⇒ Area = (√3 / 4)(60)² = 900√3 cm²."
+    ]
+  },
+  {
+    "id": "rep_9m_043",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "A conical tent is 10 m high and the radius of its base is 24 m. Find: (i) slant height of the tent, and (ii) cost of the canvas required to make the tent if the cost of 1 m² canvas is ₹70.",
+    "mathExpression": "l = √(r² + h²) | CSA = πrl",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) l = 26 m; (ii) Cost = ₹1,37,280.",
+    "explanationSteps": [
+      "Step 1: Slant height l = √(r² + h²) = √(24² + 10²) = √(576 + 100) = √676 = 26 m.",
+      "Step 2: Canvas area = CSA of cone = πrl = (22/7) × 24 × 26 m².",
+      "Step 3: Total Cost = (22/7) × 24 × 26 × 70 = 22 × 24 × 26 × 10 = ₹1,37,280."
+    ]
+  },
+  {
+    "id": "rep_9m_044",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "What length of tarpaulin 3 m wide will be required to make a conical tent of height 8 m and base radius 6 m? Assume extra length required for stitching margins and wastage is 20 cm (Use π = 3.14).",
+    "mathExpression": "Length × Width = πrl",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "63 m.",
+    "explanationSteps": [
+      "Step 1: Slant height l = √(6² + 8²) = √(36 + 64) = 10 m.",
+      "Step 2: CSA of tent = πrl = 3.14 × 6 × 10 = 188.4 m².",
+      "Step 3: Length of 3 m wide tarpaulin = 188.4 / 3 = 62.8 m.",
+      "Step 4: Adding 20 cm (0.2 m) wastage: Total length = 62.8 + 0.2 = 63 m."
+    ]
+  },
+  {
+    "id": "rep_9m_045",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "A dome of a building is in the form of a hemisphere. From inside, it was whitewashed at a cost of ₹4,989.60 at the rate of ₹20 per m². Find: (i) inside surface area of the dome, and (ii) volume of air inside the dome.",
+    "mathExpression": "CSA = 2πr² | Volume = (2/3)πr³",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Inside CSA = 249.48 m² (r = 6.3 m); (ii) Volume = 523.908 m³.",
+    "explanationSteps": [
+      "Step 1: Inside CSA = Total Cost / Rate = 4,989.60 / 20 = 249.48 m².",
+      "Step 2: 2πr² = 249.48 ⇒ 2 × (22/7) × r² = 249.48 ⇒ r² = (249.48 × 7) / 44 = 39.69 ⇒ r = 6.3 m.",
+      "Step 3: Volume of air = (2/3)πr³ = (2/3) × (22/7) × (6.3)³ = 523.908 m³."
+    ]
+  },
+  {
+    "id": "rep_9m_046",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "Twenty-seven solid iron spheres, each of radius r and surface area S, are melted to form a single large sphere with surface area S'. Find: (i) radius r' of the new sphere, and (ii) ratio of S and S'.",
+    "mathExpression": "(4/3)πr'³ = 27 × (4/3)πr³",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) r' = 3r; (ii) S : S' = 1 : 9.",
+    "explanationSteps": [
+      "Step 1: Conservation of Volume: (4/3)π(r')³ = 27 × (4/3)πr³ ⇒ (r')³ = 27r³ = (3r)³ ⇒ r' = 3r.",
+      "Step 2: Surface area S = 4πr² and S' = 4π(r')² = 4π(3r)² = 36πr².",
+      "Step 3: Ratio S / S' = 4πr² / 36πr² = 1 / 9 (i.e., 1 : 9)."
+    ]
+  },
+  {
+    "id": "rep_9m_047",
+    "chapterName": "Surface Areas and Volumes",
+    "questionText": "A heap of wheat is in the form of a cone whose diameter is 10.5 m and height is 3 m. Find its volume. The heap is to be covered by canvas to protect it from rain; find the area of canvas required.",
+    "mathExpression": "V = (1/3)πr²h | CSA = πrl",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Volume = 86.625 m³; Canvas Area ≈ 99.825 m².",
+    "explanationSteps": [
+      "Step 1: Radius r = 10.5 / 2 = 5.25 m, height h = 3 m.",
+      "Step 2: Volume = (1/3) × (22/7) × 5.25 × 5.25 × 3 = 86.625 m³.",
+      "Step 3: Slant height l = √(5.25² + 3²) = √(27.5625 + 9) = √36.5625 ≈ 6.05 m.",
+      "Step 4: Canvas Area = πrl = (22/7) × 5.25 × 6.05 ≈ 99.825 m²."
+    ]
+  },
+  {
+    "id": "rep_9m_048",
+    "chapterName": "Statistics",
+    "questionText": "Explain how to draw a Histogram for a frequency distribution with UNEQUAL class widths using the Adjusted Frequency (Height of Rectangle) formula: Classes 1–2 (f=5), 2–3 (f=3), 3–5 (f=6), 5–7 (f=12), 7–10 (f=9).",
+    "mathExpression": "Adjusted Height = (Frequency / Class Width) × Minimum Class Width",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Min width = 1; Adjusted Heights = 5, 3, 3, 6, 3 respectively (area of each rectangle stays proportional to frequency).",
+    "explanationSteps": [
+      "Step 1: When class widths vary, plotting raw frequencies distorts visual area, so calculate Adjusted Height = (Frequency / Class Width) × Minimum Class Width.",
+      "Step 2: Minimum class width here is 1 (classes 1–2 and 2–3). Class widths are: 1, 1, 2, 2, 3.",
+      "Step 3: Adjusted heights: (5/1)×1 = 5; (3/1)×1 = 3; (6/2)×1 = 3; (12/2)×1 = 6; (9/3)×1 = 3.",
+      "Step 4: Draw touching rectangles over each interval with these exact adjusted heights."
+    ]
+  },
+  {
+    "id": "rep_9m_049",
+    "chapterName": "Statistics",
+    "questionText": "Explain how to draw a Frequency Polygon WITHOUT constructing a Histogram for a continuous frequency distribution. How do you close both ends of the polygon on the X-axis?",
+    "mathExpression": "Class Mark (Midpoint) = (Lower Limit + Upper Limit) / 2",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Plot (Class Mark, Frequency) points, join sequentially with straight line segments, and close both ends on the X-axis at the midpoints of two imagined zero-frequency classes before the first and after the last class.",
+    "explanationSteps": [
+      "Step 1: Calculate the Class Mark (midpoint) of every class interval: (Lower Limit + Upper Limit) / 2.",
+      "Step 2: Plot each ordered pair (Class Mark, Frequency) on graph paper and join consecutive points with straight line segments.",
+      "Step 3: To close the polygon so its area equals the histogram area, imagine two extra classes of frequency 0 immediately before the first class and after the last class, and join the ends to their midpoints on the X-axis."
+    ]
+  },
+  {
+    "id": "rep_9m_050",
+    "chapterName": "Statistics",
+    "questionText": "Differentiate between a Bar Graph and a Histogram (three points). Given a class mark of 25 and class size of 10, find the lower and upper limits of that class interval.",
+    "mathExpression": "Lower = m - h/2 | Upper = m + h/2",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Bar graph has uniform gaps for discrete categories; Histogram has touching bars for continuous classes (area ∝ frequency); Class interval = 20–30.",
+    "explanationSteps": [
+      "Step 1: Bar Graph displays discrete/categorical data with equal spacing between bars; Histogram displays continuous grouped intervals with adjacent touching rectangles (area ∝ frequency).",
+      "Step 2: Given class mark m = 25 and class width h = 10 ⇒ half-width h/2 = 5.",
+      "Step 3: Lower limit = 25 - 5 = 20; Upper limit = 25 + 5 = 30 ⇒ Class interval is 20–30."
+    ]
+  }
+]

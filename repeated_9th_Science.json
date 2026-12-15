@@ -1,0 +1,1063 @@
+[
+  {
+    "id": "rep_9s_001",
+    "chapterName": "Matter in Our Surroundings",
+    "questionText": "Explain why evaporation causes cooling. Give three daily-life examples (desert cooler, earthen matka, acetone on palm, cotton clothes in summer) and list the four factors affecting the rate of evaporation.",
+    "mathExpression": "Evaporation Rate ∝ Surface Area, Temperature, Wind Speed | ∝ 1 / Humidity",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Evaporating liquid absorbs latent heat of vaporisation from surroundings, lowering temperature; increases with surface area, temperature, and wind speed, decreases with humidity.",
+    "explanationSteps": [
+      "Step 1: Mechanism: During evaporation, high-energy surface particles escape into vapour and absorb latent heat of vaporisation from the remaining liquid/surroundings, producing cooling.",
+      "Step 2: Daily Examples: (i) Desert cooler cools better on a hot dry day (high T, low humidity → faster evaporation); (ii) Earthen pot (matka) pores let water seep and evaporate, cooling water inside; (iii) Cotton absorbs sweat and exposes it to air for cooling.",
+      "Step 3: Four Factors: Increases with Surface Area, Temperature, and Wind Speed; Decreases with increasing Humidity."
+    ]
+  },
+  {
+    "id": "rep_9s_002",
+    "chapterName": "Matter in Our Surroundings",
+    "questionText": "Define Latent Heat of Fusion and Latent Heat of Vaporisation. Why does steam at 100°C cause more severe burns than boiling water at 100°C, and why does ice at 273 K cool better than water at 273 K?",
+    "mathExpression": "T(K) = T(°C) + 273.15",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hidden heat used to overcome intermolecular forces during state change at constant T; Steam carries extra latent heat of vaporisation (more severe burns); Ice absorbs extra latent heat of fusion from skin/drink (better cooling).",
+    "explanationSteps": [
+      "Step 1: Latent Heat of Fusion: Heat required to convert 1 kg solid into liquid at its melting point at 1 atm without changing temperature; Latent Heat of Vaporisation: Heat to convert 1 kg liquid into gas at boiling point.",
+      "Step 2: Steam vs Boiling Water (100°C): Steam particles possess extra hidden energy (latent heat of vaporisation) over boiling water at 100°C, releasing far more heat upon condensing on skin.",
+      "Step 3: Ice vs Water (273 K / 0°C): Ice absorbs additional latent heat of fusion from the medium to melt first, producing greater cooling."
+    ]
+  },
+  {
+    "id": "rep_9s_003",
+    "chapterName": "Matter in Our Surroundings",
+    "questionText": "Differentiate between Evaporation and Boiling (three points). What is Sublimation and why is solid CO₂ called 'Dry Ice'?",
+    "mathExpression": "Sublimation: Solid ↔ Gas directly (Camphor, Naphthalene, NH₄Cl, Dry Ice)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Evaporation is a slow surface phenomenon at ANY temperature (causes cooling); Boiling is a fast bulk phenomenon at fixed boiling point; Solid CO₂ sublimes directly to gas at 1 atm without wetting ('Dry Ice').",
+    "explanationSteps": [
+      "Step 1: Evaporation vs Boiling: Evaporation occurs only at the liquid surface at all temperatures below BP and causes cooling; Boiling is a bulk phenomenon occurring throughout the liquid strictly at the fixed boiling point.",
+      "Step 2: Sublimation: Direct transition of a solid to gas without becoming liquid (e.g., camphor, naphthalene balls, ammonium chloride).",
+      "Step 3: Dry Ice: Solid CO₂ is stored under high pressure; when pressure drops to 1 atm it converts directly to CO₂ gas without melting into liquid, hence called Dry Ice."
+    ]
+  },
+  {
+    "id": "rep_9s_004",
+    "chapterName": "Matter in Our Surroundings",
+    "questionText": "Compare Solids, Liquids, and Gases on shape, compressibility, intermolecular forces, and kinetic energy. Why does a gas fill completely the vessel in which it is kept and exert pressure on its walls?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Solids: fixed shape/volume, rigid, strongest forces; Liquids: fixed volume, fluid; Gases: negligible forces, highest KE & compressibility, random high-speed collisions with container walls exert pressure.",
+    "explanationSteps": [
+      "Step 1: Solids have fixed shape/volume, negligible compressibility, maximum intermolecular forces, and least KE; Liquids have fixed volume but take container shape; Gases have neither fixed shape nor volume and are highly compressible.",
+      "Step 2: Filling Vessel: Gas particles have negligible attraction and maximum kinetic energy, diffusing rapidly in all directions to occupy the entire container.",
+      "Step 3: Gas Pressure: Constant high-speed random collisions of gas particles against the inner walls of the container exert force per unit area (pressure)."
+    ]
+  },
+  {
+    "id": "rep_9s_005",
+    "chapterName": "Is Matter Around Us Pure?",
+    "questionText": "Differentiate between True Solution, Colloidal Solution, and Suspension on the basis of particle size, homogeneity, filterability, stability, and Tyndall Effect with one example each.",
+    "mathExpression": "Solution (<1 nm) | Colloid (1–1000 nm, Tyndall +) | Suspension (>1000 nm, settles)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Solution: homogeneous, <1 nm, no Tyndall (salt water); Colloid: heterogeneous, 1–1000 nm, shows Tyndall effect, stable (milk/fog); Suspension: heterogeneous, >1000 nm, settles on standing, filterable (chalk in water).",
+    "explanationSteps": [
+      "Step 1: True Solution (sugar/salt in water): Homogeneous, particle size < 1 nm, passes through filter paper, stable, does NOT scatter light (no Tyndall effect).",
+      "Step 2: Colloid (milk, fog, smoke, blood): Heterogeneous (looks homogeneous), size 1–1000 nm, cannot be filtered by ordinary paper, stable, SCATTERS light (shows Tyndall Effect).",
+      "Step 3: Suspension (chalk/mud in water): Heterogeneous, size > 1000 nm (visible to naked eye), separated by filtration, unstable (settles down when undisturbed)."
+    ]
+  },
+  {
+    "id": "rep_9s_006",
+    "chapterName": "Is Matter Around Us Pure?",
+    "questionText": "Differentiate between Mixtures and Compounds (four points) and between Physical Changes and Chemical Changes with two examples each.",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mixtures have variable composition, retain constituent properties & separate physically (air, salt water); Compounds have fixed ratio, totally new properties & separate only chemically (H₂O, FeS).",
+    "explanationSteps": [
+      "Step 1: Mixtures vs Compounds: Mixtures combine in any variable proportion retaining original properties and separate by physical means; Compounds react chemically in fixed mass ratio forming a brand-new substance separable only by chemical/electrochemical reactions.",
+      "Step 2: Physical Change: No new substance formed, usually reversible (melting ice, dissolving salt, cutting paper).",
+      "Step 3: Chemical Change: New substance(s) with different properties formed, usually irreversible (rusting iron, burning wood, curdling of milk)."
+    ]
+  },
+  {
+    "id": "rep_9s_007",
+    "chapterName": "Is Matter Around Us Pure?",
+    "questionText": "A solution contains 40 g of common salt in 320 g of water. Calculate the concentration in terms of mass-by-mass percentage of the solution. Also define Saturated Solution and Alloy.",
+    "mathExpression": "Mass % = [Mass of Solute / (Mass of Solute + Mass of Solvent)] × 100",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Concentration = 11.1%; Alloy = homogeneous mixture of 2+ metals (or metal + non-metal) like Brass (30% Zn + 70% Cu).",
+    "explanationSteps": [
+      "Step 1: Mass of solute (salt) = 40 g; Mass of solvent (water) = 320 g ⇒ Total mass of solution = 40 + 320 = 360 g.",
+      "Step 2: Mass % = (40 / 360) × 100 = 100 / 9 = 11.1%.",
+      "Step 3: Saturated Solution: Cannot dissolve any more solute at a given temperature. Alloy: Homogeneous mixture of metals (e.g., Brass = 70% Cu + 30% Zn) that still retains properties of its constituents."
+    ]
+  },
+  {
+    "id": "rep_9s_008",
+    "chapterName": "Is Matter Around Us Pure?",
+    "questionText": "What is the Tyndall Effect? Name the dispersed phase and dispersing medium in: (i) Fog, (ii) Smoke, (iii) Milk (Emulsion), and (iv) Shaving cream (Foam).",
+    "mathExpression": "Tyndall Effect = Scattering of a beam of light by colloidal particles",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) Fog: Liquid in Gas (Aerosol); (ii) Smoke: Solid in Gas (Aerosol); (iii) Milk: Liquid in Liquid (Emulsion); (iv) Shaving cream: Gas in Liquid (Foam).",
+    "explanationSteps": [
+      "Step 1: Tyndall Effect is the scattering of a beam of light by colloidal particles making its path visible (e.g., sunlight beaming through a dense forest canopy).",
+      "Step 2: Fog (Aerosol): Liquid dispersed in Gas; Smoke (Aerosol): Solid dispersed in Gas.",
+      "Step 3: Milk (Emulsion): Liquid dispersed in Liquid; Shaving cream (Foam): Gas dispersed in Liquid."
+    ]
+  },
+  {
+    "id": "rep_9s_009",
+    "chapterName": "Atoms and Molecules",
+    "questionText": "State the Law of Conservation of Mass and the Law of Constant Proportions. List four postulates of Dalton's Atomic Theory and state which postulate explains each law.",
+    "mathExpression": "H₂O mass ratio H : O = 1 : 8 | NH₃ mass ratio N : H = 14 : 3",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Conservation of mass: mass neither created nor destroyed (Dalton's indivisible/indestructible atoms); Constant proportions: compound always has same elements in fixed mass ratio (fixed relative number & kinds of atoms).",
+    "explanationSteps": [
+      "Step 1: Law of Conservation of Mass (Lavoisier): Mass can neither be created nor destroyed in a chemical reaction — explained by Dalton's postulate that atoms are indivisible particles that cannot be created or destroyed.",
+      "Step 2: Law of Constant Proportions (Proust): In a pure compound, elements are always present in definite proportions by mass (e.g., H:O = 1:8 in water) — explained by Dalton's postulate that the relative number and kinds of atoms are constant in a given compound.",
+      "Step 3: Other Dalton postulates: All matter consists of tiny atoms; atoms of a given element are identical in mass and chemical properties."
+    ]
+  },
+  {
+    "id": "rep_9s_010",
+    "chapterName": "Atoms and Molecules",
+    "questionText": "Write the chemical formulae using the criss-cross valency method for: (i) Aluminium sulphate, (ii) Calcium hydroxide, (iii) Sodium carbonate, (iv) Ammonium sulphate, and (v) Magnesium chloride.",
+    "mathExpression": "Al³⁺ + SO₄²⁻ → Al₂(SO₄)₃",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Al₂(SO₄)₃, (ii) Ca(OH)₂, (iii) Na₂CO₃, (iv) (NH₄)₂SO₄, (v) MgCl₂.",
+    "explanationSteps": [
+      "Step 1: (i) Al³⁺ and SO₄²⁻ → criss-cross valencies → Al₂(SO₄)₃; (ii) Ca²⁺ and OH⁻ → Ca(OH)₂.",
+      "Step 2: (iii) Na⁺ and CO₃²⁻ → Na₂CO₃; (iv) NH₄⁺ and SO₄²⁻ → (NH₄)₂SO₄.",
+      "Step 3: (v) Mg²⁺ and Cl⁻ → MgCl₂ (always enclose polyatomic ions in parentheses when subscript > 1)."
+    ]
+  },
+  {
+    "id": "rep_9s_011",
+    "chapterName": "Atoms and Molecules",
+    "questionText": "Define Atomicity and Polyatomic Ion with two examples each. Calculate the molecular mass / formula unit mass of: (i) HNO₃, (ii) CaCl₂, and (iii) Al₂(SO₄)₃ (Atomic masses: H=1, N=14, O=16, Ca=40, Cl=35.5, Al=27, S=32).",
+    "mathExpression": "HNO₃ = 63 u | CaCl₂ = 111 u | Al₂(SO₄)₃ = 342 u",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Atomicity = atoms per molecule (O₂=2, P₄=4, S₈=8); Polyatomic ions (NH₄⁺, SO₄²⁻); Masses: HNO₃ = 63 u, CaCl₂ = 111 u, Al₂(SO₄)₃ = 342 u.",
+    "explanationSteps": [
+      "Step 1: Atomicity: Total number of atoms constituting one molecule (Ar=1 monoatomic, O₂=2 diatomic, O₃=3 triatomic, P₄=4 tetra-atomic, S₈=8 polyatomic). Polyatomic Ion: Cluster of atoms carrying a net charge (OH⁻, NO₃⁻, CO₃²⁻).",
+      "Step 2: HNO₃ = 1 + 14 + 3(16) = 63 u; CaCl₂ = 40 + 2(35.5) = 111 u.",
+      "Step 3: Al₂(SO₄)₃ = 2(27) + 3(32 + 4×16) = 54 + 3(96) = 54 + 288 = 342 u."
+    ]
+  },
+  {
+    "id": "rep_9s_012",
+    "chapterName": "Atoms and Molecules",
+    "questionText": "In a reaction, 5.3 g of sodium carbonate reacted with 6 g of acetic acid. The products were 2.2 g of CO₂, 0.9 g of water, and 8.2 g of sodium acetate. Show that these observations agree with the Law of Conservation of Mass.",
+    "mathExpression": "Total Mass of Reactants = Total Mass of Products = 11.3 g",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Reactants = 11.3 g = Products = 11.3 g (Law verified).",
+    "explanationSteps": [
+      "Step 1: Total mass of reactants = Mass of Na₂CO₃ + Mass of acetic acid = 5.3 g + 6.0 g = 11.3 g.",
+      "Step 2: Total mass of products = Mass of CO₂ + Mass of H₂O + Mass of sodium acetate = 2.2 + 0.9 + 8.2 = 11.3 g.",
+      "Step 3: Since total mass of reactants equals total mass of products (11.3 g), the Law of Conservation of Mass is verified."
+    ]
+  },
+  {
+    "id": "rep_9s_013",
+    "chapterName": "Structure of the Atom",
+    "questionText": "Describe Rutherford's α-particle Gold Foil Scattering Experiment (three observations and three conclusions). State the main drawback of Rutherford's nuclear model and how Niels Bohr overcame it.",
+    "mathExpression": "Bohr's Discrete Energy Shells: K(2), L(8), M(18), N(32) [Max = 2n²]",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Most α-particles passed straight (mostly empty space), few deflected small angles (+ve nucleus small), 1 in 12,000 rebounded (dense central nucleus); Drawback: accelerating electrons should radiate energy and spiral into nucleus — fixed by Bohr's discrete non-radiating orbits.",
+    "explanationSteps": [
+      "Step 1: Observations & Conclusions: (i) Most α-particles passed undeflected → most space inside atom is empty. (ii) Small fraction deflected by small angles → positive charge occupies very little space. (iii) 1 in 12,000 rebounded 180° → entire positive charge and mass are concentrated in a tiny dense central Nucleus.",
+      "Step 2: Drawback: According to electromagnetic theory, a revolving accelerated electron would continuously lose energy as radiation and spiral into the nucleus—making the atom unstable.",
+      "Step 3: Bohr's Fix: Electrons revolve only in certain special 'discrete orbits' (K, L, M, N shells) without radiating energy."
+    ]
+  },
+  {
+    "id": "rep_9s_014",
+    "chapterName": "Structure of the Atom",
+    "questionText": "Define Isotopes and Isobars with two examples each. State three applications of Isotopes. If Bromine occurs as ⁷⁹Br (49.7%) and ⁸¹Br (50.3%), calculate its average atomic mass.",
+    "mathExpression": "Avg Atomic Mass = (79 × 49.7 + 81 × 50.3) / 100",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Isotopes: same Z, different A (¹H, ²H, ³H; ³⁵Cl, ³⁷Cl); Isobars: same A, different Z (⁴⁰Ca, ⁴⁰Ar); Uses: U-235 (nuclear fuel), Co-60 (cancer), I-131 (goitre); Avg mass of Br = 80.006 u.",
+    "explanationSteps": [
+      "Step 1: Isotopes: Atoms of same element with same atomic number Z but different mass numbers A (same chemical properties, different physical properties — e.g., Protium ¹H, Deuterium ²H, Tritium ³H).",
+      "Step 2: Isobars: Atoms of different elements having different Z but same mass number A (e.g., ⁴⁰₂₀Ca and ⁴⁰₁₈Ar).",
+      "Step 3: Applications: Uranium-235 (nuclear reactor fuel), Cobalt-60 (cancer treatment), Iodine-131 (goitre treatment).",
+      "Step 4: Average Atomic Mass of Br = (79 × 49.7 + 81 × 50.3) / 100 = (3926.3 + 4074.3) / 100 = 80.006 u."
+    ]
+  },
+  {
+    "id": "rep_9s_015",
+    "chapterName": "Structure of the Atom",
+    "questionText": "State the Bohr-Bury rules for writing electronic configuration of elements. Write the electronic distribution and valency of: (i) Carbon (Z=6), (ii) Oxygen (Z=8), (iii) Sodium (Z=11), (iv) Chlorine (Z=17), and (v) Argon (Z=18).",
+    "mathExpression": "Max e⁻ in shell n = 2n² | Max in outermost shell = 8",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "C: 2,4 (valency 4); O: 2,6 (valency 2); Na: 2,8,1 (valency 1); Cl: 2,8,7 (valency 1); Ar: 2,8,8 (valency 0).",
+    "explanationSteps": [
+      "Step 1: Bohr-Bury Rules: (i) Max electrons in nth shell = 2n² (K=2, L=8, M=18, N=32); (ii) Outermost shell can hold max 8 electrons (octet); (iii) Inner shells fill step-wise before outer shells.",
+      "Step 2: Valency = combining capacity (valence e⁻ if ≤ 4; or 8 - valence e⁻ if > 4).",
+      "Step 3: C (2,4 → 4), O (2,6 → 8-6=2), Na (2,8,1 → 1), Cl (2,8,7 → 8-7=1), Ar (2,8,8 → 0, noble gas)."
+    ]
+  },
+  {
+    "id": "rep_9s_016",
+    "chapterName": "Structure of the Atom",
+    "questionText": "Compare the charge, mass, location, and discoverer of the three sub-atomic particles: Electron, Proton, and Neutron.",
+    "mathExpression": "e⁻ (J.J. Thomson) | p⁺ (E. Goldstein) | n⁰ (J. Chadwick)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Electron (-1, negligible mass, orbits, Thomson); Proton (+1, 1 u, nucleus, Goldstein); Neutron (0, 1 u, nucleus, Chadwick — absent in Protium ¹H).",
+    "explanationSteps": [
+      "Step 1: Electron (e⁻): Discovered by J.J. Thomson, charge -1, negligible mass (~1/2000 of proton), revolves outside nucleus.",
+      "Step 2: Proton (p⁺): Discovered via canal rays by E. Goldstein, charge +1, mass ≈ 1 u, resides inside nucleus.",
+      "Step 3: Neutron (n⁰): Discovered by J. Chadwick (1932), electrically neutral (0 charge), mass ≈ 1 u, resides inside nucleus of all atoms EXCEPT ordinary hydrogen (¹H)."
+    ]
+  },
+  {
+    "id": "rep_9s_017",
+    "chapterName": "The Fundamental Unit of Life",
+    "questionText": "Explain what happens to a plant or animal cell when placed in: (i) Hypotonic solution, (ii) Isotonic solution, and (iii) Hypertonic solution. What is Plasmolysis?",
+    "mathExpression": "Osmosis = Water moves from High water conc. → Low water conc. across semipermeable membrane",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Hypotonic: cell swells (endosmosis); Isotonic: stays same size; Hypertonic: cell shrinks (exosmosis); Plasmolysis = shrinkage of living plant cell contents away from cell wall in hypertonic solution.",
+    "explanationSteps": [
+      "Step 1: Hypotonic Solution (higher water conc. outside): Water enters cell by endosmosis → cell swells (animal RBC may burst; plant cell becomes turgid without bursting thanks to its rigid cell wall).",
+      "Step 2: Isotonic Solution (equal water conc.): Net water movement is zero → cell retains same size.",
+      "Step 3: Hypertonic Solution (lower water conc. outside): Water leaves cell by exosmosis → cell shrinks. In living plant cells, shrinkage of cytoplasm away from the cell wall is called Plasmolysis."
+    ]
+  },
+  {
+    "id": "rep_9s_018",
+    "chapterName": "The Fundamental Unit of Life",
+    "questionText": "Differentiate between Prokaryotic Cells and Eukaryotic Cells (four points), and between Plant Cells and Animal Cells (four points).",
+    "mathExpression": null,
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Prokaryote: undefined nucleoid, single chromosome, no membrane-bound organelles (bacteria); Plant cell: cellulose cell wall, plastids/chloroplasts, large central vacuole (50–90% volume) vs Animal cell.",
+    "explanationSteps": [
+      "Step 1: Prokaryotic vs Eukaryotic: Size 1–10 µm vs 5–100 µm; undefined nuclear region ('nucleoid', no nuclear membrane) vs well-defined nucleus; single chromosome vs multiple chromosomes; membrane-bound organelles absent vs present.",
+      "Step 2: Plant vs Animal Cell — Cell Wall & Plastids: Cellulose cell wall and plastids (chloroplasts) PRESENT in plant cells, ABSENT in animal cells.",
+      "Step 3: Vacuoles & Nucleus: Plant cells have a single large central vacuole (50–90% cell volume) pushing nucleus to the periphery; Animal cells have small/temporary vacuoles and a central nucleus."
+    ]
+  },
+  {
+    "id": "rep_9s_019",
+    "chapterName": "The Fundamental Unit of Life",
+    "questionText": "State the structure and primary function of: (i) Mitochondria, (ii) Lysosomes, (iii) Golgi Apparatus, and (iv) Endoplasmic Reticulum (RER vs SER, including Membrane Biogenesis).",
+    "mathExpression": "ATP = Energy Currency of the Cell",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mitochondria (ATP powerhouse, own DNA/ribosomes); Lysosomes (suicidal bags with digestive enzymes); Golgi (packaging/dispatching & makes lysosomes); RER (proteins) + SER (lipids/detox) perform membrane biogenesis.",
+    "explanationSteps": [
+      "Step 1: Mitochondria ('Powerhouse'): Double membrane (deeply folded inner membrane increases ATP surface area), has its own DNA & ribosomes, releases energy as ATP.",
+      "Step 2: Lysosomes ('Suicide Bags'): Waste-disposal sacs filled with potent digestive enzymes (made by RER) that digest worn-out organelles or the entire damaged cell if it bursts.",
+      "Step 3: Golgi Apparatus (Camillo Golgi): Stacked cisternae that store, modify, package, and dispatch materials, convert simple to complex sugars, and form lysosomes.",
+      "Step 4: ER: RER has ribosomes (protein synthesis); SER manufactures fats/lipids and detoxifies poisons in vertebrate liver. Proteins (RER) + Lipids (SER) build the cell membrane ('Membrane Biogenesis')."
+    ]
+  },
+  {
+    "id": "rep_9s_020",
+    "chapterName": "The Fundamental Unit of Life",
+    "questionText": "Differentiate between Mitosis and Meiosis cell divisions (three points), and name the three types of Plastids with their functions.",
+    "mathExpression": "Mitosis: 2 identical (2n) cells | Meiosis: 4 haploid (n) gametes",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mitosis occurs in body cells for growth/repair (2 identical daughters, same chromosome count); Meiosis occurs in reproductive organs to form 4 gametes with HALF chromosome number; Plastids: Chloroplasts, Chromoplasts, Leucoplasts.",
+    "explanationSteps": [
+      "Step 1: Mitosis: Mother cell divides once to form 2 identical daughter cells with the SAME chromosome number — drives body growth and tissue repair.",
+      "Step 2: Meiosis: Reproductive cells undergo two consecutive divisions to form 4 daughter cells with HALF the chromosome number — forms gametes for sexual reproduction.",
+      "Step 3: Plastids (plant cells only, have own DNA/ribosomes): Chloroplasts (green, photosynthesis), Chromoplasts (coloured flowers/fruits), Leucoplasts (white/colourless storage of starch, oils, proteins)."
+    ]
+  },
+  {
+    "id": "rep_9s_021",
+    "chapterName": "The Fundamental Unit of Life",
+    "questionText": "Why is the Plasma Membrane called a 'selectively permeable membrane'? What happens if the Golgi apparatus is removed from a cell?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Allows entry/exit of only specific useful materials while blocking others; without Golgi, packaging/secretion stops, complex sugars cannot form, and lysosomes would not be produced (waste builds up).",
+    "explanationSteps": [
+      "Step 1: Selectively Permeable: Plasma membrane permits movement of selected substances (like O₂, CO₂, water, nutrients) into and out of the cell while preventing entry of unwanted molecules.",
+      "Step 2: Absence of Golgi Apparatus: Storage, modification, and packaging of proteins/lipids synthesized in ER would halt.",
+      "Step 3: Furthermore, lysosomes would NOT be formed, causing toxic waste and dead organelles to accumulate inside the cell."
+    ]
+  },
+  {
+    "id": "rep_9s_022",
+    "chapterName": "Tissues",
+    "questionText": "Differentiate between Parenchyma, Collenchyma, and Sclerenchyma simple permanent plant tissues on cell wall, living/dead status, intercellular spaces, and function.",
+    "mathExpression": "Parenchyma (Thin, living) | Collenchyma (Corner pectin, flexible) | Sclerenchyma (Lignin, dead)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Parenchyma: thin-walled living, large spaces, food storage (chlorenchyma/aerenchyma); Collenchyma: corner-thickened living, flexibility without breaking; Sclerenchyma: thick lignified dead cells, hardness (coconut husk).",
+    "explanationSteps": [
+      "Step 1: Parenchyma: Living thin-walled cells with large intercellular spaces; stores food (contains chlorophyll → Chlorenchyma; large air cavities in aquatic plants → Aerenchyma for buoyancy).",
+      "Step 2: Collenchyma: Living elongated cells irregularly thickened at corners with very little space; provides flexibility allowing tendrils/stems to bend without breaking.",
+      "Step 3: Sclerenchyma: Dead long narrow cells heavily thickened with LIGNIN and NO internal space; gives stiffness and strength (e.g., husk of coconut, hard seed/nut coverings)."
+    ]
+  },
+  {
+    "id": "rep_9s_023",
+    "chapterName": "Tissues",
+    "questionText": "Compare Striated (Skeletal), Smooth (Unstriated), and Cardiac Muscular Tissues on shape, nuclei, striations, voluntary/involuntary nature, and location.",
+    "mathExpression": "Striated (Voluntary, multinucleated) | Smooth (Spindle, involuntary) | Cardiac (Branched, rhythmic)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Striated: cylindrical unbranched multinucleated voluntary (limbs); Smooth: spindle-shaped uninucleated involuntary (iris, alimentary canal); Cardiac: cylindrical branched uninucleated involuntary, never fatigues (heart).",
+    "explanationSteps": [
+      "Step 1: Striated (Skeletal) Muscles: Long, cylindrical, unbranched, multinucleated cells with alternate light/dark bands; VOLUNTARY (attached to bones in limbs).",
+      "Step 2: Smooth (Unstriated) Muscles: Spindle-shaped (pointed ends), uninucleated, NO striations; INVOLUNTARY (alimentary canal, blood vessels, iris, bronchi).",
+      "Step 3: Cardiac Muscles: Cylindrical, BRANCHED, uninucleated with faint striations; INVOLUNTARY, show lifelong rhythmic contraction and relaxation without fatigue (heart wall only)."
+    ]
+  },
+  {
+    "id": "rep_9s_024",
+    "chapterName": "Tissues",
+    "questionText": "Name the three types of Meristematic Tissues in plants with their locations and functions. Differentiate between Xylem and Phloem complex permanent tissues.",
+    "mathExpression": "Apical (Length) | Lateral/Cambium (Girth) | Intercalary (Nodes)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Apical (root/shoot tips → height), Lateral (stem/root girth), Intercalary (base of leaves/internodes); Xylem conducts water upward (mostly dead), Phloem conducts food bidirectionally (mostly living).",
+    "explanationSteps": [
+      "Step 1: Meristems: Apical (growing root/shoot tips → increases length), Lateral/Cambium (sides of stem/root → increases girth/thickness), Intercalary (near nodes → regrowth of grasses).",
+      "Step 2: Xylem: Tracheids, vessels, xylem fibres (all DEAD) + xylem parenchyma (living) → unidirectional upward transport of water & minerals.",
+      "Step 3: Phloem: Sieve tubes, companion cells, phloem parenchyma (all LIVING) + phloem fibres (dead) → bidirectional transport of food from leaves to all plant parts."
+    ]
+  },
+  {
+    "id": "rep_9s_025",
+    "chapterName": "Tissues",
+    "questionText": "Differentiate between: (i) Tendon and Ligament, (ii) Bone and Cartilage, and describe the structure of a Neuron (nerve cell).",
+    "mathExpression": "Tendon: Muscle → Bone | Ligament: Bone → Bone",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Tendon connects muscle to bone (strong, low flexibility); Ligament connects bone to bone (very elastic); Bone has hard Ca/P matrix, Cartilage has flexible protein-sugar matrix (nose/ear/trachea).",
+    "explanationSteps": [
+      "Step 1: Tendon vs Ligament: Tendons are fibrous, strong tissues with limited flexibility connecting MUSCLES to BONES; Ligaments are highly elastic with very little matrix connecting BONE to BONE.",
+      "Step 2: Bone vs Cartilage: Bone is hard and non-flexible (calcium & phosphorus matrix) forming skeletal framework; Cartilage has solid yet flexible protein-sugar matrix smoothing bone joints (present in nose, ear pinna, trachea).",
+      "Step 3: Neuron: Consists of Cell Body (cyton with nucleus), short branched Dendrites (receive signals), and a single long Axon (transmits nerve impulses rapidly)."
+    ]
+  },
+  {
+    "id": "rep_9s_026",
+    "chapterName": "Motion",
+    "questionText": "Derive the three equations of uniformly accelerated motion (v = u + at, s = ut + ½at², v² - u² = 2as) graphically using a Velocity-Time (v-t) graph.",
+    "mathExpression": "Slope of v-t graph = Acceleration | Area under v-t graph = Displacement",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v = u + at (from slope); s = ut + ½at² (area of rectangle + triangle); 2as = v² - u² (area of trapezium substituting t = (v-u)/a).",
+    "explanationSteps": [
+      "Step 1: Consider a straight v-t graph rising uniformly from initial velocity u (at t = 0) to final velocity v (at time t).",
+      "Step 2: First Equation: Acceleration a = Slope = (v - u) / t ⇒ v = u + at.",
+      "Step 3: Second Equation: Distance s = Area under graph = Area(Rectangle) + Area(Triangle) = u·t + ½·t·(v - u). Putting v - u = at gives s = ut + ½at².",
+      "Step 4: Third Equation: Distance s = Area of Trapezium = ½(u + v)·t. Substituting t = (v - u)/a gives s = ½(v + u)(v - u)/a ⇒ v² - u² = 2as."
+    ]
+  },
+  {
+    "id": "rep_9s_027",
+    "chapterName": "Motion",
+    "questionText": "Differentiate between Distance and Displacement, and between Speed and Velocity (three points each). Why is Uniform Circular Motion called an 'accelerated motion'?",
+    "mathExpression": "v = 2πr / t (Uniform Circular Motion)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Distance is scalar path length (always > 0 for moving body); Displacement is shortest vector (can be 0/negative); Circular motion is accelerated because velocity DIRECTION changes continuously even at constant speed.",
+    "explanationSteps": [
+      "Step 1: Distance vs Displacement: Distance is total actual path length (scalar, always positive); Displacement is shortest straight-line distance from start to finish (vector, can be zero after a round trip, |Displacement| ≤ Distance).",
+      "Step 2: Speed vs Velocity: Speed = Distance/Time (scalar); Velocity = Displacement/Time (vector, specifies direction).",
+      "Step 3: Uniform Circular Motion: Although speed remains constant, the direction of motion changes at every single point along the circle—so velocity changes continuously, making it accelerated motion."
+    ]
+  },
+  {
+    "id": "rep_9s_028",
+    "chapterName": "Motion",
+    "questionText": "A train starting from rest attains a velocity of 72 km/h in 5 minutes. Assuming uniform acceleration, find: (i) the acceleration, and (ii) the distance travelled by the train to attain this velocity.",
+    "mathExpression": "72 km/h = 72 × (5/18) = 20 m/s",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) a = 1/15 m/s² (≈ 0.067 m/s²); (ii) s = 3,000 m = 3 km.",
+    "explanationSteps": [
+      "Step 1: Convert to SI units: u = 0, v = 72 × (5/18) = 20 m/s, t = 5 × 60 = 300 s.",
+      "Step 2: Acceleration a = (v - u) / t = (20 - 0) / 300 = 1/15 m/s².",
+      "Step 3: Distance s = ut + ½at² = 0 + ½(1/15)(300)² = 90,000 / 30 = 3,000 m = 3 km."
+    ]
+  },
+  {
+    "id": "rep_9s_029",
+    "chapterName": "Motion",
+    "questionText": "Abdul drives to school at an average speed of 20 km/h and returns along the same route at 30 km/h. Calculate his average speed for the entire round trip. (Why is it NOT 25 km/h?)",
+    "mathExpression": "v_avg = Total Distance / Total Time = 2v₁v₂ / (v₁ + v₂)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Average speed = 24 km/h (spends more time at the slower speed of 20 km/h).",
+    "explanationSteps": [
+      "Step 1: Let one-way distance = x km ⇒ Total distance = 2x km.",
+      "Step 2: Time going t₁ = x/20 hr; Time returning t₂ = x/30 hr ⇒ Total time = x/20 + x/30 = (3x + 2x)/60 = 5x/60 = x/12 hr.",
+      "Step 3: Average Speed = Total Distance / Total Time = 2x / (x/12) = 24 km/h (average displacement = 0)."
+    ]
+  },
+  {
+    "id": "rep_9s_030",
+    "chapterName": "Force and Laws of Motion",
+    "questionText": "State Newton's Second Law of Motion and derive the mathematical formula F = ma. Define 1 Newton of force.",
+    "mathExpression": "F = (mv - mu) / t = m(v - u)/t = ma",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Rate of change of momentum is directly proportional to applied unbalanced force (F = ma); 1 N produces 1 m/s² acceleration in a 1 kg mass.",
+    "explanationSteps": [
+      "Step 1: Statement: The rate of change of momentum of an object is proportional to the applied unbalanced force in the direction of force.",
+      "Step 2: Initial momentum p₁ = mu, Final momentum p₂ = mv ⇒ Rate of change = (mv - mu)/t = m(v - u)/t = ma.",
+      "Step 3: Thus F ∝ ma ⇒ F = k·ma. Choosing SI unit so k = 1 gives F = ma.",
+      "Step 4: 1 Newton is the force that produces an acceleration of 1 m/s² in an object of mass 1 kg."
+    ]
+  },
+  {
+    "id": "rep_9s_031",
+    "chapterName": "Force and Laws of Motion",
+    "questionText": "Define Inertia and Newton's First Law of Motion. Explain why: (i) passengers fall forward when a moving bus brakes suddenly, (ii) dust falls off a carpet beaten with a stick, and (iii) luggage on a bus roof is tied with a rope.",
+    "mathExpression": "Inertia is directly proportional to Mass",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Inertia = natural tendency to resist change in state of rest/motion; (i) Inertia of motion, (ii) Inertia of rest, (iii) Inertia of rest & motion when starting/braking/turning.",
+    "explanationSteps": [
+      "Step 1: First Law (Law of Inertia): An object stays at rest or uniform straight-line motion unless acted upon by an external unbalanced force; heavier mass = greater inertia.",
+      "Step 2: (i) Sudden braking stops lower body with the bus, while upper body keeps moving forward due to Inertia of Motion.",
+      "Step 3: (ii) Beating sets carpet in motion while dust particles stay at rest due to Inertia of Rest and detach. (iii) Unsecured roof luggage slides backward on starting and forward on braking due to inertia."
+    ]
+  },
+  {
+    "id": "rep_9s_032",
+    "chapterName": "Force and Laws of Motion",
+    "questionText": "State Newton's Third Law of Motion. Explain why: (i) a gun recoils when a bullet is fired, (ii) a fireman struggles to hold a hose ejecting huge volumes of water, and (iii) action and reaction forces do NOT cancel each other.",
+    "mathExpression": "F_action = -F_reaction (act on TWO DIFFERENT bodies)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Every action has an equal and opposite reaction acting on TWO DIFFERENT objects (hence they never cancel); forward force on bullet/water creates equal backward reaction on gun/hose.",
+    "explanationSteps": [
+      "Step 1: Third Law: To every action, there is an equal and opposite reaction, and they always act on two different bodies.",
+      "Step 2: Gun Recoil & Fire Hose: Gun exerts a large forward force on the bullet (action) and the bullet exerts an equal backward force on the gun (reaction), causing recoil (slower because gun's mass is huge); similarly, forward water jet pushes the fire hose strongly backward.",
+      "Step 3: Why They Don't Cancel: Two equal and opposite forces cancel ONLY when acting on the SAME object; action and reaction always act on two DIFFERENT objects."
+    ]
+  },
+  {
+    "id": "rep_9s_033",
+    "chapterName": "Force and Laws of Motion",
+    "questionText": "A bullet of mass 20 g is horizontally fired with velocity 150 m/s from a pistol of mass 2 kg. Calculate the recoil velocity of the pistol. Also explain why a fielder pulls his hands backward while catching a cricket ball.",
+    "mathExpression": "m₁v₁ + m₂v₂ = 0 ⇒ v₂ = -(m₁v₁)/m₂",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Recoil velocity = -1.5 m/s (opposite to bullet); pulling hands back increases stopping time t, reducing impact force F = Δp/t.",
+    "explanationSteps": [
+      "Step 1: Bullet mass m₁ = 20 g = 0.02 kg, v₁ = +150 m/s; Pistol mass m₂ = 2 kg. Initial momentum = 0.",
+      "Step 2: By conservation of momentum: (0.02)(150) + 2(v₂) = 0 ⇒ 3 + 2v₂ = 0 ⇒ v₂ = -1.5 m/s (minus sign indicates backward recoil).",
+      "Step 3: Cricket Catch: Pulling hands back increases time 't' taken to bring fast ball's momentum to zero, reducing rate of change of momentum (force F = m(v-u)/t) so palms aren't hurt."
+    ]
+  },
+  {
+    "id": "rep_9s_034",
+    "chapterName": "Gravitation",
+    "questionText": "State the Universal Law of Gravitation and write its formula. Derive the relation between 'g' and 'G' (g = GM/R²) and explain why a stone and a feather fall at the same rate in vacuum.",
+    "mathExpression": "F = G(M·m)/d² | g = GM / R² ≈ 9.8 m/s²",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "F = GMm/d² (G = 6.67 × 10⁻¹¹ N·m²/kg²); g = GM/R² is completely independent of the falling object's mass 'm', so all objects fall identically in vacuum.",
+    "explanationSteps": [
+      "Step 1: Universal Law: Every object in the universe attracts every other object with a force directly proportional to the product of their masses and inversely proportional to the square of distance between them: F = G(Mm)/d².",
+      "Step 2: Relation between g & G: For mass m on Earth's surface (mass M, radius R), weight mg = GMm/R² ⇒ g = GM / R² ≈ 9.8 m/s².",
+      "Step 3: Equal Fall in Vacuum: Since g = GM/R² does NOT contain the mass 'm' of the falling object, a heavy stone and a light feather accelerate equally in vacuum (no air resistance)."
+    ]
+  },
+  {
+    "id": "rep_9s_035",
+    "chapterName": "Gravitation",
+    "questionText": "Differentiate between Mass and Weight (four points). Why is the weight of an object on the Moon equal to 1/6th of its weight on Earth? If an object weighs 60 N on Earth, what is its mass and weight on the Moon (g = 10 m/s²)?",
+    "mathExpression": "W = mg | W_moon = (1/6) W_earth",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mass is scalar constant everywhere (kg); Weight is vector gravitational force (N) varying with g; Moon has smaller mass & radius giving g_moon ≈ (1/6)g_earth; Mass = 6 kg (unchanged), Weight on Moon = 10 N.",
+    "explanationSteps": [
+      "Step 1: Mass vs Weight: Mass is quantity of matter (scalar, kg, constant everywhere, never zero); Weight W = mg is Earth's gravitational pull (vector, Newton, changes with location, zero at Earth's centre/space).",
+      "Step 2: Moon's Gravity: Substituting Moon's mass (7.36 × 10²² kg) and radius (1.74 × 10⁶ m) into g = GM/R² yields g_moon ≈ (1/6) g_earth.",
+      "Step 3: Numerical: Mass on Earth = W/g = 60 / 10 = 6 kg (stays 6 kg on Moon too!). Weight on Moon = 60 / 6 = 10 N."
+    ]
+  },
+  {
+    "id": "rep_9s_036",
+    "chapterName": "Gravitation",
+    "questionText": "State Archimedes' Principle and mention two of its applications. Explain why an iron nail sinks in water whereas a huge iron ship floats easily.",
+    "mathExpression": "Upthrust (Buoyant Force) = Weight of Fluid Displaced",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Immersed body experiences upward buoyant force equal to weight of fluid displaced; Applications: ships/submarines, lactometers (milk purity), hydrometers; Hollow ship displaces huge water volume so average density < water.",
+    "explanationSteps": [
+      "Step 1: Archimedes' Principle: When a body is immersed fully or partially in a fluid, it experiences an upward force (buoyancy) equal to the weight of the fluid displaced by it.",
+      "Step 2: Applications: Designing ships and submarines, Lactometers (testing purity of milk), and Hydrometers (measuring liquid density).",
+      "Step 3: Nail vs Ship: A solid iron nail has density > water (weight > upthrust) so it sinks; an iron ship is built hollow containing air so its average density is LESS than water and its broad hull displaces water heavier than itself, allowing it to float."
+    ]
+  },
+  {
+    "id": "rep_9s_037",
+    "chapterName": "Gravitation",
+    "questionText": "Differentiate between Thrust and Pressure. Why do school bags have wide straps, why are knives sharpened to thin edges, and why is it harder to stand on loose sand than lie down on it?",
+    "mathExpression": "Pressure = Thrust / Area (P = F / A, SI unit: Pascal)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Thrust is perpendicular force (N); Pressure is thrust per unit area (N/m² = Pa); Wide straps/lying down increase area reducing pressure; Sharp knife reduces area massively increasing cutting pressure.",
+    "explanationSteps": [
+      "Step 1: Thrust is the net force acting perpendicular to a surface (SI unit: Newton); Pressure = Thrust / Area (SI unit: N/m² or Pascal, inversely proportional to contact area).",
+      "Step 2: Wide Bag Straps & Lying on Sand: Larger contact area spreads the same weight (thrust) over a bigger area, lowering pressure on shoulders or sand.",
+      "Step 3: Sharp Knife: Tiny contact area concentrates even small hand force into immense pressure, cutting vegetables cleanly."
+    ]
+  },
+  {
+    "id": "rep_9s_038",
+    "chapterName": "Gravitation",
+    "questionText": "A ball is thrown vertically upwards with a velocity of 49 m/s. Calculate: (i) the maximum height to which it rises, and (ii) the total time it takes to return to the surface of the Earth (g = 9.8 m/s²).",
+    "mathExpression": "v² = u² - 2gh | T = 2u / g",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "(i) Max height h = 122.5 m; (ii) Total time = 10 s.",
+    "explanationSteps": [
+      "Step 1: Given u = 49 m/s, v = 0 (at top), a = -g = -9.8 m/s².",
+      "Step 2: Using v² - u² = 2(-g)h: 0 - 49² = -2(9.8)h ⇒ h = 2,401 / 19.6 = 122.5 m.",
+      "Step 3: Time of ascent t = (u - v)/g = 49 / 9.8 = 5 s ⇒ Total time (ascent + descent) = 2 × 5 = 10 s."
+    ]
+  },
+  {
+    "id": "rep_9s_039",
+    "chapterName": "Work and Energy",
+    "questionText": "Define Kinetic Energy and derive the expression E_k = ½mv² for a moving body of mass m and velocity v. Calculate the work required to increase the velocity of a 1,500 kg car from 36 km/h to 72 km/h.",
+    "mathExpression": "E_k = ½mv² | W = ΔE_k = ½m(v² - u²)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "E_k = ½mv² (derived via W = Fs and v² = 2as); Work done on car = 2,25,000 J (225 kJ).",
+    "explanationSteps": [
+      "Step 1: Derivation: Let constant force F accelerate a stationary body (u = 0) of mass m over distance s to velocity v. Work W = F·s = (ma)·s.",
+      "Step 2: From v² - u² = 2as (with u = 0), s = v² / (2a). Substituting s gives W = ma(v²/2a) = ½mv² = Kinetic Energy E_k.",
+      "Step 3: Numerical: u = 36 km/h = 10 m/s; v = 72 km/h = 20 m/s; m = 1,500 kg.",
+      "Step 4: Work done W = ΔE_k = ½ × 1,500 × (20² - 10²) = 750 × 300 = 2,25,000 J = 225 kJ."
+    ]
+  },
+  {
+    "id": "rep_9s_040",
+    "chapterName": "Work and Energy",
+    "questionText": "State the Law of Conservation of Energy. Prove mathematically that total mechanical energy (PE + KE) of a freely falling body of mass m dropped from height h remains constant throughout its fall.",
+    "mathExpression": "Total Mechanical Energy = mgh (at top, midpoint & just before ground)",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Energy can neither be created nor destroyed, only transformed; Total E = PE + KE = mgh at every point of free fall.",
+    "explanationSteps": [
+      "Step 1: At Top (height h, u = 0): PE = mgh, KE = 0 ⇒ Total E = mgh.",
+      "Step 2: After falling distance x (remaining height h - x): v² = 0 + 2gx ⇒ KE = ½m(2gx) = mgx; PE = mg(h - x) ⇒ Total E = mgx + mgh - mgx = mgh.",
+      "Step 3: Just before hitting ground (h = 0): v² = 2gh ⇒ KE = mgh, PE = 0 ⇒ Total E = mgh.",
+      "Step 4: Hence mechanical energy stays strictly conserved at mgh throughout the fall."
+    ]
+  },
+  {
+    "id": "rep_9s_041",
+    "chapterName": "Work and Energy",
+    "questionText": "Define Power and its SI unit (1 Watt). Define the commercial unit of electrical energy (1 kWh) and convert 1 kWh into Joules. Calculate the energy consumed in units (kWh) by a 1,500 W electric heater used for 10 hours.",
+    "mathExpression": "1 kWh = 3.6 × 10⁶ J | Energy (kWh) = Power(kW) × Time(h)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Power = W/t (1 W = 1 J/s); 1 kWh = 3.6 × 10⁶ J; Heater consumes 15 units (15 kWh).",
+    "explanationSteps": [
+      "Step 1: Power is the rate of doing work (P = W/t); 1 Watt = 1 Joule of work done per second.",
+      "Step 2: 1 kWh = 1,000 W × 3,600 s = 3,600,000 J = 3.6 × 10⁶ J (1 commercial 'unit' of electricity).",
+      "Step 3: Heater Power = 1,500 W = 1.5 kW; Time = 10 h ⇒ Energy = 1.5 × 10 = 15 kWh (15 units)."
+    ]
+  },
+  {
+    "id": "rep_9s_042",
+    "chapterName": "Work and Energy",
+    "questionText": "State the two essential conditions for scientific work to be done. Explain positive, negative, and zero work with one example each (e.g., a coolie walking horizontally with a load on his head).",
+    "mathExpression": "W = F · s · cosθ (Zero work when θ = 90° or s = 0)",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Needs (1) force acting and (2) displacement along force; Coolie does ZERO work against gravity because upward force is perpendicular (90°) to horizontal displacement.",
+    "explanationSteps": [
+      "Step 1: Two Conditions: (i) A force must act on the object, and (ii) the object must be displaced in the direction of force (not perpendicular).",
+      "Step 2: Positive Work (force & displacement same direction — lifting a bucket); Negative Work (opposite direction — friction stopping a moving car).",
+      "Step 3: Zero Work (s = 0 like pushing a wall, OR θ = 90° like a coolie carrying a load on his head on a flat platform or Earth revolving around Sun)."
+    ]
+  },
+  {
+    "id": "rep_9s_043",
+    "chapterName": "Sound",
+    "questionText": "Define Wavelength (λ), Frequency (ν), Time Period (T), and Amplitude of a sound wave. Establish the relation v = νλ. A sound wave has frequency 2 kHz and wavelength 35 cm; how long will it take to travel 1.5 km?",
+    "mathExpression": "v = ν · λ | T = 1 / ν",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "v = λ/T = νλ; Wave speed v = 700 m/s; Time for 1.5 km = 2.14 s.",
+    "explanationSteps": [
+      "Step 1: Speed = Distance / Time = Wavelength / Time Period = λ / T. Since frequency ν = 1/T, we get v = νλ.",
+      "Step 2: Numerical: ν = 2 kHz = 2,000 Hz; λ = 35 cm = 0.35 m ⇒ v = 2,000 × 0.35 = 700 m/s.",
+      "Step 3: Time to travel 1.5 km (1,500 m): t = d / v = 1,500 / 700 ≈ 2.14 seconds."
+    ]
+  },
+  {
+    "id": "rep_9s_044",
+    "chapterName": "Sound",
+    "questionText": "What is an Echo? Derive the minimum distance required to hear a distinct echo in air at 22°C (speed of sound = 344 m/s). Differentiate between Echo and Reverberation, and state two ways auditoriums reduce reverberation.",
+    "mathExpression": "2d = v × 0.1 s ⇒ d = (344 × 0.1)/2 = 17.2 m",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Minimum distance = 17.2 m (persistence of hearing = 0.1 s); Reverberation = persistence of sound via repeated reflections; reduced using sound-absorbent fiberboard, heavy curtains, and cushioned seats.",
+    "explanationSteps": [
+      "Step 1: Echo: Distinct reflected sound heard after original sound. Sensation of sound persists in human brain for 0.1 s.",
+      "Step 2: Minimum Distance: Total round-trip distance 2d = v × t = 344 × 0.1 = 34.4 m ⇒ d = 34.4 / 2 = 17.2 m.",
+      "Step 3: Reverberation: Repeated multiple reflections causing sound to persist and overlap excessively in large halls.",
+      "Step 4: Reduction: Cover roofs/walls with compressed fibreboard, rough plaster, or draperies, and install sound-absorbing cushioned seats."
+    ]
+  },
+  {
+    "id": "rep_9s_045",
+    "chapterName": "Sound",
+    "questionText": "What is Ultrasound (> 20,000 Hz) and Infrasound (< 20 Hz)? State four industrial and medical applications of Ultrasound (e.g., Echocardiography, Ultrasonography, detecting metal cracks, cleaning hard-to-reach parts).",
+    "mathExpression": "Audible Range (Humans): 20 Hz to 20,000 Hz (20 kHz)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Infrasound < 20 Hz (whales/elephants/earthquakes); Ultrasound > 20 kHz (bats/dolphins); Uses: cleaning spiral tubes, detecting internal metal flaws, echocardiography, ultrasonography, breaking kidney stones.",
+    "explanationSteps": [
+      "Step 1: Ranges: Audible (20 Hz–20 kHz), Infrasound (< 20 Hz — whales, elephants, rhinoceroses), Ultrasound (> 20 kHz — dolphins, bats, porpoises).",
+      "Step 2: Industrial Uses: (i) Cleaning intricate parts (spiral tubes, electronic components) via high-frequency vibrations; (ii) Detecting internal cracks/flaws in metal blocks for bridges/machines.",
+      "Step 3: Medical Uses: (iii) Echocardiography (imaging heart) & Ultrasonography (imaging internal organs/foetus); (iv) Breaking tiny kidney stones into fine grains flushed out in urine."
+    ]
+  },
+  {
+    "id": "rep_9s_046",
+    "chapterName": "Sound",
+    "questionText": "Differentiate between Longitudinal Waves and Transverse Waves (three points). Explain how Pitch depends on Frequency and Loudness depends on Amplitude.",
+    "mathExpression": "Sound in air = Longitudinal wave (Compressions & Rarefactions)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Longitudinal: particles vibrate parallel to wave propagation (compressions/rarefactions — sound); Transverse: vibrate perpendicular (crests/troughs — light/water ripples); Higher frequency = higher pitch, larger amplitude = louder sound.",
+    "explanationSteps": [
+      "Step 1: Longitudinal Waves (Sound): Medium particles oscillate PARALLEL to direction of wave propagation, forming alternate high-pressure Compressions and low-pressure Rarefactions.",
+      "Step 2: Transverse Waves (Light, string waves): Particles oscillate PERPENDICULAR to wave propagation, forming Crests and Troughs.",
+      "Step 3: Pitch vs Loudness: Higher frequency produces a sharper/shriller high-pitched sound (bird vs lion); larger amplitude of vibration produces a louder sound."
+    ]
+  },
+  {
+    "id": "rep_9s_047",
+    "chapterName": "Improvement in Food Resources",
+    "questionText": "Differentiate between Manures and Fertilisers (four points), and between Macronutrients and Micronutrients for plants with three examples each.",
+    "mathExpression": "Macro (6): N, P, K, Ca, Mg, S | Micro (7): Fe, Mn, B, Zn, Cu, Mo, Cl",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Manure is organic decomposed waste enriching humus/water-holding (slow, eco-friendly); Fertiliser is factory-made inorganic NPK (fast, nutrient-specific, harms soil microbes/causes water pollution on overuse).",
+    "explanationSteps": [
+      "Step 1: Manure: Natural organic matter (compost, vermicompost, green manure) rich in humus; improves sandy soil water-holding and clayey soil drainage without polluting, though bulky and less nutrient-specific.",
+      "Step 2: Fertilisers: Commercially synthesized inorganic nutrients (N, P, K — urea, DAP); ensure rapid high yields, but continuous overuse destroys soil fertility, harms microbes, and causes eutrophication.",
+      "Step 3: Macronutrients (needed in large quantities: N, P, K, Ca, Mg, S) vs Micronutrients (trace quantities: Fe, Mn, B, Zn, Cu, Mo, Cl)."
+    ]
+  },
+  {
+    "id": "rep_9s_048",
+    "chapterName": "Improvement in Food Resources",
+    "questionText": "Differentiate between Mixed Cropping, Inter-cropping, and Crop Rotation with one example each. State three desirable traits targeted in Crop Variety Improvement (hybridisation).",
+    "mathExpression": "Inter-cropping = Definite row pattern (Soyabean + Maize)",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 5,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Mixed cropping grows 2+ crops randomly together (wheat + gram); Inter-cropping grows them in definite alternating rows (soyabean + maize); Crop rotation grows different crops sequentially on same land.",
+    "explanationSteps": [
+      "Step 1: Mixed Cropping: Growing two or more crops simultaneously on the same field without fixed rows (e.g., wheat + gram, groundnut + sunflower) — acts as insurance against failure of one crop.",
+      "Step 2: Inter-cropping: Growing two or more crops simultaneously in a DEFINITE ROW PATTERN (e.g., soyabean + maize) with differing nutrient needs — prevents pests spreading across the field and maximises nutrient use.",
+      "Step 3: Crop Rotation: Growing different crops in a pre-planned succession on the same land (e.g., cereal followed by legume to replenish soil nitrogen).",
+      "Step 4: Crop Variety Improvement goals: Higher yield, improved quality, biotic/abiotic resistance, shorter maturity duration, wider adaptability, and dwarfness in cereals."
+    ]
+  },
+  {
+    "id": "rep_9s_049",
+    "chapterName": "Improvement in Food Resources",
+    "questionText": "Explain Composite Fish Culture (Poly-culture) with its 5–6 non-competing fish species across pond zones. What is its main problem and how is it solved?",
+    "mathExpression": "Surface: Catla | Middle: Rohu | Bottom: Mrigal & Common Carp | Weeds: Grass Carp",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "5–6 species with distinct feeding zones grown in one pond (Catla surface, Rohu middle, Mrigal/Common carp bottom, Grass carp weeds); Main problem: many breed only in monsoon (impure seed mix) — solved via Hormonal Stimulation.",
+    "explanationSteps": [
+      "Step 1: Composite Fish Culture grows 5–6 local and imported fish species together in a single pond with non-overlapping food habits so all pond food is utilised without competition.",
+      "Step 2: Feeding Zones: Catlas (surface feeders), Rohus (middle-zone feeders), Mrigals & Common Carps (bottom feeders), and Grass Carps (feed on aquatic weeds).",
+      "Step 3: Problem & Solution: Most carps breed ONLY during monsoon, causing lack of pure good-quality fish seed; solved by breeding them in ponds using Hormonal Stimulation to obtain pure seed year-round."
+    ]
+  },
+  {
+    "id": "rep_9s_050",
+    "chapterName": "Improvement in Food Resources",
+    "questionText": "Differentiate between: (i) Kharif Crops and Rabi Crops, (ii) Broilers and Layers in poultry farming, and (iii) State why Italian bee (Apis mellifera) is preferred for commercial honey production.",
+    "mathExpression": "Kharif: June–Oct (Paddy/Maize) | Rabi: Nov–Apr (Wheat/Mustard)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE / MP Board",
+    "exactAnswer": "Kharif (rainy June–Oct: paddy, soyabean, cotton) vs Rabi (winter Nov–Apr: wheat, gram, mustard); Broilers (meat, protein/fat-rich feed) vs Layers (eggs); Apis mellifera collects more honey, stings less, breeds well, stays longer in hives.",
+    "explanationSteps": [
+      "Step 1: Kharif vs Rabi: Kharif crops grow in rainy season June–Oct (paddy, soyabean, pigeon pea, maize, cotton); Rabi crops grow in winter Nov–Apr (wheat, gram, peas, mustard, linseed).",
+      "Step 2: Poultry: Layers are raised for egg production; Broilers are raised for meat (fed vitamin A/K, protein, and fat-rich rations for rapid growth).",
+      "Step 3: Italian Bee (Apis mellifera): Preferred over local bees for high honey collection capacity, gentle (stings less), stays in a given beehive for long periods, and breeds very well."
+    ]
+  }
+]

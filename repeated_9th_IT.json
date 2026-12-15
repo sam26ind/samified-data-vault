@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "rep_9it_001",
+    "chapterName": "Communication Skills - I",
+    "questionText": "Define Communication and explain the 7 Cs of Effective Communication. Differentiate between Verbal, Non-Verbal, and Visual Communication with two examples each.",
+    "mathExpression": "7 Cs: Clear | Concise | Concrete | Correct | Coherent | Complete | Courteous",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Exchange of information via speaking, writing, or signs; 7 Cs ensure clarity and courtesy; Verbal uses words (oral/written), Non-verbal uses gestures/posture/eye contact, Visual uses traffic signs/icons.",
+    "explanationSteps": [
+      "Step 1: Communication Cycle involves Sender → Encoding → Message → Channel → Receiver → Decoding → Feedback.",
+      "Step 2: 7 Cs: Clear (plain goal), Concise (brief, no filler), Concrete (exact facts), Correct (error-free), Coherent (logical flow), Complete (all details), Courteous (polite).",
+      "Step 3: Types: Verbal (phone call, email), Non-Verbal (smile, handshake, eye contact, tone — ~93% impact), Visual (no-smoking symbol, zebra crossing, danger skull icon)."
+    ]
+  },
+  {
+    "id": "rep_9it_002",
+    "chapterName": "Communication Skills - I",
+    "questionText": "What are the main factors (Perspectives) that act as barriers to effective communication? Explain the four parts of a sentence (Subject, Verb, Object) and types of sentences.",
+    "mathExpression": "Barriers: Language | Visual Perception | Past Experience | Prejudice | Feelings | Environment",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Perspectives like prejudice, language mismatch, past negative experiences, emotions, and noisy environment distort messages; 4 sentence types: Declarative, Interrogative, Exclamatory, Imperative.",
+    "explanationSteps": [
+      "Step 1: Perspectives in Communication: Language/jargon differences, Prejudice (pre-formed bias), Past experiences, Visual perception, Strong feelings/anger, Cultural differences, and Environmental noise.",
+      "Step 2: Sentence Structure: Subject (doer) + Verb (action) + Object (receiver of action).",
+      "Step 3: Types of Sentences: Declarative (statement '.'), Interrogative (question '?'), Exclamatory (strong emotion '!'), Imperative (command/request)."
+    ]
+  },
+  {
+    "id": "rep_9it_003",
+    "chapterName": "Self-Management Skills - I",
+    "questionText": "What is Self-Management? Explain its three core positive skills (Self-Control, Self-Confidence, Time Management) and how Strength and Weakness Analysis improves personal growth.",
+    "mathExpression": "Strengths (What I do well) vs Weaknesses (Areas to improve)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Ability to regulate emotions, thoughts, and behaviours effectively to achieve goals; Strength-Weakness analysis identifies talents to leverage and gaps to convert into strengths.",
+    "explanationSteps": [
+      "Step 1: Self-Management means taking responsibility for your habits, discipline, emotions, and time without constant external supervision.",
+      "Step 2: Core Skills: Self-awareness, Self-confidence (believing in one's ability), Positive thinking, Personal hygiene/grooming, and Time management.",
+      "Step 3: Strength & Weakness Analysis: Listing what you excel at (strengths) and honest areas of improvement (weaknesses) helps set realistic study/career goals and turn weaknesses into skills."
+    ]
+  },
+  {
+    "id": "rep_9it_004",
+    "chapterName": "Self-Management Skills - I",
+    "questionText": "State four factors that build Self-Confidence and explain the importance of Positive Thinking and Personal Grooming in workplace success.",
+    "mathExpression": "Confidence Builders: Social | Cultural | Physical Factors + Positive Attitude",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Confidence grows via thorough preparation, positive self-talk, learning from failures, and supportive peers; Positive thinking fuels resilience while grooming creates a clean, confident first impression.",
+    "explanationSteps": [
+      "Step 1: Factors Affecting Self-Confidence: Social (family/peer encouragement), Cultural (values/exposure), and Physical (health, posture, neatness).",
+      "Step 2: Building Confidence: Appreciate small achievements, accept mistakes as learning steps, stay organised, and surround yourself with positive people.",
+      "Step 3: Personal Hygiene & Grooming: Clean attire, tidy hair, and good posture keep you healthy, boost inner confidence, and project professionalism."
+    ]
+  },
+  {
+    "id": "rep_9it_005",
+    "chapterName": "ICT Skills - I",
+    "questionText": "What is ICT (Information and Communication Technology)? Differentiate between Hardware and Software, and between RAM and ROM with two examples each.",
+    "mathExpression": "IPO Cycle: Input → Process (CPU) → Output | RAM (Volatile) vs ROM (Non-volatile)",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "ICT covers tools to store, process, and share digital information; Hardware is tangible (keyboard, CPU), Software is intangible programs (OS, Writer); RAM is volatile temporary workspace, ROM is non-volatile permanent boot firmware.",
+    "explanationSteps": [
+      "Step 1: ICT includes smartphones, computers, radio, TV, and internet enabling rapid communication, banking, education, and e-governance.",
+      "Step 2: Hardware vs Software: Hardware refers to physical touchable parts (monitor, mouse, motherboard, printer); Software is the set of digital instructions (Windows, Ubuntu, LibreOffice).",
+      "Step 3: RAM vs ROM: RAM loses all unsaved data when power turns off (volatile); ROM retains startup BIOS instructions permanently (non-volatile)."
+    ]
+  },
+  {
+    "id": "rep_9it_006",
+    "chapterName": "ICT Skills - I",
+    "questionText": "Explain the basic components of an Email address (username@domain) and differentiate between CC (Carbon Copy) and BCC (Blind Carbon Copy). State three cyber safety rules while browsing the internet.",
+    "mathExpression": "Email: student2026@gmail.com | CC (Visible to all) vs BCC (Hidden recipients)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "CC shares a copy visibly with everyone; BCC sends a secret copy so other recipients cannot see BCC addresses; Safety: use strong passwords, check HTTPS padlock, never click phishing links/OTPs.",
+    "explanationSteps": [
+      "Step 1: Email Structure: Consists of unique Username + '@' symbol + Domain name (e.g., ravi.sharma@gmail.com).",
+      "Step 2: CC vs BCC: Recipients in CC (Carbon Copy) are visible to all email receivers; recipients in BCC (Blind Carbon Copy) stay hidden from everyone else, protecting privacy in bulk emails.",
+      "Step 3: Internet Safety: Use strong alphanumeric passwords, verify 'https://' padlock on banking/shopping sites, log out on public PCs, and never share OTPs or open suspicious attachments."
+    ]
+  },
+  {
+    "id": "rep_9it_007",
+    "chapterName": "ICT Skills - I",
+    "questionText": "Name four common Input Devices and four Output Devices. Define Peripheral Devices, Operating System (OS), and Web Browser with examples.",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Input: Keyboard, Mouse, Scanner, Microphone; Output: Monitor, Printer, Speaker, Projector; OS (Windows/Linux/Android) manages hardware & user interface; Browser (Chrome/Firefox) accesses web pages.",
+    "explanationSteps": [
+      "Step 1: Input Devices feed data into computer (Keyboard, Mouse, Scanner, Barcode reader, Microphone); Output Devices display/produce results (Monitor, Printer, Speakers, Plotter).",
+      "Step 2: Peripheral Devices are external hardware components attached to the CPU via ports (USB, HDMI, Bluetooth) to expand functionality.",
+      "Step 3: Operating System (Windows, Linux, macOS, Android) acts as the bridge between user and hardware; Web Browser (Google Chrome, Mozilla Firefox, Edge) retrieves and displays websites."
+    ]
+  },
+  {
+    "id": "rep_9it_008",
+    "chapterName": "Entrepreneurial Skills - I",
+    "questionText": "Who is an Entrepreneur? Differentiate between Wage Employment and Entrepreneurship (three points) and classify business activities into Product, Service, and Hybrid businesses.",
+    "mathExpression": "Hybrid Business = Product + Service (e.g., Restaurant serving food + hospitality)",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "An entrepreneur spots market needs, innovates, and bears risk to create a venture; Wage earner works for fixed salary with zero ownership risk; Businesses: Product (goods), Service (skills/expertise), Hybrid (both, e.g., restaurant).",
+    "explanationSteps": [
+      "Step 1: Entrepreneurship vs Wage Employment: Entrepreneurs own the business, innovate, create jobs, and bear financial risk for variable profit; Wage employees work for an employer for fixed salary with low risk.",
+      "Step 2: Product vs Service Business: Product business sells tangible physical items (sports shop, bakery); Service business provides intangible expertise (salon, coaching centre, taxi).",
+      "Step 3: Hybrid Business combines both tangible products and services (e.g., a restaurant sells cooked food AND dining service)."
+    ]
+  },
+  {
+    "id": "rep_9it_009",
+    "chapterName": "Entrepreneurial Skills - I",
+    "questionText": "State five key qualities/characteristics of a successful Entrepreneur and explain the four main steps of the Entrepreneurship Development Process.",
+    "mathExpression": "Idea → Gathering Resources → Starting & Managing → Growing the Business",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Qualities: Patience, Positivity, Hard work, Confidence, Creativity/Innovation, Calculated Risk-taking; Process: Business Idea → Getting money & material → Understanding customer needs → Improving product/service.",
+    "explanationSteps": [
+      "Step 1: Qualities: Patience during setbacks, Positivity, Hard work & perseverance, Self-confidence, Openness to trial-and-error innovation, and Calculated risk-taking.",
+      "Step 2: Stage 1–2: Identify a viable Business Idea solving a real customer problem, then arrange startup capital, materials, and space.",
+      "Step 3: Stage 3–4: Listen carefully to customer feedback and continuously improve quality to grow the venture sustainably."
+    ]
+  },
+  {
+    "id": "rep_9it_010",
+    "chapterName": "Green Skills - I",
+    "questionText": "What is Sustainable Development and what is a Green Economy? Differentiate between Renewable and Non-Renewable Natural Resources and explain the 3Rs (Reduce, Reuse, Recycle).",
+    "mathExpression": "Green Economy = Low Carbon + Resource Efficient + Socially Inclusive",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Meeting present needs without harming future generations; Renewable (solar, wind, water) replenish naturally vs Non-renewable (coal, petroleum) are exhaustible; 3Rs minimise waste and ecological footprint.",
+    "explanationSteps": [
+      "Step 1: Sustainable Development balances economic growth, environmental protection, and social wellbeing without depleting resources for future generations.",
+      "Step 2: Renewable vs Non-Renewable: Renewable resources regenerate naturally (sunlight, wind, forests, water); Non-renewable fossil fuels (coal, crude oil, natural gas) take millions of years to form and exhaust permanently.",
+      "Step 3: 3Rs: Reduce (buy/consume less plastic & electricity), Reuse (repurpose jars, bags, paper), Recycle (reprocess paper, glass, metal, e-waste into new products)."
+    ]
+  },
+  {
+    "id": "rep_9it_011",
+    "chapterName": "Green Skills - I",
+    "questionText": "Name any four Green Jobs/Sectors promoting a Green Economy in India (e.g., Solar/Wind Energy, Organic Farming, Green Building, Waste Management) and explain soil conservation methods.",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Green sectors: Renewable energy (solar technician), Eco-friendly agriculture (organic farming), Green construction, Water/waste management, Eco-tourism; Soil conserved via afforestation, terrace farming, and crop rotation.",
+    "explanationSteps": [
+      "Step 1: Green Skills are technical and behavioural skills that adapt products and services to climate change and environmental regulations.",
+      "Step 2: Key Green Sectors: Renewable Energy (solar/wind installation), Sustainable Agriculture (organic/vermicompost farming), Green Transportation (EVs), Waste Management/Recycling, and Eco-friendly Construction.",
+      "Step 3: Soil Conservation: Afforestation (planting trees), contour ploughing/terrace farming on hills, preventing overgrazing, and avoiding excessive chemical pesticides."
+    ]
+  },
+  {
+    "id": "rep_9it_012",
+    "chapterName": "Communication Skills - I",
+    "questionText": "Explain the role of Feedback in the communication cycle and list four types of Non-Verbal cues (Body Language, Paralanguage, Eye Contact, Space/Proxemics).",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Feedback confirms whether the receiver accurately understood the message, closing the communication loop; Non-verbal cues include facial expressions, posture, gestures, eye contact, and tone/pitch (paralanguage).",
+    "explanationSteps": [
+      "Step 1: Feedback is the receiver's response back to the sender—without it, the sender never knows if the message was received or understood properly.",
+      "Step 2: Good feedback is specific, timely, polite, and supportive.",
+      "Step 3: Non-verbal cues: Facial expressions (smile/frown), Gestures (nodding), Posture (upright confidence), Eye contact (attentiveness), and Paralanguage (tone, speed, volume)."
+    ]
+  },
+  {
+    "id": "rep_9it_013",
+    "chapterName": "ICT Skills - I",
+    "questionText": "What is a Computer Network? Differentiate between LAN, MAN, and WAN with one example each, and define URL and ISP.",
+    "mathExpression": "LAN (School/Office) < MAN (City) < WAN (Internet — Global)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "LAN spans a building (school lab), MAN spans a city (cable TV), WAN spans countries/globe (Internet); URL = unique web address; ISP = Internet Service Provider (Jio, Airtel, BSNL).",
+    "explanationSteps": [
+      "Step 1: LAN (Local Area Network) connects devices in a small room/school/office; MAN (Metropolitan Area Network) covers a city; WAN (Wide Area Network) links networks worldwide (e.g., Internet).",
+      "Step 2: URL (Uniform Resource Locator) is the unique address of a webpage (e.g., https://www.cbse.gov.in).",
+      "Step 3: ISP (Internet Service Provider) is a telecom company providing internet connectivity (e.g., Airtel, Jio, BSNL)."
+    ]
+  },
+  {
+    "id": "rep_9it_014",
+    "chapterName": "Self-Management Skills - I",
+    "questionText": "Differentiate between Interests and Abilities (Strengths) with examples. Why is self-awareness essential for career planning?",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2022,
+      2024
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Interests are activities you enjoy doing in free time; Abilities are natural or acquired skills you perform well; aligning both leads to high motivation and career success.",
+    "explanationSteps": [
+      "Step 1: Interests are hobbies or topics you feel curious about and enjoy doing (e.g., loving music or coding).",
+      "Step 2: Abilities (Strengths) are capabilities you actually execute proficiently (e.g., solving math quickly or speaking fluently).",
+      "Step 3: Self-awareness helps match your interests with your abilities—or deliberately build skills in areas you love."
+    ]
+  },
+  {
+    "id": "rep_9it_015",
+    "chapterName": "Green Skills - I",
+    "questionText": "List four major causes of Environmental Pollution (Air, Water, Soil, Noise) and suggest four practical daily habits students can adopt to conserve energy and water.",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Causes: vehicle/factory emissions, untreated sewage/plastics, chemical fertilisers, deforestation; Student habits: switch off idle fans/LEDs, use public transport/cycle, fix leaking taps, carry cloth bags & refillable bottles.",
+    "explanationSteps": [
+      "Step 1: Causes: Fossil-fuel combustion & industrial smoke (Air), industrial effluents & plastic dumping (Water), chemical overuse & landfills (Soil), loudspeakers/traffic (Noise).",
+      "Step 2: Energy Saving: Switch off lights/computers when not in use, use LED bulbs, walk/cycle short distances, and maximise natural daylight.",
+      "Step 3: Water & Waste Saving: Turn off tap while brushing, harvest rainwater, segregate wet/dry waste, and refuse single-use plastics."
+    ]
+  },
+  {
+    "id": "rep_9it_016",
+    "chapterName": "Introduction to IT-ITeS Industry",
+    "questionText": "Differentiate between IT (Information Technology) and ITeS (Information Technology enabled Services). Explain the role of BPO (Business Process Outsourcing) and BPM (Business Process Management) in India's economy.",
+    "mathExpression": "IT = Creating/Managing Tech | ITeS = Delivering Services using IT (BPO, Call Centres, Medical Transcription)",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "IT means creating, storing, and exchanging electronic data; ITeS uses IT to deliver remote services (BPO, call centres, payroll, GIS); India's BPM industry boosts GDP, exports, and skilled youth employment.",
+    "explanationSteps": [
+      "Step 1: IT vs ITeS: IT covers hardware/software infrastructure for managing digital information; ITeS ('web-enabled / remote services') applies IT to improve business efficiency across finance, HR, customer support, and healthcare.",
+      "Step 2: BPO (Business Process Outsourcing): Contracting specific operations (call centres, billing, data entry, legal/medical transcription) to specialised third-party service providers.",
+      "Step 3: BPM Industry in India: Employs millions of skilled graduates, attracts global MNCs (GICs) and Indian Service Providers (ISPs), fuels exports, and raises living standards."
+    ]
+  },
+  {
+    "id": "rep_9it_017",
+    "chapterName": "Introduction to IT-ITeS Industry",
+    "questionText": "Explain five major applications of IT in everyday life: (i) Education (LMS & Smart Classes), (ii) Healthcare (CAT, MRI, ECG), (iii) Banking (ATM, NEFT/UPI), (iv) E-Commerce, and (v) E-Governance.",
+    "mathExpression": "MRI (Magnetic Resonance Imaging) | ECG (Electrocardiogram) | LMS (Learning Management System)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "IT enables interactive LMS classrooms, MRI/CAT/ECG diagnostics, 24×7 online banking & ATMs, online shopping, and transparent digital government portals (Aadhaar, Passport, DigiLocker).",
+    "explanationSteps": [
+      "Step 1: Education: Smart boards, animations, online tests, digital libraries, and LMS (Learning Management Systems) allow anytime-anywhere learning.",
+      "Step 2: Healthcare: Computerised diagnostic machines — CAT scan (3D body images), MRI (magnetic/radio imaging), ECG (heart electrical waves), EEG (brain), and Electronic Health Records.",
+      "Step 3: Banking & E-Commerce: Online fund transfers (NEFT/RTGS/UPI), ATMs, e-passbooks, and 24×7 online shopping/ticket booking.",
+      "Step 4: E-Governance: Digital citizen services like filing income tax, DigiLocker, Aadhaar updates, and online railway reservations (IRCTC)."
+    ]
+  },
+  {
+    "id": "rep_9it_018",
+    "chapterName": "Introduction to IT-ITeS Industry",
+    "questionText": "Compare the three main types of organisations in the Indian IT-BPM sector: MNCs (Multinational Companies), ISPs (Indian Service Providers), and GICs (Global In-house Centers).",
+    "mathExpression": "MNCs (Global HQ) | ISPs (Indian HQ: TCS, Infosys) | GICs (Captive Centres for Parent Firm)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "MNCs have HQs outside India operating globally; ISPs are headquartered in India serving global clients (TCS, Infosys, Wipro); GICs exclusively serve their own foreign parent company.",
+    "explanationSteps": [
+      "Step 1: MNCs (Multinational Companies): Headquartered outside India with branches across multiple countries serving worldwide clients.",
+      "Step 2: ISPs (Indian Service Providers): Born and headquartered in India with global delivery centres serving international clients (e.g., TCS, Infosys, Wipro, HCL).",
+      "Step 3: GICs (Global In-house Centers / Captive Centres): Set up in India by foreign corporations exclusively to support their OWN parent organisation's IT/R&D operations (not external clients)."
+    ]
+  },
+  {
+    "id": "rep_9it_019",
+    "chapterName": "Introduction to IT-ITeS Industry",
+    "questionText": "What is a Learning Management System (LMS)? State four ways students and teachers benefit from using an LMS.",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Software platform for delivering and tracking online courses; lets students access lessons/videos anytime, submit assignments online, take automated quizzes, and allows parents/teachers to monitor progress.",
+    "explanationSteps": [
+      "Step 1: LMS is a digital platform used by schools/colleges to host lessons, track attendance, and evaluate student progress online.",
+      "Step 2: Student Benefits: Learn anytime/anywhere at own pace, submit assignments digitally, and participate in co-curricular forums.",
+      "Step 3: Teacher & Parent Benefits: Share multimedia resources easily, auto-grade quizzes, and monitor student performance transparently."
+    ]
+  },
+  {
+    "id": "rep_9it_020",
+    "chapterName": "Introduction to IT-ITeS Industry",
+    "questionText": "Distinguish between Data and Information with an example, and explain how IT is used in Science, Engineering (CAD/CAM), and Publishing.",
+    "mathExpression": "Raw Facts (Data) → Processing → Meaningful Result (Information)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Data is raw unprocessed facts (individual marks: 85, 90, 95); Information is processed meaningful output (Report Card Average: 90%); Engineers use CAD/CAM for 3D design & precision manufacturing.",
+    "explanationSteps": [
+      "Step 1: Data vs Information: Data consists of raw unorganised facts/numbers (e.g., daily temperatures); Information is processed, structured data useful for decisions (e.g., monthly weather forecast).",
+      "Step 2: Science & Engineering: Supercomputers run weather/space simulations, while CAD (Computer-Aided Design) and CAM (Computer-Aided Manufacturing) design cars, bridges, and aircraft.",
+      "Step 3: Publishing: Desktop Publishing (DTP) software formats books, newspapers, and e-books rapidly."
+    ]
+  },
+  {
+    "id": "rep_9it_021",
+    "chapterName": "Data Entry and Keyboarding Skills",
+    "questionText": "What is Touch Typing? Name the Home Row keys for the left and right hands, the two Guide Keys, and state four ergonomic posture rules for healthy typing.",
+    "mathExpression": "Home Row: A S D F (Left) & J K L ; (Right) | Guide Keys: F and J (tactile bumps)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Typing without looking at the keyboard using muscle memory; Home Row = ASDF (left) & JKL; (right); Guide keys = F and J (raised bumps); Posture: straight back, feet flat, eyes level with screen (60–65 cm), wrists unbent.",
+    "explanationSteps": [
+      "Step 1: Touch Typing: Method of fast, accurate typing using all 10 fingers without looking at the keyboard, starting and returning always to the Home Row.",
+      "Step 2: Home Row & Guide Keys: Left fingers rest on A-S-D-F, right fingers on J-K-L-;, thumbs on Spacebar; keys F and J carry tiny tactile bumps ('Guide Keys') so index fingers locate home position by touch.",
+      "Step 3: Ergonomic Posture: Sit upright with back supported, feet flat on floor, elbows bent ~90°, wrists straight (not resting heavily on desk), and monitor top at eye level ~60 cm away."
+    ]
+  },
+  {
+    "id": "rep_9it_022",
+    "chapterName": "Data Entry and Keyboarding Skills",
+    "questionText": "Explain the formulas to calculate Typing Speed in WPM (Words Per Minute), Net WPM, and Typing Accuracy (%) in RapidTyping Tutor. Differentiate between Backspace and Delete keys.",
+    "mathExpression": "Gross WPM = (Total Words) / Time(min) | Net WPM = Gross WPM - (Errors / Time)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Net WPM = (Total words - Errors)/Time in min; Accuracy % = [(Total chars - Errors)/Total chars] × 100; Backspace erases character to LEFT of cursor, Delete erases character to RIGHT of cursor.",
+    "explanationSteps": [
+      "Step 1: Typing Speed: WPM = Words typed / Time in minutes (1 standard word = 5 characters); Net WPM deducts error penalty: Net WPM = Gross WPM - (Errors / Time in minutes).",
+      "Step 2: Accuracy % = [(Total characters typed - Wrong characters) / Total characters typed] × 100.",
+      "Step 3: Backspace vs Delete: Backspace deletes one character to the LEFT of the cursor; Delete erases one character to the RIGHT of the cursor."
+    ]
+  },
+  {
+    "id": "rep_9it_023",
+    "chapterName": "Data Entry and Keyboarding Skills",
+    "questionText": "Classify the keys on a standard QWERTY keyboard into five categories (Alphanumeric, Navigation, Function, Modifier/Combination, Toggle Keys) with two examples each.",
+    "mathExpression": "Toggle Keys: Caps Lock | Num Lock | Scroll Lock",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Alphanumeric (A–Z, 0–9), Navigation (Arrows, Home, End, PgUp/PgDn), Function (F1–F12), Modifier (Ctrl, Alt, Shift), Toggle (Caps Lock, Num Lock, Scroll Lock).",
+    "explanationSteps": [
+      "Step 1: Alphanumeric & Punctuation Keys: Letters A–Z, digits 0–9, and punctuation marks. Navigation Keys: Arrow keys, Home, End, Page Up, Page Down.",
+      "Step 2: Function Keys (F1–F12): Special shortcut keys (e.g., F1 opens Help). Modifier/Combination Keys: Shift, Ctrl, Alt (used together with other keys).",
+      "Step 3: Toggle Keys: Switch a mode ON/OFF on each press (Caps Lock, Num Lock, Scroll Lock)."
+    ]
+  },
+  {
+    "id": "rep_9it_024",
+    "chapterName": "Data Entry and Keyboarding Skills",
+    "questionText": "Explain the three colour indicators (Green, Yellow, Red, Orange) in RapidTyping result statistics and state the function of the Numeric Keypad (Num Lock ON vs OFF).",
+    "mathExpression": "Green = Right & Fast | Yellow = Right but Slow | Red = Wrong | Orange = Wrong & Slow",
+    "years": [
+      2020,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "In RapidTyping: Green (correct within time), Yellow (correct but slow), Red (wrong within time), Orange (wrong & slow); Numeric keypad types digits 0–9 when Num Lock is ON, acts as arrow/navigation keys when OFF.",
+    "explanationSteps": [
+      "Step 1: RapidTyping Colour Feedback: Green = right inputs within target timeframe; Yellow = right inputs exceeding timeframe (too slow); Red = wrong inputs within timeframe; Orange = wrong inputs AND too slow.",
+      "Step 2: Numeric Keypad: Located on right side like a calculator with guide key '5' (raised bump) for rapid one-hand numeric data entry.",
+      "Step 3: Num Lock ON enters digits 0–9; Num Lock OFF converts keys 2, 4, 6, 8 into Down, Left, Right, Up navigation keys."
+    ]
+  },
+  {
+    "id": "rep_9it_025",
+    "chapterName": "Data Entry and Keyboarding Skills",
+    "questionText": "Explain the five standard Mouse operations (Point, Click, Double-Click, Right-Click, Drag-and-Drop) and explain the three stages of learning Touch Typing.",
+    "mathExpression": "3 Stages: (1) Home/Top/Bottom Rows → (2) Memorise Syllables/Words → (3) Real Text Speed",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Click selects, Double-click opens files/selects word, Right-click opens context menu, Drag-and-drop moves items; Touch typing progresses from key positions → syllables/words → real text fluency.",
+    "explanationSteps": [
+      "Step 1: Mouse Actions: Single-click selects an item; Double-click opens an icon/file (or selects a word in text); Right-click opens context shortcut menu; Drag-and-drop holds left button to move an object to a new spot; Scroll wheel navigates vertically.",
+      "Step 2: Stage 1 of Touch Typing: Mastering Home Row, followed by Top/Bottom rows, numbers, and uppercase Shift combinations.",
+      "Step 3: Stage 2 & 3: Memorising frequent syllables/words, then typing full real-world paragraphs building rhythm, speed, and accuracy."
+    ]
+  },
+  {
+    "id": "rep_9it_026",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "What is Mail Merge in LibreOffice Writer? List its two main components (Main Document and Data Source) and outline the sequential steps to create personalised invitation letters for 50 parents.",
+    "mathExpression": "Mail Merge = Main Document (Fixed Text + Fields) + Data Source (Recipient Table)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Mail Merge combines one common Main Document with a Data Source (spreadsheet/address list) via merge fields to auto-generate personalised letters/labels (Tools → Mail Merge Wizard).",
+    "explanationSteps": [
+      "Step 1: Two Components: (i) Main Document contains fixed letter text + placeholder merge fields (<Name>, <Address>); (ii) Data Source (Calc spreadsheet/database) stores variable recipient records in rows & columns.",
+      "Step 2: Procedure: Open Writer → type invitation letter → Tools → Mail Merge Wizard → Select starting document & Letter type.",
+      "Step 3: Select/Create Address List (Data Source) → Insert Address Block & Salutation fields → Adjust layout → Preview merged letters → Save/Print merged document."
+    ]
+  },
+  {
+    "id": "rep_9it_027",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Explain the difference between: (i) Save (Ctrl+S) and Save As (Ctrl+Shift+S), (ii) Copy-Paste vs Cut-Paste, (iii) Undo (Ctrl+Z) vs Redo (Ctrl+Y), and (iv) Portrait vs Landscape page orientation.",
+    "mathExpression": "Default LibreOffice Writer file extension = .odt",
+    "years": [
+      2018,
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Save updates existing file, Save As creates a copy with new name/location/format; Cut moves text, Copy duplicates it; Portrait is vertical (height > width), Landscape is horizontal (width > height).",
+    "explanationSteps": [
+      "Step 1: Save vs Save As: Save overwrites updates to the existing .odt file; Save As saves a brand-new copy under a different filename, folder, or format (e.g., .docx/.pdf).",
+      "Step 2: Copy (Ctrl+C) duplicates text keeping original intact; Cut (Ctrl+X) removes original text to move it elsewhere via Paste (Ctrl+V).",
+      "Step 3: Undo (Ctrl+Z) reverses last action; Redo (Ctrl+Y) restores an undone action. Portrait orientates page vertically (letters/essays); Landscape orientates horizontally (wide tables/certificates)."
+    ]
+  },
+  {
+    "id": "rep_9it_028",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Explain the four types of Text Alignment in LibreOffice Writer (Left, Center, Right, Justified) and explain the difference between Superscript (x²) and Subscript (H₂O) with shortcut keys.",
+    "mathExpression": "Superscript: Ctrl+Shift+P | Subscript: Ctrl+Shift+B | Justify: Ctrl+J",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Left (Ctrl+L), Center (Ctrl+E), Right (Ctrl+R), Justified (Ctrl+J — aligns flush with BOTH left and right margins); Superscript raises text above baseline (x²), Subscript lowers text below baseline (H₂O).",
+    "explanationSteps": [
+      "Step 1: Alignments: Left (Ctrl+L, default), Center (Ctrl+E, titles), Right (Ctrl+R, dates), Justified (Ctrl+J, stretches spacing so both left and right edges are crisp straight lines like books/newspapers).",
+      "Step 2: Superscript (Format → Text → Superscript or Ctrl+Shift+P): Places smaller character slightly ABOVE baseline (e.g., a² + b², 10th).",
+      "Step 3: Subscript (Format → Text → Subscript or Ctrl+Shift+B): Places smaller character slightly BELOW baseline (e.g., H₂O, CO₂)."
+    ]
+  },
+  {
+    "id": "rep_9it_029",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "What are Non-Printing Characters (Formatting Marks) in LibreOffice Writer? How do you toggle them (Ctrl+F10), and what do the symbols ¶, ·, and → represent?",
+    "mathExpression": "Toggle Formatting Marks: Ctrl + F10",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "On-screen symbols showing hidden layout strokes that never print on paper; ¶ (Pilcrow) = Enter/Paragraph break, · (dot) = Spacebar, → = Tab key.",
+    "explanationSteps": [
+      "Step 1: Non-printing characters help inspect invisible spacing/formatting errors on screen without appearing on the printed page (toggled via Toolbar ¶ icon or Ctrl + F10).",
+      "Step 2: ¶ (Pilcrow symbol) marks an Enter key press (end of paragraph); · (middle dot) marks each Spacebar press.",
+      "Step 3: → (right arrow) marks a Tab key press."
+    ]
+  },
+  {
+    "id": "rep_9it_030",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Explain Find and Replace (Ctrl+H) and Spelling & Grammar Check (F7) in LibreOffice Writer. What do Red wavy and Blue wavy underlines indicate?",
+    "mathExpression": "Find & Replace: Ctrl + H | Spell Check: F7",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Ctrl+H searches and replaces words across the document ('Replace' or 'Replace All'); Red wavy line = Spelling error, Blue wavy line = Grammatical error (checked via F7).",
+    "explanationSteps": [
+      "Step 1: Find & Replace (Edit → Find and Replace or Ctrl+H): Type target text in 'Find' and new text in 'Replace', then click 'Replace' (one instance) or 'Replace All' (entire document).",
+      "Step 2: Red Wavy Underline: Flags misspelled words not found in Writer's dictionary.",
+      "Step 3: Blue Wavy Underline: Flags grammatical or spacing mistakes; pressing F7 or right-clicking offers suggested corrections, Ignore Once, or Add to Dictionary."
+    ]
+  },
+  {
+    "id": "rep_9it_031",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "What are Headers and Footers in a Word Processor? How do you insert Page Numbers inside a Footer and insert a Table (with Merge Cells and Split Cells) in LibreOffice Writer?",
+    "mathExpression": "Insert Table Shortcut: Ctrl + F12",
+    "years": [
+      2019,
+      2021,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Header prints repeating info in top margin (book title/date), Footer in bottom margin (page number via Insert → Page Number); Insert Table via Table → Insert Table (Ctrl+F12), merge combines cells, split divides one cell.",
+    "explanationSteps": [
+      "Step 1: Header & Footer: Insert → Header and Footer → Header / Footer. Text placed here automatically repeats on every page; insert auto-incrementing page numbers via Insert → Page Number inside the footer.",
+      "Step 2: Creating a Table: Table → Insert Table (or Ctrl+F12), specify rows and columns.",
+      "Step 3: Merge & Split Cells: Select adjacent cells → Table → Merge Cells (combines into one cell for spanning headings); click a cell → Table → Split Cells (divides horizontally or vertically)."
+    ]
+  },
+  {
+    "id": "rep_9it_032",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Differentiate between Bulleted Lists and Numbered Lists, and explain Page Break (Ctrl+Enter) vs Print Preview (Ctrl+Shift+O) in LibreOffice Writer.",
+    "mathExpression": "Manual Page Break: Ctrl + Enter | Print Preview: Ctrl + Shift + O",
+    "years": [
+      2020,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Bulleted lists show unordered items (symbols), Numbered lists show sequential steps (1,2,3); Page Break forces subsequent text onto a fresh page; Print Preview shows exact printed appearance before wasting paper.",
+    "explanationSteps": [
+      "Step 1: Bulleted vs Numbered List: Bulleted lists (Shift+F12) organise unordered items/features; Numbered lists (F12) organise sequential procedures or ranked items.",
+      "Step 2: Page Break (Insert → Page Break or Ctrl+Enter): Ends the current page immediately and shifts cursor/text to the top of a new page.",
+      "Step 3: Print Preview (File → Print Preview or Ctrl+Shift+O): Displays how margins, headers, tables, and page breaks will look on paper before printing (Ctrl+P)."
+    ]
+  },
+  {
+    "id": "rep_9it_033",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Explain the difference between 'Insert Mode' and 'Overwrite Mode' (Insert key), and explain how to select a Word, a Sentence, a Paragraph, and the Entire Document quickly using mouse/keyboard.",
+    "mathExpression": "Double-click = Word | Triple-click = Sentence | Quadruple-click = Paragraph | Ctrl+A = All",
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Insert mode pushes existing text right as you type; Overwrite mode replaces existing characters right of cursor; Mouse clicks: 2× word, 3× sentence, 4× paragraph; Ctrl+A selects all.",
+    "explanationSteps": [
+      "Step 1: Insert vs Overwrite Mode: Pressing the Insert key toggles between Insert (default — shifts existing text forward) and Overwrite (replaces characters ahead of cursor).",
+      "Step 2: Rapid Mouse Selection in LibreOffice Writer: Double-click selects a Word; Triple-click selects a Sentence; Quadruple-click selects a whole Paragraph.",
+      "Step 3: Keyboard Selection: Hold Shift + Arrow keys to select character-by-character, or press Ctrl + A to select the entire document."
+    ]
+  },
+  {
+    "id": "rep_9it_034",
+    "chapterName": "Digital Documentation (LibreOffice Writer)",
+    "questionText": "Explain 'Change Case' options (UPPERCASE, lowercase, Capitalize Every Word, Sentence case, tOGGLE cASE) and 'Line Spacing' vs 'Paragraph Spacing' in LibreOffice Writer.",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2022,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Format → Text changes letter casing without retyping; Line spacing sets vertical gap between lines inside one paragraph, Paragraph spacing sets blank space before/after distinct paragraphs.",
+    "explanationSteps": [
+      "Step 1: Change Case (Format → Text): UPPERCASE (ALL CAPS), lowercase (all small), Sentence case (only first letter capital), Capitalize Every Word (Title Case), tOGGLE cASE (inverts existing case).",
+      "Step 2: Line Spacing: Vertical gap between lines within the same paragraph (Single 1.0, 1.15, 1.5, Double).",
+      "Step 3: Paragraph Spacing: Blank space added Above or Below a paragraph to visually separate sections cleanly."
+    ]
+  },
+  {
+    "id": "rep_9it_035",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Differentiate between Relative Referencing, Absolute Referencing, and Mixed Referencing in LibreOffice Calc with one formula example each.",
+    "mathExpression": "Relative: A1 | Absolute: $A$1 | Mixed: $A1 or A$1",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Medium",
+    "organization": "CBSE",
+    "exactAnswer": "Relative (A1) adjusts automatically when copied; Absolute ($A$1) stays strictly locked to row & column using '$' signs (e.g., fixed GST rate); Mixed ($A1 / A$1) locks only column OR only row.",
+    "explanationSteps": [
+      "Step 1: Relative Reference (e.g., =B2*C2): Default mode; when copied down to row 3, automatically becomes =B3*C3.",
+      "Step 2: Absolute Reference (e.g., =B2*$E$1): Uses '$' before BOTH column letter and row number (toggle via F4) so cell E1 stays fixed even when copied across rows/columns (ideal for fixed tax/discount rate).",
+      "Step 3: Mixed Reference (e.g., =$A2*B$1): Locks ONLY the column ($A2) or ONLY the row (B$1) while allowing the other dimension to adjust when copied."
+    ]
+  },
+  {
+    "id": "rep_9it_036",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Explain the five most frequently used built-in functions in LibreOffice Calc — SUM(), AVERAGE(), MAX(), MIN(), and COUNT() — with syntax and example output for range A1:A5 containing [10, 20, 30, 40, 'Hi'].",
+    "mathExpression": "All Calc formulas/functions MUST begin with '=' sign",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "=SUM(A1:A5) → 100; =AVERAGE(A1:A5) → 25; =MAX(A1:A5) → 40; =MIN(A1:A5) → 10; =COUNT(A1:A5) → 4 (COUNT counts numeric cells only, ignoring 'Hi'!).",
+    "explanationSteps": [
+      "Step 1: =SUM(A1:A5) adds all numeric values in the range → 10+20+30+40 = 100 (ignores text 'Hi').",
+      "Step 2: =AVERAGE(A1:A5) computes arithmetic mean of numeric cells → 100 / 4 = 25; =MAX(A1:A5) returns largest value → 40; =MIN(A1:A5) returns smallest value → 10.",
+      "Step 3: =COUNT(A1:A5) counts ONLY cells containing numbers → 4 (note: COUNTA counts all non-empty cells including text → 5)."
+    ]
+  },
+  {
+    "id": "rep_9it_037",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Define Workbook, Worksheet, Active Cell, Cell Address, Cell Range, and Formula Bar in LibreOffice Calc. What is the default file extension of a Calc file?",
+    "mathExpression": "Default Extension: .ods | Range Example: B2:D10",
+    "years": [
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Workbook (.ods) holds multiple Worksheets (grid of rows & columns); Active Cell has dark border (address = Col+Row, e.g., C5); Cell Range = rectangular block (A1:C5); Formula Bar displays underlying formula.",
+    "explanationSteps": [
+      "Step 1: Workbook & Worksheet: A Calc file (.ods) is a Workbook containing one or more tabbed Worksheets (Sheet1, Sheet2...) made of horizontal Rows (1, 2, 3...) and vertical Columns (A, B, C...).",
+      "Step 2: Active Cell & Cell Address: Intersection of a row and column is a Cell; the currently selected cell is the Active Cell identified by its Cell Address (e.g., B4 shown in Name Box).",
+      "Step 3: Cell Range & Formula Bar: A contiguous block of cells is written with a colon (e.g., A1:D5); the Formula Bar displays/edits the actual formula stored in the active cell while the cell shows the computed result."
+    ]
+  },
+  {
+    "id": "rep_9it_038",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "What is the Fill Handle in LibreOffice Calc? Explain how it helps in copying formulas and auto-filling series (numbers, days, months). What happens when you enter '00123' in a Calc cell?",
+    "mathExpression": "Fill Handle = Tiny black square at bottom-right corner of active cell",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Dragging the small black square at the cell's bottom-right corner auto-copies formulas or extends series (Mon→Tue→Wed, 2,4→6,8); '00123' drops leading zeros to '123' unless prefixed with an apostrophe ('00123) or formatted as Text.",
+    "explanationSteps": [
+      "Step 1: Fill Handle: The tiny black square at the bottom-right corner of the active cell border (cursor turns into a '+' crosshair).",
+      "Step 2: Auto-Fill Uses: Dragging 'Monday' fills Tuesday, Wednesday...; selecting '5' and '10' and dragging continues 15, 20, 25; dragging a formula copies it cleanly down a column.",
+      "Step 3: Leading Zeros Trap: Numbers right-align automatically and drop leading zeros (00123 → 123); to preserve leading zeros (like PIN/roll codes), type an apostrophe first ('00123) or format the cell as Text."
+    ]
+  },
+  {
+    "id": "rep_9it_039",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Explain five common Chart types in LibreOffice Calc (Column, Bar, Line, Pie, XY Scatter) and list the main components of a Chart (Chart Area, Plot Area, Legend, Axes, Data Series).",
+    "mathExpression": "Insert → Chart (Wizard: Chart Type → Data Range → Data Series → Chart Elements)",
+    "years": [
+      2019,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Column/Bar compare categories, Line shows trends over time, Pie shows % share of one whole, XY Scatter plots correlation; Components: Chart Title, X/Y Axes, Gridlines, Data Series, Legend.",
+    "explanationSteps": [
+      "Step 1: Chart Types: Column (vertical bars comparing categories), Bar (horizontal bars), Line (continuous trends over time), Pie (proportional % shares of a single data series), XY Scatter (relationship between two numeric variables).",
+      "Step 2: Key Components: Chart Area (entire chart frame), Plot Area (actual graphical area inside axes), X-axis (Category) & Y-axis (Value).",
+      "Step 3: Legend (colour key identifying each data series) and Chart Title / Axis Titles explaining what the chart depicts."
+    ]
+  },
+  {
+    "id": "rep_9it_040",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "State the order of operator precedence in LibreOffice Calc formulas and evaluate: (i) =10 + 20 * 3 - 8 / 2, and (ii) =(10 + 20) * (3 - 8 / 4).",
+    "mathExpression": "Precedence: () → ^ → * and / → + and -",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Order: Parentheses () → Exponentiation ^ → Multiplication/Division → Addition/Subtraction; (i) 66; (ii) 30.",
+    "explanationSteps": [
+      "Step 1: Precedence Rule: Brackets () first, then exponentiation (^), then * and / (left-to-right), then + and - (left-to-right).",
+      "Step 2: (i) = 10 + (20 * 3) - (8 / 2) = 10 + 60 - 4 = 66.",
+      "Step 3: (ii) = (30) * (3 - 2) = 30 * 1 = 30."
+    ]
+  },
+  {
+    "id": "rep_9it_041",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Explain the meaning of these common LibreOffice Calc error messages: (i) ###, (ii) #DIV/0!, (iii) #VALUE!, and (iv) #NAME?.",
+    "mathExpression": "### = Column too narrow (NOT a formula mistake!)",
+    "years": [
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "### = column width too narrow to display number; #DIV/0! = division by zero/blank cell; #VALUE! = wrong data type in arithmetic (e.g., adding text); #NAME? = misspelled function/cell name.",
+    "explanationSteps": [
+      "Step 1: ###: The numeric value or date is wider than the current column width (fixed simply by widening the column).",
+      "Step 2: #DIV/0!: Formula attempted to divide a number by zero or an empty cell.",
+      "Step 3: #VALUE!: Wrong operand type used in formula (e.g., ='Hello'+5); #NAME?: Unrecognised function name or typo (e.g., =SUMM(A1:A5))."
+    ]
+  },
+  {
+    "id": "rep_9it_042",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Explain three types of Data entered in a Calc cell (Label/Text, Value/Number, Formula) and state their default horizontal alignments. How do you format a cell to display Currency (₹) or 2 decimal places?",
+    "mathExpression": "Text → Left-aligned | Numbers/Dates → Right-aligned",
+    "years": [
+      2019,
+      2021,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Labels (text) align LEFT, Values (numbers/dates) align RIGHT, Formulas start with '=' and compute values; Format → Cells (Ctrl+1) → Numbers tab sets Currency (₹) and decimal places.",
+    "explanationSteps": [
+      "Step 1: Three Data Types: (i) Label/Text (strings like 'Total', default LEFT-aligned), (ii) Value/Number (digits/dates/currency, default RIGHT-aligned), (iii) Formula (starts with '=', calculates dynamically).",
+      "Step 2: Formatting Numbers: Select cells → Format → Cells (or Ctrl + 1) → Numbers tab.",
+      "Step 3: Choose Category 'Currency' (INR ₹) or 'Number' and set Decimal places = 2 (or click Currency / Add Decimal icons on Formatting Toolbar)."
+    ]
+  },
+  {
+    "id": "rep_9it_043",
+    "chapterName": "Electronic Spreadsheet (LibreOffice Calc)",
+    "questionText": "Differentiate between Sorting and Filtering data in LibreOffice Calc, and explain how to Freeze Rows/Columns (View → Freeze Rows and Columns) in a large marksheet.",
+    "mathExpression": null,
+    "years": [
+      2020,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Sorting arranges rows in ascending/descending order; Filtering temporarily hides rows not meeting criteria; Freezing keeps top header row or name column visible while scrolling down/right.",
+    "explanationSteps": [
+      "Step 1: Sorting (Data → Sort): Reorders records alphabetically (A–Z / Z–A) or numerically (smallest to largest / vice versa).",
+      "Step 2: Filtering (Data → AutoFilter): Displays ONLY rows matching selected criteria (e.g., Students scoring > 80) while temporarily hiding other rows without deleting them.",
+      "Step 3: Freezing Panes (View → Freeze Rows and Columns): Locks top header row ('Roll No, Name, Marks') in place so headings remain readable while scrolling through hundreds of student rows."
+    ]
+  },
+  {
+    "id": "rep_9it_044",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "List six characteristics of a Good Quality Presentation (Rule of 5–8 lines, font size, contrast, visuals, grammar). What is the default file extension of LibreOffice Impress?",
+    "mathExpression": "Default Extension: .odp | Start Slide Show: F5 (from start) / Shift+F5 (current slide)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Max 5–8 bullet lines per slide, readable font (≥32 pt), high colour contrast, max 2 visuals/slide, consistent subtle animations, error-free spelling; Default extension = .odp.",
+    "explanationSteps": [
+      "Step 1: Concise Text: Keep 5–8 short bullet lines per slide (5–8 words/line)—never paste dense paragraphs.",
+      "Step 2: Readability & Contrast: Use clean sans-serif fonts at ≥32 pt size with strong contrast between dark text on light background (or vice versa).",
+      "Step 3: Visuals & Restraint: Include at most 2 relevant charts/images per slide, avoid distracting flashy animations, proofread thoroughly, and save in default .odp format."
+    ]
+  },
+  {
+    "id": "rep_9it_045",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "Explain the five Workspace Views in LibreOffice Impress: Normal View, Outline View, Notes View, Slide Sorter View, and Slide Show View.",
+    "mathExpression": "Normal (Edit) | Outline (Text only) | Notes (Speaker notes) | Slide Sorter (Reorder thumbnails)",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2024,
+      2025
+    ],
+    "marks": 4,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Normal edits full slides; Outline shows only text titles/bullets; Notes adds private speaker notes below slides; Slide Sorter shows all slides as thumbnails to drag/reorder/delete; Slide Show (F5) plays fullscreen.",
+    "explanationSteps": [
+      "Step 1: Normal View: Default main view for creating, formatting, and designing individual slides.",
+      "Step 2: Outline View: Shows only text headings and bullet lists across slides for fast structural editing. Notes View: Lets presenter add private speaker talking points below each slide.",
+      "Step 3: Slide Sorter View: Displays all slides as miniature thumbnails on one screen—ideal for rearranging slide order, hiding, or deleting multiple slides. Slide Show View (F5): Runs full-screen audience presentation."
+    ]
+  },
+  {
+    "id": "rep_9it_046",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "Differentiate between Slide Transition and Custom Animation in LibreOffice Impress, and explain the purpose of Slide Master (Master Slide).",
+    "mathExpression": "Transition = Slide-to-Slide effect | Animation = Object-level effect on a slide",
+    "years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Slide Transition controls visual effect when moving FROM one slide TO the next; Custom Animation adds entrance/exit motion to individual text/images inside a slide; Slide Master applies uniform logo, font, and background across ALL slides at once.",
+    "explanationSteps": [
+      "Step 1: Slide Transition: Visual motion effect applied to an ENTIRE slide as it enters/exits during Slide Show (e.g., Wipe, Fade, Dissolve — configurable speed & 'Apply Transition to All Slides').",
+      "Step 2: Custom Animation: Motion effect applied to INDIVIDUAL objects (headings, bullets, pictures) inside a slide (Entrance, Emphasis, Exit).",
+      "Step 3: Slide Master (View → Master Slide): Blueprint template slide—adding a school logo, footer, font style, or background once on the Master Slide updates EVERY slide in the presentation automatically."
+    ]
+  },
+  {
+    "id": "rep_9it_047",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "Explain how to: (i) Insert a Duplicate Slide vs New Slide, (ii) Group and Ungroup multiple drawing objects/shapes on a slide, and (iii) Save a presentation as a PDF.",
+    "mathExpression": "Group: Ctrl+Shift+G | Ungroup: Ctrl+Alt+Shift+G",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Slide → Duplicate Slide copies existing content/layout; Select shapes with Shift + Format → Group (Ctrl+Shift+G) treats multiple shapes as one unit; File → Export As → Export as PDF.",
+    "explanationSteps": [
+      "Step 1: New vs Duplicate Slide: Slide → New Slide inserts a fresh blank layout; Slide → Duplicate Slide creates an exact copy of the active slide including all its text, images, and formatting.",
+      "Step 2: Grouping Objects: Hold Shift to select multiple shapes → Format → Group → Group (or Ctrl+Shift+G) so all shapes move, resize, or rotate together as a single object (Ungroup reverses it).",
+      "Step 3: Export to PDF: File → Export As → Export as PDF creates a universal read-only PDF preserving layout across all devices."
+    ]
+  },
+  {
+    "id": "rep_9it_048",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "What is a Slide Layout and a Presentation Template in LibreOffice Impress? How do you insert an image and a table onto a slide?",
+    "mathExpression": null,
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Slide Layout defines placeholder arrangement (Title Slide, Title & Content, Two Content); Template is a pre-designed presentation blueprint with themes/fonts; Insert → Image and Insert → Table add media/tables.",
+    "explanationSteps": [
+      "Step 1: Slide Layout (Properties Sidebar → Layouts): Pre-arranged placeholders for text, charts, and media (e.g., Title Slide, Title & Content, Title & 2 Content, Blank).",
+      "Step 2: Template (File → New → Templates): Pre-styled presentation file with coordinated background colours, fonts, and master layouts saving design time.",
+      "Step 3: Adding Media: Insert → Image (browse file and resize using corner handles to keep aspect ratio); Insert → Table (set rows & columns, then format via Table Design)."
+    ]
+  },
+  {
+    "id": "rep_9it_049",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "State the keyboard shortcuts in LibreOffice Impress for: (i) Starting Slide Show from Slide 1, (ii) Starting Slide Show from Current Slide, (iii) Ending Slide Show, and (iv) Navigating to Next/Previous slide.",
+    "mathExpression": "F5 (Start) | Shift+F5 (Current) | Esc (Exit)",
+    "years": [
+      2020,
+      2022,
+      2025
+    ],
+    "marks": 2,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "(i) F5, (ii) Shift + F5, (iii) Esc, (iv) Spacebar / Right Arrow / Enter (Next) and Backspace / Left Arrow (Previous).",
+    "explanationSteps": [
+      "Step 1: Press F5 to start Slide Show from the very first slide; press Shift + F5 to start from the currently selected slide.",
+      "Step 2: Advance to next slide using Mouse click, Spacebar, Enter, or Right/Down Arrow; go back using Backspace or Left/Up Arrow.",
+      "Step 3: Press Esc key at any moment to exit Slide Show and return to editing view."
+    ]
+  },
+  {
+    "id": "rep_9it_050",
+    "chapterName": "Digital Presentation (LibreOffice Impress)",
+    "questionText": "Explain the four parts of the LibreOffice Impress Main Window (Title Bar, Menu/Toolbars, Slides Pane, Workspace & Sidebar) and how to print Handouts (multiple slides per page).",
+    "mathExpression": "File → Print → Impress Tab → Document: Handouts (4 or 6 slides/page)",
+    "years": [
+      2019,
+      2022,
+      2024
+    ],
+    "marks": 3,
+    "difficulty": "Easy",
+    "organization": "CBSE",
+    "exactAnswer": "Slides Pane (left) shows slide thumbnails; Workspace (centre) edits active slide; Sidebar (right) houses Properties, Master Slides, Transitions & Animations; File → Print → Handouts prints 2/4/6 slides per sheet.",
+    "explanationSteps": [
+      "Step 1: Main Window Parts: Title Bar & Menu/Toolbars (top), Slides Pane (left vertical thumbnail strip), Central Workspace (editing area), and Sidebar (right panel for Properties, Layouts, Animations, Transitions).",
+      "Step 2: Printing Handouts: Open File → Print (Ctrl+P) → select 'LibreOffice Impress' tab → change Document type from 'Slides' to 'Handouts'.",
+      "Step 3: Choose Slides per page (e.g., 4 or 6) so audience receives compact paper notes saving sheets."
+    ]
+  }
+]
