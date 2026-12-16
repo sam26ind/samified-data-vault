@@ -23,6 +23,23 @@
   },
   "tasks": [
     {
+      "id": "task_1797410483870",
+      "title": "Today's Assignment",
+      "message": "Social Science Imporatant PYQs",
+      "className": "10th",
+      "subject": "Social Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10m_036",
+        "sst_10_rep_005",
+        "sst_10_rep_004",
+        "sst_10_rep_006",
+        "sst_10_rep_007"
+      ],
+      "dueDate": "2026-12-16",
+      "createdAt": "2026-12-16T08:41:23.870636Z"
+    },
+    {
       "id": "task_1797289222109",
       "title": "Today's Assignment : Social Science",
       "message": "Daily 5 Question Target",
@@ -40,5 +57,5 @@
       "createdAt": "2026-12-14T23:00:22.110058Z"
     }
   ],
-  "updatedAt": "2026-12-14T23:01:00.923261Z"
+  "updatedAt": "2026-12-16T08:41:24.792846Z"
 }
