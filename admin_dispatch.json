@@ -21,24 +21,6 @@
     ],
     "organization": "Samified QOTD"
   },
-  "tasks": [
-    {
-      "id": "task_1797410483870",
-      "title": "Today's Assignment",
-      "message": "Social Science Imporatant PYQs",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10m_036",
-        "sst_10_rep_005",
-        "sst_10_rep_004",
-        "sst_10_rep_006",
-        "sst_10_rep_007"
-      ],
-      "dueDate": "2026-12-16",
-      "createdAt": "2026-12-16T08:41:23.870636Z"
-    }
-  ],
-  "updatedAt": "2026-12-17T07:13:48.943485Z"
+  "tasks": [],
+  "updatedAt": "2026-12-17T07:13:55.274488Z"
 }
