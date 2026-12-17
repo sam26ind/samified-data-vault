@@ -21,6 +21,24 @@
     ],
     "organization": "Samified QOTD"
   },
-  "tasks": [],
-  "updatedAt": "2026-12-17T07:13:55.274488Z"
+  "tasks": [
+    {
+      "id": "task_1797491697113",
+      "title": "Today's Assignment",
+      "message": "Social Science Most Important Queations",
+      "className": "10th",
+      "subject": "Social Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10ss_003",
+        "sst_10_rep_012",
+        "sst_10_rep_011",
+        "sst_10_rep_010",
+        "sst_10_rep_009"
+      ],
+      "dueDate": "2026-12-17",
+      "createdAt": "2026-12-17T07:14:57.113830Z"
+    }
+  ],
+  "updatedAt": "2026-12-17T07:14:57.735381Z"
 }
