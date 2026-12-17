@@ -38,24 +38,7 @@
       ],
       "dueDate": "2026-12-16",
       "createdAt": "2026-12-16T08:41:23.870636Z"
-    },
-    {
-      "id": "task_1797289222109",
-      "title": "Today's Assignment : Social Science",
-      "message": "Daily 5 Question Target",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10ss_002",
-        "rep_10ss_003",
-        "rep_10ss_049",
-        "rep_10ss_005",
-        "rep_10ss_006"
-      ],
-      "dueDate": "2026-12-15",
-      "createdAt": "2026-12-14T23:00:22.110058Z"
     }
   ],
-  "updatedAt": "2026-12-17T07:13:20.858881Z"
+  "updatedAt": "2026-12-17T07:13:48.943485Z"
 }
