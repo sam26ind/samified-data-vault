@@ -1,18 +1,18 @@
 {
   "qotd": {
-    "id": "qotd_1797491600219",
-    "date": "2026-12-17",
+    "id": "qotd_1797557519696",
+    "date": "2026-12-18",
     "className": "10th",
     "subject": "Mathematics",
-    "chapterName": "Quadratic Equations",
-    "questionText": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
-    "mathExpression": "360/x - 360/(x + 5) = 1",
-    "exactAnswer": "40 km/h",
+    "chapterName": "Probability",
+    "questionText": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour, (ii) a face card, (iii) the jack of hearts.",
+    "mathExpression": "P(E) = Favourable / 52",
+    "exactAnswer": "(i) 1/26, (ii) 3/13, (iii) 1/52",
     "explanationSteps": [
-      "Step 1: Let the uniform speed be x km/h. Then 360/x - 360/(x + 5) = 1.",
-      "Step 2: Simplify: 360[(x + 5 - x) / (x(x + 5))] = 1 ⇒ 1800 = x² + 5x ⇒ x² + 5x - 1800 = 0.",
-      "Step 3: Factorize: (x + 45)(x - 40) = 0 ⇒ x = 40 or x = -45.",
-      "Step 4: Rejecting negative speed, the speed of the train is 40 km/h."
+      "Step 1: Total outcomes = 52 cards.",
+      "Step 2: (i) There are 2 red kings (hearts & diamonds) ⇒ P = 2/52 = 1/26.",
+      "Step 3: (ii) There are 12 face cards (4 each of J, Q, K) ⇒ P = 12/52 = 3/13.",
+      "Step 4: (iii) There is 1 jack of hearts ⇒ P = 1/52."
     ],
     "marks": 3,
     "year": 2026,
@@ -40,5 +40,5 @@
       "createdAt": "2026-12-17T07:14:57.113830Z"
     }
   ],
-  "updatedAt": "2026-12-17T07:14:57.735381Z"
+  "updatedAt": "2026-12-18T01:32:00.318446Z"
 }
