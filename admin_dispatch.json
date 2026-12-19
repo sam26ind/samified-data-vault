@@ -1,18 +1,18 @@
 {
   "qotd": {
-    "id": "qotd_1797557519696",
-    "date": "2026-12-18",
+    "id": "qotd_1797661484792",
+    "date": "2026-12-19",
     "className": "10th",
     "subject": "Mathematics",
-    "chapterName": "Probability",
-    "questionText": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour, (ii) a face card, (iii) the jack of hearts.",
-    "mathExpression": "P(E) = Favourable / 52",
-    "exactAnswer": "(i) 1/26, (ii) 3/13, (iii) 1/52",
+    "chapterName": "Some Applications of Trigonometry",
+    "questionText": "A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30°, which approaches the foot with uniform speed. Six seconds later, the angle of depression becomes 60°. Find the time taken by the car to reach the foot from this point.",
+    "mathExpression": "CD = h√3 - h/√3 = 2h/√3",
+    "exactAnswer": "3 seconds",
     "explanationSteps": [
-      "Step 1: Total outcomes = 52 cards.",
-      "Step 2: (i) There are 2 red kings (hearts & diamonds) ⇒ P = 2/52 = 1/26.",
-      "Step 3: (ii) There are 12 face cards (4 each of J, Q, K) ⇒ P = 12/52 = 3/13.",
-      "Step 4: (iii) There is 1 jack of hearts ⇒ P = 1/52."
+      "Step 1: Let tower height be h. At 60°, distance from foot BD = h / tan 60° = h/√3.",
+      "Step 2: At 30°, distance from foot BC = h / tan 30° = h√3.",
+      "Step 3: Distance travelled in 6 seconds = CD = BC - BD = h√3 - h/√3 = 2h/√3.",
+      "Step 4: Since remaining distance BD (h/√3) is half of CD (2h/√3) at uniform speed, time needed = 6 / 2 = 3 seconds."
     ],
     "marks": 3,
     "year": 2026,
@@ -57,5 +57,5 @@
       "createdAt": "2026-12-18T01:33:37.507087Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:24:15.612150Z"
+  "updatedAt": "2026-12-19T06:24:45.679310Z"
 }
