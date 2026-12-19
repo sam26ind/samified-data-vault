@@ -55,24 +55,7 @@
       ],
       "dueDate": "2026-12-18",
       "createdAt": "2026-12-18T01:33:37.507087Z"
-    },
-    {
-      "id": "task_1797491697113",
-      "title": "Today's Assignment",
-      "message": "Social Science Most Important Queations",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10ss_003",
-        "sst_10_rep_012",
-        "sst_10_rep_011",
-        "sst_10_rep_010",
-        "sst_10_rep_009"
-      ],
-      "dueDate": "2026-12-17",
-      "createdAt": "2026-12-17T07:14:57.113830Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:24:08.331823Z"
+  "updatedAt": "2026-12-19T06:24:15.612150Z"
 }
