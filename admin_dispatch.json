@@ -1,18 +1,17 @@
 {
   "qotd": {
-    "id": "qotd_1797661484792",
-    "date": "2026-12-19",
+    "id": "qotd_1797751635469",
+    "date": "2026-12-20",
     "className": "10th",
     "subject": "Mathematics",
-    "chapterName": "Some Applications of Trigonometry",
-    "questionText": "A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30°, which approaches the foot with uniform speed. Six seconds later, the angle of depression becomes 60°. Find the time taken by the car to reach the foot from this point.",
-    "mathExpression": "CD = h√3 - h/√3 = 2h/√3",
-    "exactAnswer": "3 seconds",
+    "chapterName": "Pair of Linear Equations in Two Variables",
+    "questionText": "Solve 2x + 3y = 11 and 2x - 4y = -24, and hence find the value of m for which y = mx + 3.",
+    "mathExpression": "y = mx + 3",
+    "exactAnswer": "x = -2, y = 5, m = -1",
     "explanationSteps": [
-      "Step 1: Let tower height be h. At 60°, distance from foot BD = h / tan 60° = h/√3.",
-      "Step 2: At 30°, distance from foot BC = h / tan 30° = h√3.",
-      "Step 3: Distance travelled in 6 seconds = CD = BC - BD = h√3 - h/√3 = 2h/√3.",
-      "Step 4: Since remaining distance BD (h/√3) is half of CD (2h/√3) at uniform speed, time needed = 6 / 2 = 3 seconds."
+      "Step 1: Subtract the second equation from the first: (2x + 3y) - (2x - 4y) = 11 - (-24) ⇒ 7y = 35 ⇒ y = 5.",
+      "Step 2: Substitute y = 5 into 2x + 3y = 11: 2x + 15 = 11 ⇒ 2x = -4 ⇒ x = -2.",
+      "Step 3: Substitute x = -2, y = 5 into y = mx + 3: 5 = -2m + 3 ⇒ 2m = -2 ⇒ m = -1."
     ],
     "marks": 3,
     "year": 2026,
@@ -57,5 +56,5 @@
       "createdAt": "2026-12-18T01:33:37.507087Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:24:45.679310Z"
+  "updatedAt": "2026-12-20T07:27:16.127408Z"
 }
