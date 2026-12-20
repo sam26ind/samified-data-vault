@@ -1,17 +1,17 @@
 {
   "qotd": {
-    "id": "qotd_1797751635469",
-    "date": "2026-12-20",
+    "id": "qotd_1797798141984",
+    "date": "2026-12-21",
     "className": "10th",
     "subject": "Mathematics",
-    "chapterName": "Pair of Linear Equations in Two Variables",
-    "questionText": "Solve 2x + 3y = 11 and 2x - 4y = -24, and hence find the value of m for which y = mx + 3.",
-    "mathExpression": "y = mx + 3",
-    "exactAnswer": "x = -2, y = 5, m = -1",
+    "chapterName": "Circles",
+    "questionText": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+    "mathExpression": "Chord = 2√(5² - 3²)",
+    "exactAnswer": "8 cm",
     "explanationSteps": [
-      "Step 1: Subtract the second equation from the first: (2x + 3y) - (2x - 4y) = 11 - (-24) ⇒ 7y = 35 ⇒ y = 5.",
-      "Step 2: Substitute y = 5 into 2x + 3y = 11: 2x + 15 = 11 ⇒ 2x = -4 ⇒ x = -2.",
-      "Step 3: Substitute x = -2, y = 5 into y = mx + 3: 5 = -2m + 3 ⇒ 2m = -2 ⇒ m = -1."
+      "Step 1: The chord AB of the larger circle is tangent to the smaller circle at P, so OP ⊥ AB and OP bisects AB.",
+      "Step 2: In right △OPA, OA = 5 cm and OP = 3 cm. By Pythagoras theorem: AP = √(5² - 3²) = √16 = 4 cm.",
+      "Step 3: Total length of chord AB = 2 × AP = 2 × 4 = 8 cm."
     ],
     "marks": 3,
     "year": 2026,
@@ -73,5 +73,5 @@
       "createdAt": "2026-12-18T01:33:37.507087Z"
     }
   ],
-  "updatedAt": "2026-12-20T07:27:58.698020Z"
+  "updatedAt": "2026-12-20T20:22:22.960743Z"
 }
