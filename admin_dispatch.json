@@ -22,6 +22,23 @@
   },
   "tasks": [
     {
+      "id": "task_1797751678080",
+      "title": "20 Dec Assignment",
+      "message": "Top 5 Science Repeated PYQs",
+      "className": "10th",
+      "subject": "Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10s_019",
+        "rep_10s_002",
+        "rep_10s_003",
+        "rep_10s_049",
+        "rep_10s_005"
+      ],
+      "dueDate": "2026-12-20",
+      "createdAt": "2026-12-20T07:27:58.080399Z"
+    },
+    {
       "id": "task_1797661447477",
       "title": "19 December Assignment",
       "message": "Social Science Top 5 PYQs",
@@ -56,5 +73,5 @@
       "createdAt": "2026-12-18T01:33:37.507087Z"
     }
   ],
-  "updatedAt": "2026-12-20T07:27:16.127408Z"
+  "updatedAt": "2026-12-20T07:27:58.698020Z"
 }
