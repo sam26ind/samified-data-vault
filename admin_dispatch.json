@@ -71,24 +71,7 @@
       ],
       "dueDate": "2026-12-19",
       "createdAt": "2026-12-19T06:24:07.477546Z"
-    },
-    {
-      "id": "task_1797557617507",
-      "title": "Today's Assignment",
-      "message": "Social Science Important PYQs",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "Money and Credit",
-      "taggedQuestionIds": [
-        "rep_10ss_012",
-        "rep_10ss_010",
-        "rep_10ss_045",
-        "rep_10ss_017",
-        "rep_10ss_041"
-      ],
-      "dueDate": "2026-12-18",
-      "createdAt": "2026-12-18T01:33:37.507087Z"
     }
   ],
-  "updatedAt": "2026-12-20T20:23:36.481317Z"
+  "updatedAt": "2026-12-21T10:54:06.953538Z"
 }
