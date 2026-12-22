@@ -1,17 +1,18 @@
 {
   "qotd": {
-    "id": "qotd_1797798141984",
-    "date": "2026-12-21",
+    "id": "qotd_1797922055870",
+    "date": "2026-12-22",
     "className": "10th",
     "subject": "Mathematics",
     "chapterName": "Circles",
-    "questionText": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
-    "mathExpression": "Chord = 2√(5² - 3²)",
-    "exactAnswer": "8 cm",
+    "questionText": "Prove that the parallelogram circumscribing a circle is a rhombus.",
+    "mathExpression": "AB + CD = AD + BC",
+    "exactAnswer": "ABCD is a rhombus (Proved)",
     "explanationSteps": [
-      "Step 1: The chord AB of the larger circle is tangent to the smaller circle at P, so OP ⊥ AB and OP bisects AB.",
-      "Step 2: In right △OPA, OA = 5 cm and OP = 3 cm. By Pythagoras theorem: AP = √(5² - 3²) = √16 = 4 cm.",
-      "Step 3: Total length of chord AB = 2 × AP = 2 × 4 = 8 cm."
+      "Step 1: Let parallelogram ABCD circumscribe a circle touching sides AB, BC, CD, DA at P, Q, R, S respectively.",
+      "Step 2: Tangents from external points are equal: AP = AS, BP = BQ, CR = CQ, DR = DS.",
+      "Step 3: Adding all four equations gives (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ) ⇒ AB + CD = AD + BC.",
+      "Step 4: Since ABCD is a parallelogram, AB = CD and AD = BC ⇒ 2AB = 2BC ⇒ AB = BC. All sides are equal, so ABCD is a rhombus."
     ],
     "marks": 3,
     "year": 2026,
@@ -73,5 +74,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:54:06.953538Z"
+  "updatedAt": "2026-12-22T06:47:36.398003Z"
 }
