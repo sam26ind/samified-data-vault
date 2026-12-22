@@ -23,6 +23,23 @@
   },
   "tasks": [
     {
+      "id": "task_1797922116287",
+      "title": "22 Dec Assignment",
+      "message": "Most Imporant PYQs Science",
+      "className": "10th",
+      "subject": "Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "rep_10s_024",
+        "rep_10s_023",
+        "rep_10s_041",
+        "rep_10s_042",
+        "rep_10s_043"
+      ],
+      "dueDate": "2026-12-22",
+      "createdAt": "2026-12-22T06:48:36.287772Z"
+    },
+    {
       "id": "task_1797798215881",
       "title": "21 Dec Assignment",
       "message": "Most Repeated Science PyQs",
@@ -74,5 +91,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:47:36.398003Z"
+  "updatedAt": "2026-12-22T06:48:36.837982Z"
 }
