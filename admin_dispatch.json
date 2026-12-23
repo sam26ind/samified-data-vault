@@ -1,18 +1,16 @@
 {
   "qotd": {
-    "id": "qotd_1797922055870",
-    "date": "2026-12-22",
+    "id": "qotd_1797991368696",
+    "date": "2026-12-23",
     "className": "10th",
-    "subject": "Mathematics",
-    "chapterName": "Circles",
-    "questionText": "Prove that the parallelogram circumscribing a circle is a rhombus.",
-    "mathExpression": "AB + CD = AD + BC",
-    "exactAnswer": "ABCD is a rhombus (Proved)",
+    "subject": "Social Science",
+    "chapterName": "The Making of a Global World",
+    "questionText": "Explain how the Silk Routes linked the pre-modern world through trade and cultural exchange.",
+    "exactAnswer": "Connected Asia, Europe, and North Africa for Chinese silk, Indian spices/textiles, precious metals, and religions.",
     "explanationSteps": [
-      "Step 1: Let parallelogram ABCD circumscribe a circle touching sides AB, BC, CD, DA at P, Q, R, S respectively.",
-      "Step 2: Tangents from external points are equal: AP = AS, BP = BQ, CR = CQ, DR = DS.",
-      "Step 3: Adding all four equations gives (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ) ⇒ AB + CD = AD + BC.",
-      "Step 4: Since ABCD is a parallelogram, AB = CD and AD = BC ⇒ 2AB = 2BC ⇒ AB = BC. All sides are equal, so ABCD is a rhombus."
+      "Step 1: Silk routes were vast networks of land and sea links knitting together Asia with Europe and northern Africa from before the Christian era until the 15th century.",
+      "Step 2: Chinese silk and pottery, along with Indian and Southeast Asian textiles and spices, travelled west, while gold and silver flowed from Europe to Asia.",
+      "Step 3: Trade went hand in hand with cultural exchange—Buddhism emerged from eastern India and spread along these routes alongside Christian missionaries and Muslim preachers."
     ],
     "marks": 3,
     "year": 2026,
@@ -91,5 +89,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-22T06:48:36.837982Z"
+  "updatedAt": "2026-12-23T02:02:49.183747Z"
 }
