@@ -22,6 +22,25 @@
   },
   "tasks": [
     {
+      "id": "task_1798194764104",
+      "title": "25 dec Assignment",
+      "message": "Most Imp Questions",
+      "className": "10th",
+      "subject": "Science",
+      "targetChapter": "",
+      "taggedQuestionIds": [
+        "sci_10_rep_003",
+        "sci_10_rep_001",
+        "bulk_1797254503948_2",
+        "rep_10s_030",
+        "rep_10s_050",
+        "rep_10s_004",
+        "rep_10s_008"
+      ],
+      "dueDate": "2026-12-25",
+      "createdAt": "2026-12-25T10:32:44.104243Z"
+    },
+    {
       "id": "task_1797991415566",
       "title": "23 Dec Assignment",
       "message": "Social Science Imporant PyQs",
@@ -108,5 +127,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-25T10:31:41.927843Z"
+  "updatedAt": "2026-12-25T10:32:44.982649Z"
 }
