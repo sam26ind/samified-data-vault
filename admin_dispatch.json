@@ -1,16 +1,17 @@
 {
   "qotd": {
-    "id": "qotd_1797991368696",
-    "date": "2026-12-23",
+    "id": "qotd_1798194701350",
+    "date": "2026-12-25",
     "className": "10th",
-    "subject": "Social Science",
-    "chapterName": "The Making of a Global World",
-    "questionText": "Explain how the Silk Routes linked the pre-modern world through trade and cultural exchange.",
-    "exactAnswer": "Connected Asia, Europe, and North Africa for Chinese silk, Indian spices/textiles, precious metals, and religions.",
+    "subject": "Mathematics",
+    "chapterName": "Arithmetic Progressions",
+    "questionText": "How many three-digit numbers are divisible by 7?",
+    "mathExpression": "105, 112, ..., 994",
+    "exactAnswer": "128",
     "explanationSteps": [
-      "Step 1: Silk routes were vast networks of land and sea links knitting together Asia with Europe and northern Africa from before the Christian era until the 15th century.",
-      "Step 2: Chinese silk and pottery, along with Indian and Southeast Asian textiles and spices, travelled west, while gold and silver flowed from Europe to Asia.",
-      "Step 3: Trade went hand in hand with cultural exchange—Buddhism emerged from eastern India and spread along these routes alongside Christian missionaries and Muslim preachers."
+      "Step 1: The AP of three-digit multiples of 7 is 105, 112, ..., 994 (a = 105, d = 7, aₙ = 994).",
+      "Step 2: Apply aₙ = a + (n - 1)d: 994 = 105 + (n - 1)7.",
+      "Step 3: Simplify: 889 = 7(n - 1) ⇒ n - 1 = 127 ⇒ n = 128."
     ],
     "marks": 3,
     "year": 2026,
@@ -107,5 +108,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-23T02:03:36.168739Z"
+  "updatedAt": "2026-12-25T10:31:41.927843Z"
 }
