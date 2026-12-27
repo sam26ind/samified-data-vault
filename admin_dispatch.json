@@ -1,7 +1,24 @@
 {
   "qotd": {
-    "id": "",
-    "questionText": ""
+    "id": "qotd_1798382241016",
+    "date": "2026-12-27",
+    "className": "10th",
+    "subject": "Social Science",
+    "chapterName": "Money and Credit",
+    "questionText": "Distinguish between Formal and Informal sources of credit. Why do we need to expand formal sources of credit in India?",
+    "exactAnswer": "Formal (banks/cooperatives, RBI-supervised, low interest) vs Informal (moneylenders, high interest, debt-trap); expansion protects poor borrowers.",
+    "explanationSteps": [
+      "Step 1: Formal Sector (Banks & Cooperatives): Supervised by the Reserve Bank of India (RBI), charge reasonable interest rates, and follow fair documentation.",
+      "Step 2: Informal Sector (Moneylenders, traders, landlords): No supervising authority, charge very high interest rates, and may use unfair means to recover loans.",
+      "Step 3: Need to expand formal credit: High informal interest rates eat up borrowers' earnings and push poor rural households into a debt trap.",
+      "Step 4: Cheap and affordable formal credit encourages farmers and small entrepreneurs to invest, grow crops, and set up industries—boosting national development."
+    ],
+    "marks": 3,
+    "year": 2026,
+    "years": [
+      2026
+    ],
+    "organization": "Samified QOTD"
   },
   "tasks": [
     {
@@ -110,5 +127,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:37:05.338452Z"
+  "updatedAt": "2026-12-27T14:37:24.067767Z"
 }
