@@ -142,24 +142,7 @@
       ],
       "dueDate": "2026-12-20",
       "createdAt": "2026-12-20T07:27:58.080399Z"
-    },
-    {
-      "id": "task_1797661447477",
-      "title": "19 December Assignment",
-      "message": "Social Science Top 5 PYQs",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10ss_028",
-        "rep_10ss_031",
-        "rep_10ss_024",
-        "rep_10ss_032",
-        "rep_10ss_026"
-      ],
-      "dueDate": "2026-12-19",
-      "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:40:15.262850Z"
+  "updatedAt": "2026-12-27T14:40:37.346155Z"
 }
