@@ -22,6 +22,40 @@
   },
   "tasks": [
     {
+      "id": "task_1798382414634",
+      "title": "Assignment for the Week (Bio:Science)",
+      "message": "Most Important Question of Science",
+      "className": "10th",
+      "subject": "Science",
+      "targetChapter": "Heredity",
+      "taggedQuestionIds": [
+        "rep_10s_001",
+        "rep_10s_020",
+        "rep_10s_021",
+        "rep_10s_025",
+        "rep_10s_022",
+        "rep_10s_017",
+        "rep_10s_018",
+        "rep_10s_016",
+        "rep_10s_015",
+        "rep_10s_014",
+        "rep_10s_013",
+        "rep_10s_028",
+        "rep_10s_029",
+        "rep_10s_027",
+        "rep_10s_026",
+        "rep_10s_024",
+        "rep_10s_023",
+        "rep_10s_030",
+        "sci_10_rep_005",
+        "sci_10_rep_006",
+        "sci_10_rep_007",
+        "sci_10_rep_012"
+      ],
+      "dueDate": "2026-12-31",
+      "createdAt": "2026-12-27T14:40:14.634652Z"
+    },
+    {
       "id": "task_1798194764104",
       "title": "25 dec Assignment",
       "message": "Most Imp Questions",
@@ -127,5 +161,5 @@
       "createdAt": "2026-12-19T06:24:07.477546Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:37:24.067767Z"
+  "updatedAt": "2026-12-27T14:40:15.262850Z"
 }
