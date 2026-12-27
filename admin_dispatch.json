@@ -56,24 +56,6 @@
       "createdAt": "2026-12-27T14:40:14.634652Z"
     },
     {
-      "id": "task_1797991415566",
-      "title": "23 Dec Assignment",
-      "message": "Social Science Imporant PyQs",
-      "className": "10th",
-      "subject": "Social Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "sst_10_rep_012",
-        "sst_10_rep_011",
-        "sst_10_rep_010",
-        "sst_10_rep_009",
-        "sst_10_rep_008",
-        "sst_10_rep_007"
-      ],
-      "dueDate": "2026-12-23",
-      "createdAt": "2026-12-23T02:03:35.566487Z"
-    },
-    {
       "id": "task_1797922116287",
       "title": "22 Dec Assignment",
       "message": "Most Imporant PYQs Science",
@@ -125,5 +107,5 @@
       "createdAt": "2026-12-20T07:27:58.080399Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:40:39.946706Z"
+  "updatedAt": "2026-12-27T14:40:42.602215Z"
 }
