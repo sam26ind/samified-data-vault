@@ -54,24 +54,7 @@
       ],
       "dueDate": "2026-12-31",
       "createdAt": "2026-12-27T14:40:14.634652Z"
-    },
-    {
-      "id": "task_1797751678080",
-      "title": "20 Dec Assignment",
-      "message": "Top 5 Science Repeated PYQs",
-      "className": "10th",
-      "subject": "Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10s_019",
-        "rep_10s_002",
-        "rep_10s_003",
-        "rep_10s_049",
-        "rep_10s_005"
-      ],
-      "dueDate": "2026-12-20",
-      "createdAt": "2026-12-20T07:27:58.080399Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:40:47.622933Z"
+  "updatedAt": "2026-12-27T14:40:50.294120Z"
 }
