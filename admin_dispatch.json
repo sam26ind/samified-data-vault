@@ -56,23 +56,6 @@
       "createdAt": "2026-12-27T14:40:14.634652Z"
     },
     {
-      "id": "task_1797922116287",
-      "title": "22 Dec Assignment",
-      "message": "Most Imporant PYQs Science",
-      "className": "10th",
-      "subject": "Science",
-      "targetChapter": "",
-      "taggedQuestionIds": [
-        "rep_10s_024",
-        "rep_10s_023",
-        "rep_10s_041",
-        "rep_10s_042",
-        "rep_10s_043"
-      ],
-      "dueDate": "2026-12-22",
-      "createdAt": "2026-12-22T06:48:36.287772Z"
-    },
-    {
       "id": "task_1797798215881",
       "title": "21 Dec Assignment",
       "message": "Most Repeated Science PyQs",
@@ -107,5 +90,5 @@
       "createdAt": "2026-12-20T07:27:58.080399Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:40:42.602215Z"
+  "updatedAt": "2026-12-27T14:40:45.180651Z"
 }
