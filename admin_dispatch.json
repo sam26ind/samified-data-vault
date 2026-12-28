@@ -1,17 +1,17 @@
 {
   "qotd": {
-    "id": "qotd_1798382241016",
-    "date": "2026-12-27",
+    "id": "qotd_1798462732445",
+    "date": "2026-12-28",
     "className": "10th",
-    "subject": "Social Science",
-    "chapterName": "Money and Credit",
-    "questionText": "Distinguish between Formal and Informal sources of credit. Why do we need to expand formal sources of credit in India?",
-    "exactAnswer": "Formal (banks/cooperatives, RBI-supervised, low interest) vs Informal (moneylenders, high interest, debt-trap); expansion protects poor borrowers.",
+    "subject": "Science",
+    "chapterName": "Acids, Bases and Salts",
+    "questionText": "Write the chemical formula and two important uses each of: (i) Baking Soda, (ii) Washing Soda, and (iii) Bleaching Powder.",
+    "mathExpression": "NaHCO₃ | Na₂CO₃·10H₂O | CaOCl₂",
+    "exactAnswer": "Baking Soda: NaHCO₃; Washing Soda: Na₂CO₃·10H₂O; Bleaching Powder: CaOCl₂.",
     "explanationSteps": [
-      "Step 1: Formal Sector (Banks & Cooperatives): Supervised by the Reserve Bank of India (RBI), charge reasonable interest rates, and follow fair documentation.",
-      "Step 2: Informal Sector (Moneylenders, traders, landlords): No supervising authority, charge very high interest rates, and may use unfair means to recover loans.",
-      "Step 3: Need to expand formal credit: High informal interest rates eat up borrowers' earnings and push poor rural households into a debt trap.",
-      "Step 4: Cheap and affordable formal credit encourages farmers and small entrepreneurs to invest, grow crops, and set up industries—boosting national development."
+      "Step 1: Baking Soda (NaHCO₃): Used in baking powder to make cakes soft/spongy, and as an antacid to neutralize excess stomach acid.",
+      "Step 2: Washing Soda (Na₂CO₃·10H₂O): Used in glass, soap, and paper industries, and for removing permanent hardness of water.",
+      "Step 3: Bleaching Powder (CaOCl₂): Used for disinfecting drinking water to make it germ-free, and for bleaching cotton and linen in the textile industry."
     ],
     "marks": 3,
     "year": 2026,
@@ -56,5 +56,5 @@
       "createdAt": "2026-12-27T14:40:14.634652Z"
     }
   ],
-  "updatedAt": "2026-12-27T14:40:50.294120Z"
+  "updatedAt": "2026-12-28T12:58:53.510897Z"
 }
