@@ -1,17 +1,18 @@
 {
   "qotd": {
-    "id": "qotd_1798462732445",
-    "date": "2026-12-28",
+    "id": "qotd_1798515831447",
+    "date": "2026-12-29",
     "className": "10th",
-    "subject": "Science",
-    "chapterName": "Acids, Bases and Salts",
-    "questionText": "Write the chemical formula and two important uses each of: (i) Baking Soda, (ii) Washing Soda, and (iii) Bleaching Powder.",
-    "mathExpression": "NaHCO₃ | Na₂CO₃·10H₂O | CaOCl₂",
-    "exactAnswer": "Baking Soda: NaHCO₃; Washing Soda: Na₂CO₃·10H₂O; Bleaching Powder: CaOCl₂.",
+    "subject": "Mathematics",
+    "chapterName": "Real Numbers",
+    "questionText": "Prove that √5 is an irrational number.",
+    "mathExpression": "√5 = p/q (p, q co-prime)",
+    "exactAnswer": "Hence, √5 is irrational.",
     "explanationSteps": [
-      "Step 1: Baking Soda (NaHCO₃): Used in baking powder to make cakes soft/spongy, and as an antacid to neutralize excess stomach acid.",
-      "Step 2: Washing Soda (Na₂CO₃·10H₂O): Used in glass, soap, and paper industries, and for removing permanent hardness of water.",
-      "Step 3: Bleaching Powder (CaOCl₂): Used for disinfecting drinking water to make it germ-free, and for bleaching cotton and linen in the textile industry."
+      "Step 1: Assume to the contrary that √5 is rational, so √5 = p/q where p and q are co-prime integers and q ≠ 0.",
+      "Step 2: Square both sides to get p² = 5q², which proves 5 divides p² and therefore 5 divides p.",
+      "Step 3: Let p = 5k. Substituting gives 25k² = 5q² ⇒ q² = 5k², so 5 also divides q.",
+      "Step 4: This contradicts that p and q are co-prime. Hence, √5 is irrational."
     ],
     "marks": 3,
     "year": 2026,
@@ -56,5 +57,5 @@
       "createdAt": "2026-12-27T14:40:14.634652Z"
     }
   ],
-  "updatedAt": "2026-12-28T12:58:53.510897Z"
+  "updatedAt": "2026-12-29T03:43:51.982451Z"
 }
